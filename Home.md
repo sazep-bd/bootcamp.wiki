@@ -227,9 +227,11 @@ That's it. No prior programming experience needed.
 
 | Track | Pace | Duration |
 |-------|------|----------|
-| Full-time | 6-8 hours/day | ~10 weeks |
-| Part-time | 2-3 hours/day | ~20 weeks |
-| Weekend | 4-6 hours on weekends | ~28 weeks |
+| Full-time | 6-8 hours/day | ~14-16 weeks |
+| Part-time | 2-3 hours/day | ~28-32 weeks |
+| Weekend | 4-6 hours on weekends | ~40-44 weeks |
+
+> **Note:** JavaScript (Section 3) and React (Section 6) are the hardest sections for beginners — budget extra time there. Sections 9-11 move faster because you're building on solid foundations by that point.
 
 ---
 
