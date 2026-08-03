@@ -111,6 +111,7 @@
 - [13.3 npm Publishing](13-03-Publishing-npm-Modules)
 - [13.4 Docker Publishing](13-04-Publishing-Docker-Containers)
 - [13.5 Advanced Tailwind](13-05-Advanced-Tailwind-CSS)
+- [13.6 Advanced REST API](13-06-Advanced-REST-API-Design)
 
 **14. Advanced TypeScript**
 - [14.1 TS Project Setup](14-01-TypeScript-Project-Setup)

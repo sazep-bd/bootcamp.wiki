@@ -219,6 +219,7 @@ Get your computer ready for development.
 | 13.3 | [Publishing npm Modules](13-03-Publishing-npm-Modules) | Build, package, and publish to npm registry |
 | 13.4 | [Publishing Docker Containers](13-04-Publishing-Docker-Containers) | Push images to Docker Hub, ghcr.io |
 | 13.5 | [Advanced Tailwind CSS](13-05-Advanced-Tailwind-CSS) | Custom themes, shadcn/ui, animations, dark mode |
+| 13.6 | [Advanced REST API Design](13-06-Advanced-REST-API-Design) | OpenAPI docs, cursor pagination, versioning, caching |
 
 ---
 
