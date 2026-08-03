@@ -178,6 +178,113 @@ Node.js 18+ has a built-in watch mode that restarts on file changes:
 
 ---
 
+## Alternative Package Managers: pnpm, Yarn
+
+The industry uses several package managers. npm is the default (comes with Node.js), but teams often choose alternatives for performance or features.
+
+> **Video:** [npm vs pnpm vs Yarn — Which is Best?](https://www.youtube.com/watch?v=ZIKDJBrk56k) — Fireship
+
+### Comparison
+
+| Feature | npm | pnpm | Yarn Classic (v1) | Yarn Berry (v3+) |
+|---------|-----|------|-------------------|------------------|
+| Speed | Baseline | Fastest (2-3x faster) | Faster than npm | Fast |
+| Disk usage | Duplicates per project | Shared store (saves GB) | Duplicates | PnP (no node_modules) |
+| Lock file | `package-lock.json` | `pnpm-lock.yaml` | `yarn.lock` | `yarn.lock` |
+| Monorepo support | Workspaces (basic) | Workspaces (excellent) | Workspaces | Workspaces (best) |
+| Zero-install | No | No | No | Yes (commit deps to git) |
+| Strictness | Allows phantom deps | Strict (no phantom deps) | Allows phantom deps | Strict |
+| Default | ✅ Comes with Node | Install separately | Install separately | Install separately |
+
+### pnpm (Most Popular Alternative)
+
+Used by Vue, Vite, Prisma, and many startups. Fastest and most disk-efficient.
+
+```bash
+# Install
+npm install -g pnpm
+
+# Same commands, just replace npm with pnpm
+pnpm install           # Install all deps
+pnpm add axios         # Add a dependency
+pnpm add -D vitest     # Add a dev dependency
+pnpm remove axios      # Remove
+pnpm run dev           # Run scripts
+pnpm dlx create-next-app  # Like npx
+```
+
+> **Note:** pnpm uses a global content-addressable store. If 10 projects use `react@18.2.0`, the file exists once on disk — each project gets a hard link. This saves gigabytes on large machines.
+
+**Why teams choose pnpm:**
+- 2-3x faster installs than npm
+- Saves disk space (shared store)
+- Strict mode catches dependency bugs (no "phantom deps")
+- Excellent monorepo support with `pnpm-workspace.yaml`
+
+### Yarn Classic (v1)
+
+The original alternative to npm (by Facebook/Meta). Still widely used in older projects.
+
+```bash
+# Install
+npm install -g yarn
+
+# Commands (slightly different from npm)
+yarn                    # Install all deps (no "install" needed)
+yarn add axios          # Add dependency
+yarn add -D vitest      # Add dev dependency
+yarn remove axios       # Remove
+yarn dev                # Run scripts (no "run" needed)
+```
+
+### Yarn Berry (v3/v4)
+
+The modern rewrite of Yarn. Uses "Plug'n'Play" (PnP) — no `node_modules` folder at all.
+
+```bash
+# Enable in a project
+corepack enable
+yarn set version stable
+
+# Commands same as Yarn Classic
+yarn install
+yarn add axios
+yarn dlx create-next-app
+```
+
+**Unique feature:** Zero-install — commit `.yarn/cache` to git and teammates never need to run `yarn install`. The entire dependency tree is in the repo.
+
+### Which to Use?
+
+| Situation | Recommendation |
+|-----------|---------------|
+| Learning / this bootcamp | **npm** (no extra setup, universal) |
+| New project, team choice | **pnpm** (fast, strict, disk-efficient) |
+| Joining an existing team | Whatever their `lock file` says |
+| Monorepo (multiple packages) | **pnpm** or **Yarn Berry** |
+| Legacy project with `yarn.lock` | **Yarn Classic** |
+
+> **How to tell which a project uses:** Look for the lock file in the root:
+> - `package-lock.json` → npm
+> - `pnpm-lock.yaml` → pnpm
+> - `yarn.lock` → Yarn (check `.yarnrc.yml` for Berry vs Classic)
+
+### Switching Between Them
+
+All package managers use the same `package.json` format. The only difference is the lock file and install command:
+
+```bash
+# Remove old lock file + node_modules
+rm -rf node_modules package-lock.json pnpm-lock.yaml yarn.lock
+
+# Reinstall with your chosen manager
+npm install    # or pnpm install, or yarn
+```
+
+> **Important for this bootcamp:** All examples use `npm` commands. If you prefer pnpm, mentally replace `npm install` → `pnpm add`, `npm run dev` → `pnpm dev`, `npx` → `pnpm dlx`. Everything else is identical.
+
+---
+
 ## Popular Packages
 
 Here are packages we'll use in this bootcamp:

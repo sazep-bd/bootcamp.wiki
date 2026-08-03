@@ -21,7 +21,11 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 
 | Tool | Official Docs | What It Is |
 |------|--------------|------------|
-| npm | [docs.npmjs.com](https://docs.npmjs.com/) | Node.js package manager |
+| npm | [docs.npmjs.com](https://docs.npmjs.com/) | Node.js package manager (default) |
+| pnpm | [pnpm.io](https://pnpm.io/) | Fast, disk-efficient package manager |
+| Yarn Classic (v1) | [classic.yarnpkg.com](https://classic.yarnpkg.com/) | Facebook's package manager |
+| Yarn Berry (v3+) | [yarnpkg.com](https://yarnpkg.com/) | Modern Yarn with Plug'n'Play |
+| Corepack | [nodejs.org/api/corepack](https://nodejs.org/api/corepack.html) | Node.js package manager switcher |
 | nvm | [github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm) | Node version manager |
 | Vite | [vitejs.dev](https://vitejs.dev/) | Frontend build tool |
 | tsup | [tsup.egoist.dev](https://tsup.egoist.dev/) | TypeScript library bundler |
