@@ -269,12 +269,13 @@ Complete these first in order — they set up your computer and teach you the la
 | 1 | [Environment Setup](01-01-Understanding-the-Terminal) | 1.1–1.5 | Terminal, Node.js, VS Code, Git, your GitHub repo |
 | 2 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | 3.1–3.6 | Variables, functions, async/await (the language your tests use) |
 | 3 | [Node.js & npm](04-01-Node-js-Basics) | 4.1–4.2 | Running scripts, installing packages (how Playwright works) |
+| 4 | [TypeScript Introduction](09-05-TypeScript-Introduction) | 9.5 | Types, interfaces — Playwright tests are written in TypeScript |
 
-> **Do not skip these.** You cannot write automation without Node.js installed, VS Code configured, and JavaScript understood. Section 1 takes 2-3 days. Section 3 takes 1-2 weeks. Section 4 takes 2-3 days.
+> **Do not skip these.** You cannot write automation without Node.js installed, VS Code configured, and JavaScript understood. Section 1 takes 2-3 days. Section 3 takes 1-2 weeks. Section 4 takes 2-3 days. Section 9.5 takes 1 day.
 
 > **Section 2 (HTML/CSS) is optional** — skim [2.1 How the Web Works](02-01-How-the-Web-Works) for context on HTTP, but you don't need to build websites.
 
-**After completing Sections 1, 3, and 4, start here:**
+**After completing Sections 1, 3, 4, and 9.5, start here:**
 
 ---
 
@@ -312,4 +313,4 @@ Complete these first in order — they set up your computer and teach you the la
 
 **Full Stack Track:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal)
 
-**Automation Tester Track:** Start the same way — [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal), then continue through [1.2 Node.js](01-02-Installing-Node-js), [1.3 VS Code](01-03-Installing-VS-Code), [1.4 Git](01-04-Installing-Git), [1.5 Your First Project](01-05-Your-First-Project). Then Sections 3 and 4. Then [15.1 Automation Testing Overview](15-01-Automation-Testing-Overview).
+**Automation Tester Track:** Start the same way — [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal), then continue through [1.2 Node.js](01-02-Installing-Node-js), [1.3 VS Code](01-03-Installing-VS-Code), [1.4 Git](01-04-Installing-Git), [1.5 Your First Project](01-05-Your-First-Project). Then Sections 3, 4, and [9.5 TypeScript](09-05-TypeScript-Introduction). Then [15.1 Automation Testing Overview](15-01-Automation-Testing-Overview).
