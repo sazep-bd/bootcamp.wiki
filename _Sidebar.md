@@ -112,6 +112,7 @@
 - [13.4 Docker Publishing](13-04-Publishing-Docker-Containers)
 - [13.5 Advanced Tailwind](13-05-Advanced-Tailwind-CSS)
 - [13.6 Advanced REST API](13-06-Advanced-REST-API-Design)
+- [13.7 Headless CMS & GraphQL](13-07-Headless-CMS-and-GraphQL)
 
 **14. Advanced TypeScript**
 - [14.1 TS Project Setup](14-01-TypeScript-Project-Setup)
