@@ -284,4 +284,4 @@ useEffect(() => {
 
 ---
 
-**Next:** [6.5 Routing with React Router →](06-05-Routing-with-React-Router)
+**Next:** [6.6 HTTP Client with Axios →](06-06-HTTP-Client-with-Axios)

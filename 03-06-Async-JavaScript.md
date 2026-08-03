@@ -141,7 +141,7 @@ fetchData();
 | `axios` | npm package | Better error handling, interceptors, request cancellation |
 | `ky` | npm package | Lighter than axios, modern fetch wrapper |
 
-We'll cover **axios** in [Section 6 — HTTP Client with Axios](06-04b-HTTP-Client-with-Axios) for production React apps. For now, `fetch` teaches you the fundamentals.
+We'll cover **axios** in [Section 6 — HTTP Client with Axios](06-06-HTTP-Client-with-Axios) for production React apps. For now, `fetch` teaches you the fundamentals.
 
 > **Video:** [JavaScript Fetch API - A Complete Guide](https://www.youtube.com/watch?v=cuEtnrL9-H0) — Web Dev Simplified
 

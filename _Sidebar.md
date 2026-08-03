@@ -47,14 +47,14 @@
 **6. React**
 - [6.1 React + Vite](06-01-React-Setup-with-Vite)
 - [6.2 Components & JSX](06-02-Components-and-JSX)
-- [6.3 Atomic Design](06-02b-Atomic-Design)
-- [6.4 State & Events](06-03-State-and-Events)
-- [6.5 Effects & Fetching](06-04-Effects-and-Data-Fetching)
-- [6.6 Axios](06-04b-HTTP-Client-with-Axios)
-- [6.7 React Router](06-05-Routing-with-React-Router)
-- [6.8 Zustand](06-06-State-Management-with-Zustand)
-- [6.9 Tailwind CSS](06-07-Styling-with-Tailwind-CSS)
-- [6.10 Blog Frontend](06-08-Project-Blog-Frontend)
+- [6.3 Atomic Design](06-03-Atomic-Design)
+- [6.4 State & Events](06-04-State-and-Events)
+- [6.5 Effects & Fetching](06-05-Effects-and-Data-Fetching)
+- [6.6 Axios](06-06-HTTP-Client-with-Axios)
+- [6.7 React Router](06-07-Routing-with-React-Router)
+- [6.8 Zustand](06-08-State-Management-with-Zustand)
+- [6.9 Tailwind CSS](06-09-Styling-with-Tailwind-CSS)
+- [6.10 Blog Frontend](06-10-Project-Blog-Frontend)
 
 **7. Next.js**
 - [7.1 Next.js Setup](07-01-Next-js-Setup)

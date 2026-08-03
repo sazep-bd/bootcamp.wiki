@@ -305,4 +305,4 @@ useEffect(() => {
 
 ---
 
-**Next:** [6.5 Routing with React Router →](06-05-Routing-with-React-Router)
+**Next:** [6.7 Routing with React Router →](06-07-Routing-with-React-Router)

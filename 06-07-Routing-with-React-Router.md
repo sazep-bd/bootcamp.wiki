@@ -222,4 +222,4 @@ import DashboardPage from "./pages/DashboardPage";
 
 ---
 
-**Next:** [6.6 State Management with Zustand →](06-06-State-Management-with-Zustand)
+**Next:** [6.8 State Management with Zustand →](06-08-State-Management-with-Zustand)

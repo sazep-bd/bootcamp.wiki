@@ -310,4 +310,4 @@ function ToggleTheme() {
 
 ---
 
-**Next:** [6.4 Effects and Data Fetching →](06-04-Effects-and-Data-Fetching)
+**Next:** [6.5 Effects and Data Fetching →](06-05-Effects-and-Data-Fetching)

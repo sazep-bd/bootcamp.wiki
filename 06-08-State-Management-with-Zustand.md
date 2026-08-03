@@ -233,4 +233,4 @@ const { user, isAuthenticated } = useAuthStore(
 
 ---
 
-**Next:** [6.7 Styling with Tailwind CSS →](06-07-Styling-with-Tailwind-CSS)
+**Next:** [6.9 Styling with Tailwind CSS →](06-09-Styling-with-Tailwind-CSS)

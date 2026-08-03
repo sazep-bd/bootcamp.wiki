@@ -233,4 +233,4 @@ function Input({ label, error, ...props }) {
 
 ---
 
-**Next:** [6.8 Project: Blog Frontend →](06-08-Project-Blog-Frontend)
+**Next:** [6.10 Project: Blog Frontend →](06-10-Project-Blog-Frontend)

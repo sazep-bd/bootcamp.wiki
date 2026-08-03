@@ -124,14 +124,14 @@ Get your computer ready for development.
 |---|------|-------------------|
 | 6.1 | [React Setup with Vite](06-01-React-Setup-with-Vite) | Create React app, project structure |
 | 6.2 | [Components and JSX](06-02-Components-and-JSX) | Function components, props, composition |
-| 6.3 | [Atomic Design](06-02b-Atomic-Design) | Component hierarchy, design systems |
-| 6.4 | [State and Events](06-03-State-and-Events) | useState, event handling, forms |
-| 6.5 | [Effects and Data Fetching](06-04-Effects-and-Data-Fetching) | useEffect, API calls, loading states |
-| 6.6 | [HTTP Client with Axios](06-04b-HTTP-Client-with-Axios) | Axios vs fetch, interceptors |
-| 6.7 | [Routing with React Router](06-05-Routing-with-React-Router) | Pages, navigation, URL parameters |
-| 6.8 | [State Management with Zustand](06-06-State-Management-with-Zustand) | Global state, stores, actions |
-| 6.9 | [Styling with Tailwind CSS](06-07-Styling-with-Tailwind-CSS) | Utility-first CSS, responsive design |
-| 6.10 | [Project: Blog Frontend](06-08-Project-Blog-Frontend) | Connect to Blog API, full UI |
+| 6.3 | [Atomic Design](06-03-Atomic-Design) | Component hierarchy, design systems |
+| 6.4 | [State and Events](06-04-State-and-Events) | useState, event handling, forms |
+| 6.5 | [Effects and Data Fetching](06-05-Effects-and-Data-Fetching) | useEffect, API calls, loading states |
+| 6.6 | [HTTP Client with Axios](06-06-HTTP-Client-with-Axios) | Axios vs fetch, interceptors |
+| 6.7 | [Routing with React Router](06-07-Routing-with-React-Router) | Pages, navigation, URL parameters |
+| 6.8 | [State Management with Zustand](06-08-State-Management-with-Zustand) | Global state, stores, actions |
+| 6.9 | [Styling with Tailwind CSS](06-09-Styling-with-Tailwind-CSS) | Utility-first CSS, responsive design |
+| 6.10 | [Project: Blog Frontend](06-10-Project-Blog-Frontend) | Connect to Blog API, full UI |
 
 ---
 
