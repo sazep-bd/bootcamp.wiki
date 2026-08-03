@@ -6,14 +6,15 @@ Welcome to the **Bootcamp** — guided, project-based programs that take you fro
 
 ## Choose Your Track
 
-This bootcamp offers two learning tracks. Pick the one that matches your career goal:
+This bootcamp offers three learning tracks. Pick the one that matches your career goal:
 
 | Track | Who It's For | Outcome |
 |-------|-------------|---------|
 | [Full Stack Developer](#track-1-full-stack-developer) | Anyone wanting to build web applications | Build and deploy complete apps (frontend + backend + cloud) |
 | [Automation Tester](#track-2-automation-tester) | Manual testers transitioning to automation | Automate UI, API, and performance testing with industry tools |
+| [AWS Developer](#track-3-aws-developer) | Developers wanting to specialize in cloud | Build serverless apps, infrastructure as code, and cloud-native services |
 
-Both tracks share **Sections 1, 3, and 4** (environment setup, JavaScript, Node.js) — the foundation is the same.
+All tracks share **Sections 1, 3, and 4** (environment setup, JavaScript, Node.js) — the foundation is the same.
 
 ---
 
@@ -97,6 +98,21 @@ After forking, go to **your fork's Issues tab**. Work through them in order for 
 | 6 | Section 15.6–15.8: Visual, Perf, Data | Visual regression, k6, test data |
 | 7 | Section 15.9–15.11: CI/CD + Reports | Pipeline, Allure, accessibility |
 | 8 | Section 15.12: Full Test Suite | Complete framework (your portfolio) |
+
+### AWS Developer Track — Issue Sequence
+
+| # | Issue | What You'll Complete |
+|---|-------|---------------------|
+| 1 | Section 1: Environment Setup | Terminal, Node.js, VS Code, Git, first push |
+| 2 | Section 3: JavaScript | Variables, functions, async/await |
+| 3 | Section 4: Node.js & npm | Modules, packages, env vars |
+| 4 | Section 9.5: TypeScript | Types, interfaces (CDK uses TypeScript) |
+| 5 | Section 10.4: Docker Basics | Containers, Dockerfile |
+| 6 | Section 16.1–16.3: AWS Foundations | Account, CLI/SDK, IAM |
+| 7 | Section 16.4–16.7: Core Services | Lambda, API Gateway, DynamoDB, S3 |
+| 8 | Section 16.8–16.9: Event-Driven | EventBridge, SQS, SNS, Step Functions |
+| 9 | Section 16.10–16.12: Infra & Ops | CDK, CI/CD, Observability |
+| 10 | Section 16.13: Serverless Project | Complete cloud-native application |
 
 Each issue has:
 - Detailed instructions on what to do
@@ -375,6 +391,73 @@ Complete these first in order — they set up your computer and teach you the la
 
 ---
 
+---
+
+# Track 3: AWS Developer
+
+**Goal:** Build cloud-native applications and infrastructure on AWS using the Node.js/TypeScript ecosystem.
+
+**For:** Developers who want to specialize in AWS — serverless, infrastructure as code, event-driven architectures, and cloud services. High demand, high pay.
+
+**What you'll be able to do after this track:**
+- Build serverless APIs with Lambda + API Gateway
+- Define infrastructure with AWS CDK (TypeScript)
+- Design event-driven systems with EventBridge + SQS + SNS
+- Use DynamoDB for high-scale NoSQL workloads
+- Orchestrate workflows with Step Functions
+- Containerize and deploy with ECS/Fargate
+- Implement CI/CD with GitHub Actions + AWS
+- Monitor and troubleshoot with CloudWatch and X-Ray
+- Prepare for the AWS Developer Associate certification
+
+### Recommended Pace
+
+| Pace | Duration |
+|------|----------|
+| Full-time (6-8 hrs/day) | ~10-12 weeks |
+| Part-time (2-3 hrs/day) | ~20-24 weeks |
+| Weekend (4-6 hrs) | ~30-34 weeks |
+
+### Shared Foundations (from Track 1)
+
+Complete these first in order:
+
+| Step | Section | Pages | What You'll Set Up |
+|------|---------|-------|-------------------|
+| 1 | [Environment Setup](01-01-Understanding-the-Terminal) | 1.1–1.5 | Terminal, Node.js, VS Code, Git, your GitHub repo |
+| 2 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | 3.1–3.6 | Variables, functions, async/await |
+| 3 | [Node.js & npm](04-01-Node-js-Basics) | 4.1–4.3 | Modules, packages, environment variables |
+| 4 | [TypeScript Introduction](09-05-TypeScript-Introduction) | 9.5 | Types, interfaces (CDK is written in TypeScript) |
+| 5 | [Docker Basics](10-04-Docker-Basics) | 10.4 | Containers, Dockerfile (needed for Fargate) |
+
+> **Do not skip these.** AWS CDK is TypeScript, Lambda functions are Node.js, and containers require Docker basics. Section 1 takes 2-3 days. Section 3 takes 1-2 weeks. Section 4 takes 3 days. Section 9.5 takes 1 day. Section 10.4 takes 1 day.
+
+> **Section 11 (AWS Hosting from Track 1) is optional.** It covers the same services at a basic level. Track 3 goes much deeper — you can skip Section 11 entirely.
+
+**After completing Sections 1, 3, 4, 9.5, and 10.4, start here:**
+
+---
+
+### Section 16: AWS Developer Track
+
+| # | Page | What You'll Learn |
+|---|------|-------------------|
+| 16.1 | [AWS Developer Overview](16-01-AWS-Developer-Overview) | Career path, certifications, services landscape, account setup |
+| 16.2 | [AWS CLI and SDK](16-02-AWS-CLI-and-SDK) | CLI commands, AWS SDK for JavaScript, credentials, profiles |
+| 16.3 | [IAM Deep Dive](16-03-IAM-Deep-Dive) | Policies, roles, least privilege, cross-service permissions |
+| 16.4 | [Lambda Deep Dive](16-04-Lambda-Deep-Dive) | Handlers, layers, cold starts, environment, versioning, aliases |
+| 16.5 | [API Gateway](16-05-API-Gateway) | REST vs HTTP APIs, stages, authorizers, request validation |
+| 16.6 | [DynamoDB](16-06-DynamoDB) | Table design, partition keys, GSIs, queries, single-table design |
+| 16.7 | [S3 and CloudFront](16-07-S3-and-CloudFront) | Buckets, presigned URLs, lifecycle policies, CDN distribution |
+| 16.8 | [Event-Driven Architecture](16-08-Event-Driven-Architecture) | EventBridge, SQS, SNS, decoupled systems, fan-out patterns |
+| 16.9 | [Step Functions](16-09-Step-Functions) | State machines, workflow orchestration, error handling, retries |
+| 16.10 | [Infrastructure as Code with CDK](16-10-CDK-Deep-Dive) | Constructs, stacks, environments, testing, best practices |
+| 16.11 | [CI/CD on AWS](16-11-CICD-on-AWS) | GitHub Actions + AWS, CodePipeline, blue-green deployments |
+| 16.12 | [Observability](16-12-Observability) | CloudWatch Logs/Metrics, X-Ray tracing, alarms, dashboards |
+| 16.13 | [Project: Serverless Application](16-13-Project-Serverless-App) | Complete event-driven app with CDK, Lambda, DynamoDB, API GW |
+
+---
+
 ## Prerequisites
 
 - A computer (Windows, macOS, or Linux)
@@ -383,6 +466,7 @@ Complete these first in order — they set up your computer and teach you the la
 
 **Track 1:** No prior programming experience needed.
 **Track 2:** Manual testing experience assumed (you know what test cases, regression testing, and bug reports are).
+**Track 3:** Basic programming understanding helpful but not required (the shared foundations cover it).
 
 ---
 
@@ -402,3 +486,4 @@ Every tool, framework, and standard in this bootcamp with links to official docu
 
 **Full Stack Track** starts at: Issue #14 → Section 1
 **Automation Tester Track** starts at: Issue #14 → Section 1 (then skip to Section 3)
+**AWS Developer Track** starts at: Issue #14 → Section 1 (then Sections 3, 4, 9.5, 10.4, then Section 16)

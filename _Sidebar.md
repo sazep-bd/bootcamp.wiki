@@ -144,3 +144,22 @@
 - [15.10 Reporting](15-10-Test-Reporting-Dashboards)
 - [15.11 Accessibility](15-11-Accessibility-Testing)
 - [15.12 Full Suite Project](15-12-Project-Full-Test-Suite)
+
+---
+
+### AWS Developer Track
+
+**16. AWS Development**
+- [16.1 Overview](16-01-AWS-Developer-Overview)
+- [16.2 CLI & SDK](16-02-AWS-CLI-and-SDK)
+- [16.3 IAM Deep Dive](16-03-IAM-Deep-Dive)
+- [16.4 Lambda](16-04-Lambda-Deep-Dive)
+- [16.5 API Gateway](16-05-API-Gateway)
+- [16.6 DynamoDB](16-06-DynamoDB)
+- [16.7 S3 & CloudFront](16-07-S3-and-CloudFront)
+- [16.8 Event-Driven](16-08-Event-Driven-Architecture)
+- [16.9 Step Functions](16-09-Step-Functions)
+- [16.10 CDK Deep Dive](16-10-CDK-Deep-Dive)
+- [16.11 CI/CD on AWS](16-11-CICD-on-AWS)
+- [16.12 Observability](16-12-Observability)
+- [16.13 Serverless Project](16-13-Project-Serverless-App)
