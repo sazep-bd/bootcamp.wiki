@@ -118,3 +118,21 @@
 - [14.4 TS + React](14-04-TypeScript-with-React)
 - [14.5 TS + Express](14-05-TypeScript-with-Express)
 - [14.6 TS Patterns](14-06-TypeScript-Patterns)
+
+---
+
+### Automation Tester Track
+
+**15. Test Automation**
+- [15.1 Overview](15-01-Automation-Testing-Overview)
+- [15.2 Playwright Basics](15-02-Playwright-Fundamentals)
+- [15.3 Playwright Advanced](15-03-Playwright-Advanced)
+- [15.4 API Testing](15-04-API-Testing-with-Playwright)
+- [15.5 BDD Cucumber](15-05-BDD-Cucumber-Playwright)
+- [15.6 Visual Regression](15-06-Visual-Regression-Testing)
+- [15.7 Performance (k6)](15-07-Performance-Testing-k6)
+- [15.8 Test Data](15-08-Test-Data-Management)
+- [15.9 CI/CD Pipeline](15-09-CICD-for-Test-Automation)
+- [15.10 Reporting](15-10-Test-Reporting-Dashboards)
+- [15.11 Accessibility](15-11-Accessibility-Testing)
+- [15.12 Full Suite Project](15-12-Project-Full-Test-Suite)

@@ -1,16 +1,30 @@
-# Full Stack Developer Bootcamp
+# Bootcamp
 
-Welcome to the **Full Stack Developer Bootcamp** — a guided, project-based program that takes you from absolute zero to deploying production applications on AWS. No prior programming knowledge required.
+Welcome to the **Bootcamp** — guided, project-based programs that take you from zero to job-ready. No prior programming knowledge required.
+
+---
+
+## Choose Your Track
+
+This bootcamp offers two learning tracks. Pick the one that matches your career goal:
+
+| Track | Who It's For | Outcome |
+|-------|-------------|---------|
+| [Full Stack Developer](#track-1-full-stack-developer) | Anyone wanting to build web applications | Build and deploy complete apps (frontend + backend + cloud) |
+| [Automation Tester](#track-2-automation-tester) | Manual testers transitioning to automation | Automate UI, API, and performance testing with industry tools |
+
+Both tracks share **Sections 1, 3, and 4** (environment setup, JavaScript, Node.js) — the foundation is the same.
+
+---
 
 ## How This Bootcamp Works
-
-This bootcamp is structured in **14 sections**, progressing from fundamentals to advanced topics. Sections 1–11 form the core curriculum (follow in order). Sections 12–14 are supplementary — complete them alongside or after the core.
 
 Every section includes:
 - Concepts explained in plain language
 - Step-by-step instructions
 - Hands-on exercises
 - Real-world project work
+- YouTube video links for complex concepts
 
 > **Your Code Lives in YOUR Own Repo:** This wiki is the curriculum (read-only reference). In [Section 1.5](01-05-Your-First-Project), you'll create a brand new repository on your personal GitHub account. That's where all your bootcamp code lives — it's your portfolio, not a fork of this project.
 
@@ -18,7 +32,27 @@ Every section includes:
 
 ---
 
-## Table of Contents
+---
+
+# Track 1: Full Stack Developer
+
+**Goal:** Build and deploy complete web applications — frontend, backend, database, testing, CI/CD, and AWS hosting.
+
+**Prerequisites:** None. Absolute zero programming knowledge.
+
+### Recommended Pace
+
+| Pace | Duration |
+|------|----------|
+| Full-time (6-8 hrs/day) | ~14-16 weeks |
+| Part-time (2-3 hrs/day) | ~28-32 weeks |
+| Weekend (4-6 hrs) | ~40-44 weeks |
+
+> **Note:** JavaScript (Section 3) and React (Section 6) are the hardest sections for beginners — budget extra time there.
+
+**Start here:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal)
+
+---
 
 ### Section 1: Environment Setup
 Get your computer ready for development.
@@ -34,7 +68,6 @@ Get your computer ready for development.
 ---
 
 ### Section 2: HTML & CSS Fundamentals
-Build the visual layer of the web.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -47,7 +80,6 @@ Build the visual layer of the web.
 ---
 
 ### Section 3: JavaScript Fundamentals
-Learn the programming language of the web.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -62,7 +94,6 @@ Learn the programming language of the web.
 ---
 
 ### Section 4: Node.js & npm
-Take JavaScript to the server.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -74,7 +105,6 @@ Take JavaScript to the server.
 ---
 
 ### Section 5: Express.js API Development
-Build RESTful backend services.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -89,16 +119,15 @@ Build RESTful backend services.
 ---
 
 ### Section 6: React Fundamentals
-Build modern user interfaces.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
 | 6.1 | [React Setup with Vite](06-01-React-Setup-with-Vite) | Create React app, project structure |
 | 6.2 | [Components and JSX](06-02-Components-and-JSX) | Function components, props, composition |
-| 6.3 | [Atomic Design](06-02b-Atomic-Design) | Component hierarchy, design systems, scalable architecture |
+| 6.3 | [Atomic Design](06-02b-Atomic-Design) | Component hierarchy, design systems |
 | 6.4 | [State and Events](06-03-State-and-Events) | useState, event handling, forms |
 | 6.5 | [Effects and Data Fetching](06-04-Effects-and-Data-Fetching) | useEffect, API calls, loading states |
-| 6.6 | [HTTP Client with Axios](06-04b-HTTP-Client-with-Axios) | Axios vs fetch, interceptors, error handling |
+| 6.6 | [HTTP Client with Axios](06-04b-HTTP-Client-with-Axios) | Axios vs fetch, interceptors |
 | 6.7 | [Routing with React Router](06-05-Routing-with-React-Router) | Pages, navigation, URL parameters |
 | 6.8 | [State Management with Zustand](06-06-State-Management-with-Zustand) | Global state, stores, actions |
 | 6.9 | [Styling with Tailwind CSS](06-07-Styling-with-Tailwind-CSS) | Utility-first CSS, responsive design |
@@ -107,7 +136,6 @@ Build modern user interfaces.
 ---
 
 ### Section 7: Next.js Full Stack
-The React framework for production.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -122,7 +150,6 @@ The React framework for production.
 ---
 
 ### Section 8: Testing
-Write tests that give you confidence.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -137,7 +164,6 @@ Write tests that give you confidence.
 ---
 
 ### Section 9: Code Quality
-Keep your codebase clean and consistent.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -150,7 +176,6 @@ Keep your codebase clean and consistent.
 ---
 
 ### Section 10: CI/CD Pipeline
-Automate your build, test, and deploy process.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -162,7 +187,6 @@ Automate your build, test, and deploy process.
 ---
 
 ### Section 11: AWS Hosting
-Deploy your applications to the cloud.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -179,7 +203,6 @@ Deploy your applications to the cloud.
 ---
 
 ### Section 12: AI-Assisted Learning
-Use AI to accelerate your learning.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -188,7 +211,6 @@ Use AI to accelerate your learning.
 ---
 
 ### Section 13: Advanced Topics (Job-Ready)
-Industry practices that make you stand out.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -200,7 +222,6 @@ Industry practices that make you stand out.
 ---
 
 ### Section 14: Advanced TypeScript
-Become a professional TypeScript developer.
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
@@ -213,30 +234,80 @@ Become a professional TypeScript developer.
 
 ---
 
+---
+
+# Track 2: Automation Tester
+
+**Goal:** Transition from manual testing to automated testing using industry-standard tools on the Node.js platform.
+
+**For:** Experienced manual testers who know testing concepts (test cases, bug reports, test plans) but have zero coding/automation experience.
+
+**What you'll be able to do after this track:**
+- Write and maintain E2E test suites with Playwright
+- Automate API testing with real assertions
+- Implement BDD with Cucumber (Gherkin)
+- Run visual regression testing
+- Build CI/CD pipelines that run tests automatically
+- Generate and host professional test reports
+- Performance test with k6
+- Manage test data and environments
+
+### Recommended Pace
+
+| Pace | Duration |
+|------|----------|
+| Full-time (6-8 hrs/day) | ~10-12 weeks |
+| Part-time (2-3 hrs/day) | ~20-24 weeks |
+| Weekend (4-6 hrs) | ~30-34 weeks |
+
+### Shared Foundations (from Track 1)
+
+Complete these first — they teach you the tools and JavaScript you need:
+
+| # | Section | Why You Need It |
+|---|---------|----------------|
+| 1 | [Environment Setup](01-01-Understanding-the-Terminal) | Terminal, Node.js, VS Code, Git |
+| 3 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | The language your tests are written in |
+| 4 | [Node.js & npm](04-01-Node-js-Basics) | Running scripts, managing packages |
+
+> Skip Section 2 (HTML/CSS) — you don't need to build websites, just test them. You can skim [2.1 How the Web Works](02-01-How-the-Web-Works) for context.
+
+**After completing Sections 1, 3, and 4, start here:**
+
+---
+
+### Section 15: Automation Testing Track
+
+| # | Page | What You'll Learn |
+|---|------|-------------------|
+| 15.1 | [Automation Testing Overview](15-01-Automation-Testing-Overview) | Test automation landscape, career path, tools map |
+| 15.2 | [Playwright Fundamentals](15-02-Playwright-Fundamentals) | Setup, selectors, actions, assertions, first test |
+| 15.3 | [Playwright Advanced](15-03-Playwright-Advanced) | Page Object Model, fixtures, parallelization, multi-browser |
+| 15.4 | [API Testing with Playwright](15-04-API-Testing-with-Playwright) | Request context, REST assertions, auth flows |
+| 15.5 | [BDD with Cucumber + Playwright](15-05-BDD-Cucumber-Playwright) | Gherkin features, step definitions, living documentation |
+| 15.6 | [Visual Regression Testing](15-06-Visual-Regression-Testing) | Screenshot comparison, pixel diffing, baseline management |
+| 15.7 | [Performance Testing with k6](15-07-Performance-Testing-k6) | Load tests, stress tests, thresholds, reporting |
+| 15.8 | [Test Data Management](15-08-Test-Data-Management) | Factories, fixtures, database seeding, cleanup strategies |
+| 15.9 | [CI/CD for Test Automation](15-09-CICD-for-Test-Automation) | GitHub Actions, scheduled runs, parallel execution, artifacts |
+| 15.10 | [Test Reporting and Dashboards](15-10-Test-Reporting-Dashboards) | Allure, HTML reports, GitHub Pages hosting, Slack notifications |
+| 15.11 | [Accessibility Testing](15-11-Accessibility-Testing) | axe-core, WCAG compliance scanning, CI integration |
+| 15.12 | [Project: Full Test Suite](15-12-Project-Full-Test-Suite) | Complete automation framework for a real web app |
+
+---
+
 ## Prerequisites
 
 - A computer (Windows, macOS, or Linux)
 - Internet connection
 - Curiosity and willingness to learn
 
-That's it. No prior programming experience needed.
-
----
-
-## Recommended Learning Pace
-
-| Track | Pace | Duration |
-|-------|------|----------|
-| Full-time | 6-8 hours/day | ~14-16 weeks |
-| Part-time | 2-3 hours/day | ~28-32 weeks |
-| Weekend | 4-6 hours on weekends | ~40-44 weeks |
-
-> **Note:** JavaScript (Section 3) and React (Section 6) are the hardest sections for beginners — budget extra time there. Sections 9-11 move faster because you're building on solid foundations by that point.
+**Track 1:** No prior programming experience needed.
+**Track 2:** Manual testing experience assumed (you know what test cases, regression testing, and bug reports are).
 
 ---
 
 ## Start Here
 
-Begin with **[Section 1.1: Understanding the Terminal](01-01-Understanding-the-Terminal)**
+**Full Stack Track:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal)
 
-Or, set up your **[Gemini Gem Tutor](12-01-Gemini-Gem-Tutor-Setup)** first to have an AI study buddy from day one.
+**Automation Tester Track:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal) (then Sections 3 & 4, then [15.1 Automation Testing Overview](15-01-Automation-Testing-Overview))
