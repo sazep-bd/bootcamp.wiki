@@ -262,15 +262,17 @@ Get your computer ready for development.
 
 ### Shared Foundations (from Track 1)
 
-Complete these first — they teach you the tools and JavaScript you need:
+Complete these first in order — they set up your computer and teach you the language your tests are written in:
 
-| # | Section | Why You Need It |
-|---|---------|----------------|
-| 1 | [Environment Setup](01-01-Understanding-the-Terminal) | Terminal, Node.js, VS Code, Git |
-| 3 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | The language your tests are written in |
-| 4 | [Node.js & npm](04-01-Node-js-Basics) | Running scripts, managing packages |
+| Step | Section | Pages | What You'll Set Up |
+|------|---------|-------|-------------------|
+| 1 | [Environment Setup](01-01-Understanding-the-Terminal) | 1.1–1.5 | Terminal, Node.js, VS Code, Git, your GitHub repo |
+| 2 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | 3.1–3.6 | Variables, functions, async/await (the language your tests use) |
+| 3 | [Node.js & npm](04-01-Node-js-Basics) | 4.1–4.2 | Running scripts, installing packages (how Playwright works) |
 
-> Skip Section 2 (HTML/CSS) — you don't need to build websites, just test them. You can skim [2.1 How the Web Works](02-01-How-the-Web-Works) for context.
+> **Do not skip these.** You cannot write automation without Node.js installed, VS Code configured, and JavaScript understood. Section 1 takes 2-3 days. Section 3 takes 1-2 weeks. Section 4 takes 2-3 days.
+
+> **Section 2 (HTML/CSS) is optional** — skim [2.1 How the Web Works](02-01-How-the-Web-Works) for context on HTTP, but you don't need to build websites.
 
 **After completing Sections 1, 3, and 4, start here:**
 
@@ -310,4 +312,4 @@ Complete these first — they teach you the tools and JavaScript you need:
 
 **Full Stack Track:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal)
 
-**Automation Tester Track:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal) (then Sections 3 & 4, then [15.1 Automation Testing Overview](15-01-Automation-Testing-Overview))
+**Automation Tester Track:** Start the same way — [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal), then continue through [1.2 Node.js](01-02-Installing-Node-js), [1.3 VS Code](01-03-Installing-VS-Code), [1.4 Git](01-04-Installing-Git), [1.5 Your First Project](01-05-Your-First-Project). Then Sections 3 and 4. Then [15.1 Automation Testing Overview](15-01-Automation-Testing-Overview).

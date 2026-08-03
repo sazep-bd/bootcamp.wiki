@@ -102,13 +102,24 @@ Skills that get you hired:
 
 ## Prerequisites Check
 
-Before starting Section 15, you should have completed:
+Before starting Section 15, you MUST have completed:
 
-- [x] Section 1: Terminal, Node.js, VS Code, Git ✓
-- [x] Section 3: JavaScript (variables, functions, async/await) ✓
-- [x] Section 4: Node.js & npm (modules, packages) ✓
+- [x] **Section 1** (all of it): Terminal, Node.js, VS Code, Git installed and working
+- [x] **Section 3** (3.1–3.6): JavaScript — variables, functions, arrays, objects, async/await
+- [x] **Section 4** (4.1–4.2): Node.js modules and npm package management
 
-If you haven't done these yet, go back — the automation code uses all of them.
+**How to verify you're ready:**
+
+```bash
+node --version    # Should show v18+ or v20+
+npm --version     # Should show a version number
+git --version     # Should show a version number
+code --version    # VS Code should open
+```
+
+You should also be comfortable writing JavaScript: declaring variables, writing functions, using `async/await`, and running `.js` files with `node filename.js`.
+
+If you haven't done these yet, go back to [Section 1.1](01-01-Understanding-the-Terminal) and work through Sections 1, 3, and 4 first. It takes about 3 weeks part-time.
 
 ---
 
