@@ -6,6 +6,12 @@ Responsive design means your website looks good on all screen sizes — phones, 
 
 Instead of building separate mobile and desktop sites, you build one site that adapts.
 
+> **Video:** [Flexbox in 100 Seconds](https://www.youtube.com/watch?v=K74l26pE4YA) — Fireship
+
+> **Video:** [CSS Grid in 100 Seconds](https://www.youtube.com/watch?v=uuOXPWCh-6o) — Fireship
+
+> **Video:** [Learn Flexbox in 15 Minutes](https://www.youtube.com/watch?v=fYq5PXgSsbE) — Web Dev Simplified
+
 ---
 
 ## The Viewport Meta Tag

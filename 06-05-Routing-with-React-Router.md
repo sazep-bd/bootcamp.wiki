@@ -4,6 +4,8 @@
 
 React is a Single-Page Application (SPA) — there's only one HTML page. Routing lets you show different components based on the URL, making it feel like multiple pages.
 
+> **Video:** [React Router v6 Tutorial](https://www.youtube.com/watch?v=Ul3y1LXxzdU) — Web Dev Simplified
+
 ---
 
 ## Setup

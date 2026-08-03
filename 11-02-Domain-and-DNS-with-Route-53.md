@@ -7,6 +7,10 @@
 myapp.com → 52.84.123.45
 ```
 
+> **Video:** [DNS Explained in 100 Seconds](https://www.youtube.com/watch?v=UVR9lhUGAyU) — Fireship
+
+> **Video:** [AWS Route 53 — Domain Registration & DNS](https://www.youtube.com/watch?v=BtiS0QyiTK8) — Be A Better Dev
+
 ---
 
 ## What is Route 53?

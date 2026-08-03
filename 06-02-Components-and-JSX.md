@@ -6,6 +6,10 @@ Components are the building blocks of React apps. Each component is a function t
 
 Think of components like LEGO bricks — small, self-contained pieces you combine to build complex interfaces.
 
+> **Video:** [React Components Explained](https://www.youtube.com/watch?v=Y2hgEGPzTZY) — Programming with Mosh
+
+> **Video:** [Props and Components — Full React Tutorial](https://www.youtube.com/watch?v=PHaECbrKgs0) — Codevolution
+
 ---
 
 ## Function Components

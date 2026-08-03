@@ -6,6 +6,10 @@
 
 A **resource** is any data your API manages — users, posts, comments, products, etc.
 
+> **Video:** [REST API Explained in 5 Minutes](https://www.youtube.com/watch?v=-MTSQjw5DrM) — IBM Technology
+
+> **Video:** [RESTful APIs in 100 Seconds](https://www.youtube.com/watch?v=-mN3VyJuCjM) — Fireship
+
 ---
 
 ## REST Principles

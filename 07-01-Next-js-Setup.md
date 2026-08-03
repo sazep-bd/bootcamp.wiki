@@ -4,6 +4,10 @@
 
 **Next.js** is a React framework for building full-stack web applications. It adds features that plain React doesn't have:
 
+> **Video:** [Next.js 14 Full Course for Beginners](https://www.youtube.com/watch?v=ZjAqacIC_3c) — Dave Gray
+
+> **Video:** [Next.js in 100 Seconds](https://www.youtube.com/watch?v=Sklc_fQBmcs) — Fireship
+
 - **File-based routing** — folders become URLs automatically
 - **Server-side rendering (SSR)** — pages render on the server for better SEO and performance
 - **Server Components** — components that run on the server (no JavaScript sent to browser)

@@ -6,6 +6,10 @@ The terminal (also called command line, shell, or console) is a text-based way t
 
 Think of it like texting your computer instead of pointing at things.
 
+> **Video:** [Command Line Crash Course for Beginners](https://www.youtube.com/watch?v=uwAqEzhyjtw) — freeCodeCamp
+
+> **Video:** [Terminal for Beginners — Mac & Linux](https://www.youtube.com/watch?v=jDINUSK7rXE) — Codevolution
+
 **Why developers use it:**
 - It's faster for many tasks
 - Some tools only work in the terminal

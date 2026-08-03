@@ -10,6 +10,8 @@ React's `useState` works great for local component state. But some data needs to
 
 Passing this data through many levels of props ("prop drilling") gets messy. Global state management solves this.
 
+> **Video:** [Zustand — Simple State Management for React](https://www.youtube.com/watch?v=KEc0LLQjyfQ) — Jack Herrington
+
 ---
 
 ## Why Zustand?

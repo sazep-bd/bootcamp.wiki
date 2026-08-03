@@ -4,6 +4,8 @@
 
 Control flow is how you tell your program to make decisions and repeat actions. Without it, code runs top to bottom in a straight line. With control flow, it can branch, loop, and respond to conditions.
 
+> **Video:** [JavaScript If/Else, Loops, and Switch — Full Tutorial](https://www.youtube.com/watch?v=IsG4Xd6LlsM) — Bro Code
+
 ---
 
 ## If/Else Statements

@@ -4,6 +4,10 @@
 
 When you type a URL into your browser and press Enter, a lot happens behind the scenes. Understanding this process helps you build better websites.
 
+> **Video:** [How the Internet Works in 5 Minutes](https://www.youtube.com/watch?v=7_LPdttKXPc) — Aaron
+
+> **Video:** [HTTP Crash Course & Exploration](https://www.youtube.com/watch?v=iYM2zFP3Zn0) — Traversy Media
+
 ---
 
 ## The Client-Server Model

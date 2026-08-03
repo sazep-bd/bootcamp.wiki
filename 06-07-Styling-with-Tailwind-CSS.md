@@ -4,6 +4,10 @@
 
 **Tailwind CSS** is a utility-first CSS framework. Instead of writing custom CSS, you compose styles using pre-built utility classes directly in your HTML/JSX.
 
+> **Video:** [Tailwind CSS Tutorial for Beginners — Full Course](https://www.youtube.com/watch?v=lCxcTsOHrjo) — Dave Gray
+
+> **Video:** [Tailwind in 100 Seconds](https://www.youtube.com/watch?v=mr15Xzb1Ook) — Fireship
+
 ```jsx
 // Traditional CSS approach
 <button className="submit-button">Submit</button>

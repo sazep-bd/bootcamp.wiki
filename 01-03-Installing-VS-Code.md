@@ -4,6 +4,10 @@
 
 **Visual Studio Code** (VS Code) is a free code editor made by Microsoft. It's the most popular editor for web development because:
 
+> **Video:** [VS Code Tutorial for Beginners](https://www.youtube.com/watch?v=VqCgcpAypFQ) — freeCodeCamp
+
+> **Video:** [25 VS Code Tips Every Developer Should Know](https://www.youtube.com/watch?v=ifTF3ags0XI) — Fireship
+
 - It's free and open source
 - Works on Windows, macOS, and Linux
 - Has thousands of extensions

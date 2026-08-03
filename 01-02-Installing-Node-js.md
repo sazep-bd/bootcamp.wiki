@@ -4,6 +4,10 @@
 
 Node.js lets you run JavaScript outside of a web browser. Normally, JavaScript only runs inside browsers (Chrome, Firefox, etc.), but Node.js gives JavaScript the power to:
 
+> **Video:** [Node.js Ultimate Beginner's Guide](https://www.youtube.com/watch?v=ENrzD9HAZK4) — Fireship
+
+> **Video:** [What is Node.js? (Explained for Beginners)](https://www.youtube.com/watch?v=TlB_eWDSMt4) — Programming with Mosh
+
 - Run on your computer as a standalone program
 - Build web servers and APIs
 - Access files on your computer
