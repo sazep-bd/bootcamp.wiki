@@ -26,9 +26,82 @@ Every section includes:
 - Real-world project work
 - YouTube video links for complex concepts
 
-> **Your Code Lives in YOUR Own Repo:** This wiki is the curriculum (read-only reference). In [Section 1.5](01-05-Your-First-Project), you'll create a brand new repository on your personal GitHub account. That's where all your bootcamp code lives — it's your portfolio, not a fork of this project.
-
 > **Tip:** Create a [Gemini Gem Tutor](12-01-Gemini-Gem-Tutor-Setup) to have an AI study buddy that knows this entire curriculum and can help you when you're stuck.
+
+---
+
+## Getting Started (2 Repos)
+
+You'll use **two repositories** — one for tracking, one for your code:
+
+### Repo 1: Fork This Repo (Progress Tracking)
+
+Fork this repository to get your own copy of the progress issues:
+
+1. Click the **Fork** button (top-right of this page)
+2. This creates `github.com/YOUR-USERNAME/bootcamp`
+3. Go to your fork's **Issues** tab — you'll see pre-created issues for every section
+4. Work through them in order, provide evidence, and close them as you go
+
+This fork is your **progress dashboard**. We can see your progress via the fork network.
+
+### Repo 2: Create Your Portfolio Repo (Your Code)
+
+In [Section 1.5](01-05-Your-First-Project), you'll create a separate public repo with a portfolio-friendly name:
+
+**Suggested names:**
+- `fullstack-projects` or `web-dev-portfolio` (Full Stack Track)
+- `test-automation-framework` or `qa-automation-portfolio` (Automation Track)
+
+This is what goes on your resume. It looks self-driven — no "bootcamp" in the name, no fork link visible.
+
+| Repo | Purpose | Who Sees It |
+|------|---------|-------------|
+| `YOUR-USERNAME/bootcamp` (fork) | Track progress with issues | You + instructors |
+| `YOUR-USERNAME/fullstack-projects` (fresh) | Your code portfolio | Employers + recruiters |
+
+---
+
+## Progress Tracking: Issue Sequence
+
+After forking, go to **your fork's Issues tab**. Work through them in order for your track.
+
+### Full Stack Developer Track — Issue Sequence
+
+| # | Issue | What You'll Complete |
+|---|-------|---------------------|
+| 1 | Section 1: Environment Setup | Terminal, Node.js, VS Code, Git, first push |
+| 2 | Section 2: HTML & CSS | Portfolio page (responsive) |
+| 3 | Section 3: JavaScript | Interactive Todo App |
+| 4 | Section 4: Node.js & npm | CLI Task Manager |
+| 5 | Section 5: Express.js API | Blog API with auth |
+| 6 | Section 6: React | Blog Frontend connected to API |
+| 7 | Section 7: Next.js | Full Stack App |
+| 8 | Section 8: Testing | Unit + E2E tests |
+| 9 | Section 9: Code Quality | ESLint, Prettier, Husky, TypeScript |
+| 10 | Section 10: CI/CD | GitHub Actions pipeline + Docker |
+| 11 | Section 11: AWS Hosting | App deployed to AWS (live URL) |
+| 12 | Section 12: Gemini Tutor | AI study buddy configured |
+| 13 | Section 13: Advanced Topics | Architecture, publishing, Tailwind, APIs |
+| 14 | Section 14: Advanced TypeScript | Professional TypeScript |
+
+### Automation Tester Track — Issue Sequence
+
+| # | Issue | What You'll Complete |
+|---|-------|---------------------|
+| 1 | Section 1: Environment Setup | Terminal, Node.js, VS Code, Git, first push |
+| 2 | Section 3: JavaScript | Variables, functions, async/await |
+| 3 | Section 4: Node.js & npm | Modules, packages, scripts |
+| 4 | Section 9.5: TypeScript | Types, interfaces (needed for Playwright) |
+| 5 | Section 15.1–15.5: Playwright + API + BDD | E2E, API tests, Cucumber |
+| 6 | Section 15.6–15.8: Visual, Perf, Data | Visual regression, k6, test data |
+| 7 | Section 15.9–15.11: CI/CD + Reports | Pipeline, Allure, accessibility |
+| 8 | Section 15.12: Full Test Suite | Complete framework (your portfolio) |
+
+Each issue has:
+- Detailed instructions on what to do
+- An evidence checklist (commit links, screenshots, live URLs)
+- A link to the next issue in the sequence
 
 ---
 
@@ -314,6 +387,11 @@ Complete these first in order — they set up your computer and teach you the la
 
 ## Start Here
 
-**Full Stack Track:** [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal)
+1. **Fork this repo** (click the Fork button at the top of this page)
+2. Go to your fork's **Issues** tab — find Issue #14 "Section 1: Environment Setup"
+3. Start reading [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal)
+4. When done, provide evidence on the issue and close it
+5. Follow the "Next" link to your next issue
 
-**Automation Tester Track:** Start the same way — [1.1 Understanding the Terminal](01-01-Understanding-the-Terminal), then continue through [1.2 Node.js](01-02-Installing-Node-js), [1.3 VS Code](01-03-Installing-VS-Code), [1.4 Git](01-04-Installing-Git), [1.5 Your First Project](01-05-Your-First-Project). Then Sections 3, 4, and [9.5 TypeScript](09-05-TypeScript-Introduction). Then [15.1 Automation Testing Overview](15-01-Automation-Testing-Overview).
+**Full Stack Track** starts at: Issue #14 → Section 1
+**Automation Tester Track** starts at: Issue #14 → Section 1 (then skip to Section 3)

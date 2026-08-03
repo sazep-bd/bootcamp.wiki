@@ -2,19 +2,21 @@
 
 ## Putting It All Together
 
-In this page, you'll use everything from Section 1 to create your personal bootcamp repository, push it to GitHub, and establish the workflow you'll use throughout.
+In this page, you'll create your personal portfolio repository — the one you show employers. This is separate from your bootcamp fork (which tracks progress with issues).
 
-> **Important:** You are creating a brand new repository on YOUR GitHub account. This is NOT a fork of the bootcamp wiki — it's your own project from scratch. The wiki is just a curriculum guide you read; your code lives in your own repo.
+> **Reminder: You have two repos.**
+> - `YOUR-USERNAME/bootcamp` (fork) — progress tracking via issues
+> - `YOUR-USERNAME/fullstack-projects` (created below) — your code portfolio
 
 ---
 
-## Why a Public Repository?
+## Why a Separate Portfolio Repo?
 
-- **Hiring managers check GitHub** — a history of commits shows you can code
-- **It proves consistency** — months of steady progress is impressive
-- **Easy to share** — just send the link in job applications
+- **No "bootcamp" in the name** — looks self-driven to employers
+- **No fork badge** — appears as your own initiative
+- **Clean commit history** — only your code, no curriculum files
+- **Portfolio-friendly** — this is what goes on your resume and LinkedIn
 - **Green contribution squares** — daily commits show up on your GitHub profile
-- **Free hosting** — GitHub Pages can host your portfolio site (Section 2.5)
 
 ---
 
@@ -24,8 +26,8 @@ Open your terminal and run:
 
 ```bash
 cd ~
-mkdir -p projects/fullstack-bootcamp
-cd projects/fullstack-bootcamp
+mkdir -p projects/fullstack-projects
+cd projects/fullstack-projects
 ```
 
 This creates a `fullstack-bootcamp` folder in your home directory.
@@ -142,14 +144,14 @@ git commit -m "feat: initial bootcamp setup with README and gitignore"
 
 1. Go to https://github.com
 2. Click the `+` icon → "New repository"
-3. Name: `fullstack-bootcamp`
-4. Description: "My full stack developer bootcamp — from zero to production"
+3. Name: `fullstack-projects` (or `test-automation-framework` for Automation Track)
+4. Description: "Full stack web development projects" (or "Test automation framework")
 5. **Keep it Public** — this is your portfolio for employers
 6. **Do NOT** check "Add a README file" (we already have one)
 7. **Do NOT** check "Add .gitignore" (we already have one)
 8. Click **"Create repository"**
 
-> **Note:** This repo belongs to YOU — it's on your personal GitHub account, completely independent of the bootcamp curriculum wiki. As you progress, this becomes a living portfolio showing your growth as a developer.
+> **Note:** Choose a name that sounds self-driven. Good: `fullstack-projects`, `web-dev-portfolio`, `test-automation-framework`. Bad: `bootcamp`, `course-work`, `homework`.
 
 ---
 
@@ -158,12 +160,12 @@ git commit -m "feat: initial bootcamp setup with README and gitignore"
 GitHub will show you commands. Use the SSH ones:
 
 ```bash
-git remote add origin git@github.com:YOUR-USERNAME/fullstack-bootcamp.git
+git remote add origin git@github.com:YOUR-USERNAME/fullstack-projects.git
 git branch -M main
 git push -u origin main
 ```
 
-Replace `YOUR-USERNAME` with your actual GitHub username (e.g., `git@github.com:janedoe/fullstack-bootcamp.git`).
+Replace `YOUR-USERNAME` with your actual GitHub username (e.g., `git@github.com:janedoe/fullstack-projects.git`).
 
 Refresh the GitHub page — you should see your files!
 
@@ -191,10 +193,10 @@ Let's confirm everything works end to end:
 
 ## Project Structure Going Forward
 
-As you progress through the bootcamp, your repo will grow:
+As you progress through the bootcamp, your portfolio repo will grow:
 
 ```
-fullstack-bootcamp/
+fullstack-projects/
 ├── README.md                  (progress tracker)
 ├── .gitignore
 ├── section-02-html-css/
@@ -222,12 +224,19 @@ From now on, this is your daily routine:
 
 ```
 1. Open terminal
-2. cd ~/projects/fullstack-bootcamp
+2. cd ~/projects/fullstack-projects
 3. code .                     (opens VS Code)
 4. Work on your code
 5. git add .                  (stage changes)
 6. git commit -m "message"   (save snapshot)
 7. git push                  (upload to GitHub)
+```
+
+When you finish a section:
+```
+8. Go to your bootcamp fork → Issues tab
+9. Comment with evidence (link to code in your portfolio repo, screenshot)
+10. Close the issue → follow the "Next" link
 ```
 
 Commit often! A good rule: commit whenever you complete a small, working piece.
