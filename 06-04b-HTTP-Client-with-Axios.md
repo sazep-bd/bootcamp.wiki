@@ -49,11 +49,11 @@ It was created in 2014 and has become the most popular HTTP library in the JavaS
 import axios from "axios";
 
 // fetch version
-const response = await fetch("https://api.example.com/posts");
+const response = await fetch("https://jsonplaceholder.typicode.com/posts");
 const data = await response.json(); // Manual JSON parsing
 
 // axios version — cleaner
-const { data } = await axios.get("https://api.example.com/posts");
+const { data } = await axios.get("https://jsonplaceholder.typicode.com/posts");
 // JSON is parsed automatically, data is directly available
 ```
 

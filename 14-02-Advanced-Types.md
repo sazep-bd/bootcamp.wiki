@@ -87,10 +87,10 @@ direction = "up";    // ✗ Error
 
 // const assertion — narrowest possible type
 const config = {
-  api: "https://api.example.com",
+  api: "https://jsonplaceholder.typicode.com",
   timeout: 5000,
 } as const;
-// Type: { readonly api: "https://api.example.com"; readonly timeout: 5000 }
+// Type: { readonly api: "https://jsonplaceholder.typicode.com"; readonly timeout: 5000 }
 // Without 'as const': { api: string; timeout: number }
 ```
 

@@ -169,13 +169,13 @@ console.log(os.totalmem()); // Total memory in bytes
 ### URL
 
 ```javascript
-const myUrl = new URL("https://example.com:8080/path?name=alice&age=28#section");
+const myUrl = new URL("https://jsonplaceholder.typicode.com:443/posts?userId=1&_limit=5#comments");
 
-console.log(myUrl.hostname);        // "example.com"
-console.log(myUrl.port);            // "8080"
-console.log(myUrl.pathname);        // "/path"
-console.log(myUrl.searchParams.get("name")); // "alice"
-console.log(myUrl.hash);            // "#section"
+console.log(myUrl.hostname);        // "jsonplaceholder.typicode.com"
+console.log(myUrl.port);            // "443"
+console.log(myUrl.pathname);        // "/posts"
+console.log(myUrl.searchParams.get("userId")); // "1"
+console.log(myUrl.hash);            // "#comments"
 ```
 
 ---

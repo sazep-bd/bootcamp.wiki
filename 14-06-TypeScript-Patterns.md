@@ -239,11 +239,11 @@ type Config = Record<string, { url: string; timeout: number }>;
 
 // satisfies checks the type without changing it
 const config = {
-  api: { url: "https://api.example.com", timeout: 5000 },
-  auth: { url: "https://auth.example.com", timeout: 3000 },
+  api: { url: "https://jsonplaceholder.typicode.com", timeout: 5000 },
+  auth: { url: "https://accounts.google.com", timeout: 3000 },
 } satisfies Config;
 
-// config.api.url is still "https://api.example.com" (literal), not string
+// config.api.url is still "https://jsonplaceholder.typicode.com" (literal), not string
 ```
 
 ### 4. Use `as const` for configuration objects

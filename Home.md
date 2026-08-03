@@ -12,6 +12,8 @@ Every section includes:
 - Hands-on exercises
 - Real-world project work
 
+> **Your Code Lives in YOUR Repo:** This wiki is the curriculum (read-only reference). You'll create your own public GitHub repository in [Section 1.5](01-05-Your-First-Project) where all your code lives. That repo becomes your portfolio — proof of your skills for job applications.
+
 > **Tip:** Create a [Gemini Gem Tutor](12-01-Gemini-Gem-Tutor-Setup) to have an AI study buddy that knows this entire curriculum and can help you when you're stuck.
 
 ---

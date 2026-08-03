@@ -80,7 +80,7 @@ Pending  →  Fulfilled (resolved with a value)
 // Mark function as async
 const fetchData = async () => {
     try {
-        const response = await fetch("https://api.example.com/data");
+        const response = await fetch("https://jsonplaceholder.typicode.com/todos/1");
         const data = await response.json();
         console.log(data);
         return data;
@@ -100,7 +100,7 @@ fetchData();
 // Mark function as async
 const fetchData = async () => {
     try {
-        const response = await fetch("https://api.example.com/data");
+        const response = await fetch("https://jsonplaceholder.typicode.com/posts/1");
         const data = await response.json();
         console.log(data);
         return data;
@@ -144,6 +144,19 @@ fetchData();
 We'll cover **axios** in [Section 6 — HTTP Client with Axios](06-04b-HTTP-Client-with-Axios) for production React apps. For now, `fetch` teaches you the fundamentals.
 
 > **Video:** [JavaScript Fetch API - A Complete Guide](https://www.youtube.com/watch?v=cuEtnrL9-H0) — Web Dev Simplified
+
+### Free APIs Used in This Bootcamp
+
+All code examples in this curriculum use real, free APIs you can hit right now:
+
+| API | URL | What it provides |
+|-----|-----|-----------------|
+| **JSONPlaceholder** | `https://jsonplaceholder.typicode.com` | Fake posts, users, comments, todos |
+| **REQ\|RES** | `https://reqres.in/api` | Fake users with avatars |
+| **PokéAPI** | `https://pokeapi.co/api/v2` | Pokémon data (fun to play with) |
+| **Open Meteo** | `https://api.open-meteo.com/v1/forecast` | Real weather data (no API key) |
+
+These are all free, require no signup, and have no rate limits for learning.
 
 ### GET Request (retrieve data)
 
@@ -192,7 +205,7 @@ const createUser = async (userData) => {
     }
 };
 
-createUser({ name: "Alice", email: "alice@example.com" });
+createUser({ name: "Alice", email: "alice@test.com" });
 ```
 
 ### Other HTTP Methods

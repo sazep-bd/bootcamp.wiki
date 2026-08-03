@@ -4,6 +4,18 @@
 
 In this page, you'll use everything from Section 1 to create your first real project, push it to GitHub, and establish the workflow you'll use throughout this bootcamp.
 
+> **Important:** You'll create your OWN public GitHub repository for this bootcamp. This is not a shared repo — it's YOUR personal portfolio. Every section's code lives here, and it becomes proof of your skills when applying for jobs.
+
+---
+
+## Why a Public Repository?
+
+- **Hiring managers check GitHub** — a history of commits shows you can code
+- **It proves consistency** — months of steady progress is impressive
+- **Easy to share** — just send the link in job applications
+- **Green contribution squares** — daily commits show up on your GitHub profile
+- **Free hosting** — GitHub Pages can host your portfolio site (Section 2.5)
+
 ---
 
 ## Step 1: Create the Project Folder
@@ -123,15 +135,19 @@ git commit -m "Initial commit: project setup with README and gitignore"
 
 ---
 
-## Step 7: Create a GitHub Repository
+## Step 7: Create YOUR GitHub Repository
+
+This is **your personal portfolio repo** — it will showcase your progress to future employers. Make it public so anyone can see your work.
 
 1. Go to https://github.com
 2. Click the `+` icon → "New repository"
-3. Name: `fullstack-bootcamp`
-4. Description: "My full stack developer bootcamp journey"
-5. Keep it **Public** (or Private if you prefer)
+3. Name: `fullstack-bootcamp` (or any name you like — this is YOUR repo)
+4. Description: "My full stack developer bootcamp journey — from zero to production"
+5. **Keep it Public** — recruiters and hiring managers will look at this
 6. **Do NOT** initialize with README (we already have one)
 7. Click "Create repository"
+
+> **Note:** This repo belongs to YOU — it's on your personal GitHub account. As you progress through the bootcamp, this becomes a living portfolio showing your growth. Employers love seeing a history of commits over weeks/months. It proves you can learn and ship code consistently.
 
 ---
 
@@ -145,7 +161,7 @@ git branch -M main
 git push -u origin main
 ```
 
-Replace `YOUR-USERNAME` with your actual GitHub username.
+Replace `YOUR-USERNAME` with your actual GitHub username (e.g., `git@github.com:janedoe/fullstack-bootcamp.git`).
 
 Refresh the GitHub page — you should see your files!
 
