@@ -6,6 +6,12 @@
 
 Think of it like a video game with save points — you can always go back to a previous save if something goes wrong.
 
+> **Video:** [Git and GitHub for Beginners — Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk) — freeCodeCamp (1 hour, covers everything)
+
+> **Video:** [Git Explained in 100 Seconds](https://www.youtube.com/watch?v=hwP7WQkmECE) — Fireship (quick concept overview)
+
+> **Video:** [Git Branching and Merging — Visualized](https://www.youtube.com/watch?v=Q1kHG842HoI) — Fireship
+
 **Why developers use Git:**
 - Track every change you make
 - Undo mistakes by going back to a previous version
