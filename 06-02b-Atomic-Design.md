@@ -1,4 +1,4 @@
-# 6.2b Atomic Design
+# 6.3 Atomic Design
 
 ## What is Atomic Design?
 

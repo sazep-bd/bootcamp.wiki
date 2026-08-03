@@ -1,4 +1,4 @@
-# 12. Gemini Gem Tutor Setup
+# 12.1 Gemini Gem Tutor Setup
 
 ## What is a Gemini Gem?
 

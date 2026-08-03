@@ -1,4 +1,4 @@
-# 13.2 Publishing npm Modules
+# 13.3 Publishing npm Modules
 
 ## Why Publish?
 

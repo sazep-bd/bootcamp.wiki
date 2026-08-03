@@ -1,4 +1,4 @@
-# 6.6 State Management with Zustand
+# 6.8 State Management with Zustand
 
 ## When Do You Need Global State?
 

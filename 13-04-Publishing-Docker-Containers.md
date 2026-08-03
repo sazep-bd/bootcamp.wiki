@@ -1,4 +1,4 @@
-# 13.3 Publishing Docker Containers
+# 13.4 Publishing Docker Containers
 
 ## Why Publish Docker Images?
 

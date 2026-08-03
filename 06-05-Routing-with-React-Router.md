@@ -1,4 +1,4 @@
-# 6.5 Routing with React Router
+# 6.7 Routing with React Router
 
 ## Why Routing?
 

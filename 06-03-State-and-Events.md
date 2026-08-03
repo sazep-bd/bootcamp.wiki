@@ -1,4 +1,4 @@
-# 6.3 State and Events
+# 6.4 State and Events
 
 ## What is State?
 

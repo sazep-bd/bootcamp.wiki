@@ -1,4 +1,4 @@
-# 6.4b HTTP Client with Axios
+# 6.6 HTTP Client with Axios
 
 ## What is Axios?
 

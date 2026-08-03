@@ -1,4 +1,4 @@
-# 6.7 Styling with Tailwind CSS
+# 6.9 Styling with Tailwind CSS
 
 ## What is Tailwind CSS?
 

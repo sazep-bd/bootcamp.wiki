@@ -1,4 +1,4 @@
-# 13.4 Application Architecture
+# 13.1 Application Architecture
 
 ## Why Architecture Matters
 

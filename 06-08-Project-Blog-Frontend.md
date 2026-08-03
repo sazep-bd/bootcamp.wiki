@@ -1,4 +1,4 @@
-# 6.8 Project: Blog Frontend
+# 6.10 Project: Blog Frontend
 
 ## Overview
 

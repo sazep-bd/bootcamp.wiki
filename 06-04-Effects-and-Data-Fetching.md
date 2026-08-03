@@ -1,4 +1,4 @@
-# 6.4 Effects and Data Fetching
+# 6.5 Effects and Data Fetching
 
 ## What is useEffect?
 

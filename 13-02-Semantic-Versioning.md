@@ -1,4 +1,4 @@
-# 13.1 Semantic Versioning
+# 13.2 Semantic Versioning
 
 ## What is Semantic Versioning?
 
