@@ -386,6 +386,12 @@ Complete these first in order — they set up your computer and teach you the la
 
 ---
 
+## [Official References](Official-References)
+
+Every tool, framework, and standard in this bootcamp with links to official documentation.
+
+---
+
 ## Start Here
 
 1. **Fork this repo** (click the Fork button at the top of this page)

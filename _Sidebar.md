@@ -125,6 +125,10 @@
 
 ---
 
+**[Official References](Official-References)** — All tools & docs
+
+---
+
 ### Automation Tester Track
 
 **15. Test Automation**
