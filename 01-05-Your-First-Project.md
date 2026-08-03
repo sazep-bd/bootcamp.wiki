@@ -2,9 +2,9 @@
 
 ## Putting It All Together
 
-In this page, you'll use everything from Section 1 to create your first real project, push it to GitHub, and establish the workflow you'll use throughout this bootcamp.
+In this page, you'll use everything from Section 1 to create your personal bootcamp repository, push it to GitHub, and establish the workflow you'll use throughout.
 
-> **Important:** You'll create your OWN public GitHub repository for this bootcamp. This is not a shared repo — it's YOUR personal portfolio. Every section's code lives here, and it becomes proof of your skills when applying for jobs.
+> **Important:** You are creating a brand new repository on YOUR GitHub account. This is NOT a fork of the bootcamp wiki — it's your own project from scratch. The wiki is just a curriculum guide you read; your code lives in your own repo.
 
 ---
 
@@ -24,11 +24,11 @@ Open your terminal and run:
 
 ```bash
 cd ~
-mkdir -p projects/bootcamp
-cd projects/bootcamp
+mkdir -p projects/fullstack-bootcamp
+cd projects/fullstack-bootcamp
 ```
 
-This creates a `projects/bootcamp` folder in your home directory. All bootcamp projects will live here.
+This creates a `fullstack-bootcamp` folder in your home directory.
 
 ---
 
@@ -38,7 +38,7 @@ This creates a `projects/bootcamp` folder in your home directory. All bootcamp p
 git init
 ```
 
-You should see: `Initialized empty Git repository in .../bootcamp/.git/`
+You should see: `Initialized empty Git repository in .../fullstack-bootcamp/.git/`
 
 ---
 
@@ -66,7 +66,7 @@ Click on `README.md` and add:
 
 My journey from zero to full stack developer.
 
-## Sections Completed
+## Progress
 
 - [ ] Section 1: Environment Setup
 - [ ] Section 2: HTML & CSS
@@ -79,6 +79,9 @@ My journey from zero to full stack developer.
 - [ ] Section 9: Code Quality
 - [ ] Section 10: CI/CD
 - [ ] Section 11: AWS Hosting
+- [ ] Section 12: AI Learning
+- [ ] Section 13: Advanced Topics
+- [ ] Section 14: Advanced TypeScript
 
 ## Start Date
 
@@ -130,24 +133,23 @@ git status
 You should see both files listed as "new file". Now commit:
 
 ```bash
-git commit -m "Initial commit: project setup with README and gitignore"
+git commit -m "feat: initial bootcamp setup with README and gitignore"
 ```
 
 ---
 
 ## Step 7: Create YOUR GitHub Repository
 
-This is **your personal portfolio repo** — it will showcase your progress to future employers. Make it public so anyone can see your work.
-
 1. Go to https://github.com
 2. Click the `+` icon → "New repository"
-3. Name: `fullstack-bootcamp` (or any name you like — this is YOUR repo)
-4. Description: "My full stack developer bootcamp journey — from zero to production"
-5. **Keep it Public** — recruiters and hiring managers will look at this
-6. **Do NOT** initialize with README (we already have one)
-7. Click "Create repository"
+3. Name: `fullstack-bootcamp`
+4. Description: "My full stack developer bootcamp — from zero to production"
+5. **Keep it Public** — this is your portfolio for employers
+6. **Do NOT** check "Add a README file" (we already have one)
+7. **Do NOT** check "Add .gitignore" (we already have one)
+8. Click **"Create repository"**
 
-> **Note:** This repo belongs to YOU — it's on your personal GitHub account. As you progress through the bootcamp, this becomes a living portfolio showing your growth. Employers love seeing a history of commits over weeks/months. It proves you can learn and ship code consistently.
+> **Note:** This repo belongs to YOU — it's on your personal GitHub account, completely independent of the bootcamp curriculum wiki. As you progress, this becomes a living portfolio showing your growth as a developer.
 
 ---
 
@@ -179,7 +181,7 @@ Let's confirm everything works end to end:
 2. Stage, commit, and push:
    ```bash
    git add README.md
-   git commit -m "Complete Section 1: Environment Setup"
+   git commit -m "docs: complete Section 1 - Environment Setup"
    git push
    ```
 
@@ -189,11 +191,11 @@ Let's confirm everything works end to end:
 
 ## Project Structure Going Forward
 
-As you progress through the bootcamp, your project will grow:
+As you progress through the bootcamp, your repo will grow:
 
 ```
-bootcamp/
-├── README.md
+fullstack-bootcamp/
+├── README.md                  (progress tracker)
 ├── .gitignore
 ├── section-02-html-css/
 │   └── portfolio/
@@ -220,7 +222,7 @@ From now on, this is your daily routine:
 
 ```
 1. Open terminal
-2. cd ~/projects/bootcamp
+2. cd ~/projects/fullstack-bootcamp
 3. code .                     (opens VS Code)
 4. Work on your code
 5. git add .                  (stage changes)
@@ -239,6 +241,7 @@ Commit often! A good rule: commit whenever you complete a small, working piece.
 3. **Push daily** — Your code is backed up on GitHub
 4. **Don't be afraid to break things** — Git lets you undo anything
 5. **Use the terminal** — It gets easier with practice
+6. **Check off progress** — Update the README checkboxes as you complete sections
 
 ---
 
@@ -253,7 +256,7 @@ Confirm you have:
 - [ ] Git installed and configured
 - [ ] GitHub account created
 - [ ] SSH key connected
-- [ ] First project created and pushed to GitHub
+- [ ] Your own repo created and pushed to GitHub
 
 If any of these don't work, go back to the relevant page and troubleshoot before moving on.
 
@@ -261,7 +264,7 @@ If any of these don't work, go back to the relevant page and troubleshoot before
 
 ## What's Next?
 
-You now have a complete development environment. In Section 2, you'll start building things — beginning with HTML and CSS to create web pages.
+You now have a complete development environment and your own portfolio repo. In Section 2, you'll start building things — beginning with HTML and CSS to create web pages.
 
 ---
 
