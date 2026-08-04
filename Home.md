@@ -27,7 +27,7 @@ Every section includes:
 - Real-world project work
 - YouTube video links for complex concepts
 
-> **Tip:** Create a [Gemini Tutor](Gemini-Tutor-Setup) to have an AI study buddy that knows this entire curriculum and can help you when you're stuck.
+> **Tip:** Use the [Bootcamp AI Tutor Gem](https://gemini.google.com/gem/dff98c1f982f) — a pre-configured AI study buddy that knows all three tracks. Or [create your own](Gemini-Tutor-Setup) with custom instructions.
 
 ---
 
