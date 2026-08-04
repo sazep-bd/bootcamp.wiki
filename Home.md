@@ -535,6 +535,7 @@ Complete these first in order:
 | 16.12 | [CI/CD with EAS](16-12-CICD-with-EAS) | EAS Build, EAS Submit, OTA updates, GitHub Actions |
 | 16.13 | [Publishing to App Stores](16-13-Publishing-to-App-Stores) | Apple App Store, Google Play, certificates, review process |
 | 16.14 | [Project: Full Mobile App](16-14-Project-Full-Mobile-App) | Complete app built, tested, and published |
+| 16.15 | [Mobile CI/CD Alternatives](16-15-Mobile-CICD-Alternatives) | Fastlane, Bitrise, Codemagic, GitHub Actions, Firebase |
 
 ---
 

@@ -151,6 +151,11 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 | EAS Build | [docs.expo.dev/build/introduction](https://docs.expo.dev/build/introduction/) | Cloud builds for iOS/Android |
 | EAS Submit | [docs.expo.dev/submit/introduction](https://docs.expo.dev/submit/introduction/) | Auto-submit to App Store/Play Store |
 | EAS Update | [docs.expo.dev/eas-update/introduction](https://docs.expo.dev/eas-update/introduction/) | Over-the-air updates |
+| Fastlane | [docs.fastlane.tools](https://docs.fastlane.tools/) | Mobile automation (build, sign, deploy) |
+| Fastlane Match | [docs.fastlane.tools/actions/match](https://docs.fastlane.tools/actions/match/) | iOS code signing management |
+| Bitrise | [devcenter.bitrise.io](https://devcenter.bitrise.io/) | Mobile-first CI/CD platform |
+| Codemagic | [docs.codemagic.io](https://docs.codemagic.io/) | Cloud CI/CD for mobile |
+| Firebase App Distribution | [firebase.google.com/docs/app-distribution](https://firebase.google.com/docs/app-distribution) | Beta distribution |
 
 ---
 
