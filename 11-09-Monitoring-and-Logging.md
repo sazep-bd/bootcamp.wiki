@@ -123,4 +123,4 @@ ALB/ECS uses this to detect unhealthy containers and replace them.
 
 ---
 
-**Next:** [12.1 Gemini Gem Tutor Setup →](12-01-Gemini-Gem-Tutor-Setup)
+**Next:** [13.1 Application Architecture →](13-01-Application-Architecture)

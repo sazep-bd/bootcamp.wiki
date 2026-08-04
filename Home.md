@@ -27,7 +27,7 @@ Every section includes:
 - Real-world project work
 - YouTube video links for complex concepts
 
-> **Tip:** Create a [Gemini Gem Tutor](12-01-Gemini-Gem-Tutor-Setup) to have an AI study buddy that knows this entire curriculum and can help you when you're stuck.
+> **Tip:** Create a [Gemini Tutor](Gemini-Tutor-Setup) to have an AI study buddy that knows this entire curriculum and can help you when you're stuck.
 
 ---
 
@@ -292,14 +292,6 @@ Get your computer ready for development.
 
 ---
 
-### Section 12: AI-Assisted Learning
-
-| # | Page | What You'll Learn |
-|---|------|-------------------|
-| 12.1 | [Gemini Gem Tutor Setup](12-01-Gemini-Gem-Tutor-Setup) | Create a custom AI tutor for this bootcamp |
-
----
-
 ### Section 13: Advanced Topics (Job-Ready)
 
 | # | Page | What You'll Learn |
@@ -479,6 +471,10 @@ Complete these first in order:
 ## [Official References](Official-References)
 
 Every tool, framework, and standard in this bootcamp with links to official documentation.
+
+## [Gemini AI Tutor](Gemini-Tutor-Setup)
+
+Create a custom AI study buddy that knows all three tracks.
 
 ---
 

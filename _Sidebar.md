@@ -103,8 +103,8 @@
 
 ### Supplementary
 
-**12. AI Learning**
-- [12.1 Gemini Tutor](12-01-Gemini-Gem-Tutor-Setup)
+**[Official References](Official-References)** — All tools & docs
+**[Gemini AI Tutor](Gemini-Tutor-Setup)** — AI study buddy
 
 **13. Advanced Topics**
 - [13.1 Architecture](13-01-Application-Architecture)
