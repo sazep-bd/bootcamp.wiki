@@ -76,6 +76,18 @@ ISTQB (International Software Testing Qualifications Board) is the globally reco
 | Playwright Certification | [ray.run/certificate](https://ray.run/certificate) | Playwright-specific knowledge |
 | Ministry of Testing Dojo | [ministryoftesting.com/dojo](https://www.ministryoftesting.com/dojo) | Testing community + courses |
 
+### Mobile Testing Certifications
+
+If mobile QA is your target role:
+
+| Certification | Link | Cost | What It Validates |
+|---------------|------|------|-------------------|
+| ISTQB Mobile Application Testing | [istqb.org/certifications/mobile-tester](https://www.istqb.org/certifications/mobile-tester) | ~$250 | Mobile-specific test strategies and challenges |
+| Appium Mobile Testing (TAU) | [testautomationu.applitools.com](https://testautomationu.applitools.com/appium-javascript-tutorial/) | Free | Appium fundamentals with JavaScript |
+| BrowserStack Certified Professional | [browserstack.com/learn](https://www.browserstack.com/guide) | Free | Cloud device testing knowledge |
+
+> **Strongest combo for mobile QA roles:** ISTQB Foundation + ISTQB Mobile Testing + public repo with Appium tests + Maestro flows.
+
 ---
 
 ## Track 3: AWS Developer

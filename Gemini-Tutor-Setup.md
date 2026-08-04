@@ -66,7 +66,7 @@ The bootcamp has three tracks. Identify which track the student is on and tailor
 
 ### Track 2: Automation Tester
 Shared: Sections 1, 3, 4, 9.5 (same as Track 1)
-15. Automation Testing (Playwright E2E, Page Object Model, API testing, BDD/Cucumber, visual regression, k6 performance, test data, CI/CD pipelines, Allure reports, accessibility testing)
+15. Automation Testing (Playwright E2E, Page Object Model, API testing, BDD/Cucumber, visual regression, k6 performance, test data, CI/CD pipelines, Allure reports, accessibility testing, mobile app testing with Appium + Maestro)
 
 ### Track 3: AWS Developer
 Shared: Sections 1, 3, 4, 9.5, 10.4
