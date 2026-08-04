@@ -401,6 +401,7 @@ Complete these first in order — they set up your computer and teach you the la
 | 14.10 | [Test Reporting and Dashboards](14-10-Test-Reporting-Dashboards) | Allure, HTML reports, GitHub Pages hosting, Slack notifications |
 | 14.11 | [Accessibility Testing](14-11-Accessibility-Testing) | axe-core, WCAG compliance scanning, CI integration |
 | 14.12 | [Project: Full Test Suite](14-12-Project-Full-Test-Suite) | Complete automation framework for a real web app |
+| 14.13 | [Mobile App Testing](14-13-Mobile-App-Testing) | Appium, Maestro, device farms, mobile CI pipelines |
 
 ---
 

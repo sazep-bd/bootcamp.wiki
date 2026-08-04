@@ -150,6 +150,7 @@
 - [14.10 Reporting](14-10-Test-Reporting-Dashboards)
 - [14.11 Accessibility](14-11-Accessibility-Testing)
 - [14.12 Full Suite Project](14-12-Project-Full-Test-Suite)
+- [14.13 Mobile App Testing](14-13-Mobile-App-Testing)
 
 ---
 

@@ -113,6 +113,10 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 | React Native Testing Library | [callstack.github.io/react-native-testing-library](https://callstack.github.io/react-native-testing-library/) | Component testing (mobile) |
 | Detox | [wix.github.io/Detox](https://wix.github.io/Detox/) | E2E testing for React Native |
 | Maestro | [maestro.mobile.dev](https://maestro.mobile.dev/) | Simple mobile E2E testing |
+| Appium | [appium.io/docs](https://appium.io/docs/en/latest/) | Cross-platform mobile automation |
+| WebDriverIO | [webdriver.io](https://webdriver.io/) | Appium/Selenium JavaScript client |
+| BrowserStack App Automate | [browserstack.com/app-automate](https://www.browserstack.com/app-automate) | Cloud device farm |
+| Sauce Labs | [docs.saucelabs.com](https://docs.saucelabs.com/) | Cloud device testing |
 | Supertest | [github.com/ladjs/supertest](https://github.com/ladjs/supertest) | HTTP assertion library |
 | Cucumber.js | [github.com/cucumber/cucumber-js](https://github.com/cucumber/cucumber-js) | BDD framework |
 | Gherkin Reference | [cucumber.io/docs/gherkin/reference](https://cucumber.io/docs/gherkin/reference/) | Gherkin syntax |
