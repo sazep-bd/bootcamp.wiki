@@ -106,7 +106,7 @@ Before starting Section 15, you MUST have completed:
 
 - [x] **Section 1** (all of it): Terminal, Node.js, VS Code, Git installed and working
 - [x] **Section 3** (3.1–3.6): JavaScript — variables, functions, arrays, objects, async/await
-- [x] **Section 4** (4.1–4.2): Node.js modules and npm package management
+- [x] **Section 4** (4.1–4.3): Node.js modules, npm, and environment variables
 - [x] **Section 9.5**: TypeScript basics — types, interfaces (Playwright uses TypeScript)
 
 **How to verify you're ready:**

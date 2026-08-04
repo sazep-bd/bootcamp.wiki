@@ -366,7 +366,7 @@ Complete these first in order — they set up your computer and teach you the la
 |------|---------|-------|-------------------|
 | 1 | [Environment Setup](01-01-Understanding-the-Terminal) | 1.1–1.5 | Terminal, Node.js, VS Code, Git, your GitHub repo |
 | 2 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | 3.1–3.6 | Variables, functions, async/await (the language your tests use) |
-| 3 | [Node.js & npm](04-01-Node-js-Basics) | 4.1–4.2 | Running scripts, installing packages (how Playwright works) |
+| 3 | [Node.js & npm](04-01-Node-js-Basics) | 4.1–4.3 | Running scripts, installing packages, environment variables |
 | 4 | [TypeScript Introduction](09-05-TypeScript-Introduction) | 9.5 | Types, interfaces — Playwright tests are written in TypeScript |
 
 > **Do not skip these.** You cannot write automation without Node.js installed, VS Code configured, and JavaScript understood. Section 1 takes 2-3 days. Section 3 takes 1-2 weeks. Section 4 takes 2-3 days. Section 9.5 takes 1 day.
