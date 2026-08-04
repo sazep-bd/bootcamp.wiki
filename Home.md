@@ -460,6 +460,7 @@ Complete these first in order:
 | 16.11 | [CI/CD on AWS](16-11-CICD-on-AWS) | GitHub Actions + AWS, CodePipeline, blue-green deployments |
 | 16.12 | [Observability](16-12-Observability) | CloudWatch Logs/Metrics, X-Ray tracing, alarms, dashboards |
 | 16.13 | [Project: Serverless Application](16-13-Project-Serverless-App) | Complete event-driven app with CDK, Lambda, DynamoDB, API GW |
+| 16.14 | [CloudFormation, SAM, and Alternatives](16-14-CloudFormation-SAM-and-Alternatives) | CloudFormation, SAM, Terraform, Serverless Framework, SST |
 
 ---
 
