@@ -27,7 +27,7 @@ Think of it as a study buddy that:
 
 1. Click the **Gem Manager** (left sidebar or hamburger menu)
 2. Click **"New Gem"**
-3. Give it a name: **"Full Stack Bootcamp Tutor"**
+3. Give it a name: **"Bootcamp Tutor"**
 
 ---
 
