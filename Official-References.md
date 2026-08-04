@@ -38,13 +38,22 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 | Tool | Official Docs | What It Is |
 |------|--------------|------------|
 | React | [react.dev](https://react.dev/) | UI library |
+| React Native | [reactnative.dev](https://reactnative.dev/) | Mobile framework (iOS + Android) |
+| Expo | [docs.expo.dev](https://docs.expo.dev/) | React Native platform & tooling |
 | Next.js | [nextjs.org/docs](https://nextjs.org/docs) | React framework (full stack) |
-| React Router | [reactrouter.com](https://reactrouter.com/) | Client-side routing |
+| React Router | [reactrouter.com](https://reactrouter.com/) | Client-side routing (web) |
+| React Navigation | [reactnavigation.org](https://reactnavigation.org/) | Mobile navigation (React Native) |
 | Zustand | [github.com/pmndrs/zustand](https://github.com/pmndrs/zustand) | State management |
-| Tailwind CSS | [tailwindcss.com/docs](https://tailwindcss.com/docs) | Utility-first CSS |
+| TanStack Query | [tanstack.com/query](https://tanstack.com/query/latest) | Data fetching / caching |
+| React Hook Form | [react-hook-form.com](https://react-hook-form.com/) | Form management |
+| Tailwind CSS | [tailwindcss.com/docs](https://tailwindcss.com/docs) | Utility-first CSS (web) |
+| NativeWind | [nativewind.dev](https://www.nativewind.dev/) | Tailwind CSS for React Native |
 | shadcn/ui | [ui.shadcn.com](https://ui.shadcn.com/) | Component library (Tailwind + Radix) |
 | Headless UI | [headlessui.com](https://headlessui.com/) | Unstyled accessible components |
 | Radix UI | [radix-ui.com](https://www.radix-ui.com/) | Accessible component primitives |
+| React Native Reanimated | [docs.swmansion.com/react-native-reanimated](https://docs.swmansion.com/react-native-reanimated/) | Animations for React Native |
+| React Native Gesture Handler | [docs.swmansion.com/react-native-gesture-handler](https://docs.swmansion.com/react-native-gesture-handler/) | Touch gestures for React Native |
+| Lottie React Native | [github.com/lottie-react-native](https://github.com/lottie-react-native/lottie-react-native) | Complex animations from After Effects |
 
 ---
 
@@ -100,7 +109,10 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 |------|--------------|------------|
 | Vitest | [vitest.dev](https://vitest.dev/) | Unit test runner |
 | Playwright | [playwright.dev](https://playwright.dev/) | Browser automation / E2E testing |
-| React Testing Library | [testing-library.com/docs/react-testing-library](https://testing-library.com/docs/react-testing-library/intro/) | Component testing |
+| React Testing Library | [testing-library.com/docs/react-testing-library](https://testing-library.com/docs/react-testing-library/intro/) | Component testing (web) |
+| React Native Testing Library | [callstack.github.io/react-native-testing-library](https://callstack.github.io/react-native-testing-library/) | Component testing (mobile) |
+| Detox | [wix.github.io/Detox](https://wix.github.io/Detox/) | E2E testing for React Native |
+| Maestro | [maestro.mobile.dev](https://maestro.mobile.dev/) | Simple mobile E2E testing |
 | Supertest | [github.com/ladjs/supertest](https://github.com/ladjs/supertest) | HTTP assertion library |
 | Cucumber.js | [github.com/cucumber/cucumber-js](https://github.com/cucumber/cucumber-js) | BDD framework |
 | Gherkin Reference | [cucumber.io/docs/gherkin/reference](https://cucumber.io/docs/gherkin/reference/) | Gherkin syntax |
@@ -135,6 +147,21 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 | Docker Compose | [docs.docker.com/compose](https://docs.docker.com/compose/) | Multi-container orchestration |
 | Docker Hub | [hub.docker.com](https://hub.docker.com/) | Container registry |
 | GitHub Container Registry | [docs.github.com/en/packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) | GitHub container registry |
+| EAS (Expo Application Services) | [docs.expo.dev/eas](https://docs.expo.dev/eas/) | Mobile CI/CD (build, submit, update) |
+| EAS Build | [docs.expo.dev/build/introduction](https://docs.expo.dev/build/introduction/) | Cloud builds for iOS/Android |
+| EAS Submit | [docs.expo.dev/submit/introduction](https://docs.expo.dev/submit/introduction/) | Auto-submit to App Store/Play Store |
+| EAS Update | [docs.expo.dev/eas-update/introduction](https://docs.expo.dev/eas-update/introduction/) | Over-the-air updates |
+
+---
+
+## App Stores
+
+| Platform | Official Docs | What It Is |
+|----------|--------------|------------|
+| Apple App Store Connect | [appstoreconnect.apple.com](https://appstoreconnect.apple.com/) | iOS app management |
+| Apple Developer Program | [developer.apple.com/programs](https://developer.apple.com/programs/) | iOS publishing ($99/year) |
+| Google Play Console | [play.google.com/console](https://play.google.com/console/) | Android app management |
+| TestFlight | [developer.apple.com/testflight](https://developer.apple.com/testflight/) | iOS beta testing |
 
 ---
 

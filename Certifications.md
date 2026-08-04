@@ -163,5 +163,40 @@ This track is specifically designed to prepare you for the **AWS Certified Devel
 | Full Stack | AWS Cloud Practitioner + freeCodeCamp certs | $100 + free | 2-4 weeks |
 | Automation Tester | ISTQB Foundation (CTFL) | $250 | 3-4 weeks |
 | AWS Developer | AWS Developer Associate (DVA-C02) | $150 | 4-6 weeks |
+| React Native | Meta React Native Specialization + freeCodeCamp | ~$50/month + free | 4-6 weeks |
 
 Your bootcamp projects + a certification = a strong entry-level application.
+
+---
+
+## Track 4: React Native Developer
+
+### Recommended Certifications
+
+| Certification | Provider | Cost | Level | Relevance |
+|---------------|----------|------|-------|-----------|
+| **Meta React Native Specialization** | Coursera/Meta | ~$50/month | Professional | Directly aligned — React Native, testing, deployment |
+| **freeCodeCamp Front End Libraries** | freeCodeCamp | Free | Self-paced | React fundamentals (shared with RN) |
+| **Google Associate Android Developer** | Google | $149 | Associate | Android-specific knowledge (complements RN) |
+| **AWS Cloud Practitioner** | AWS | $100 | Foundational | If your app has a cloud backend |
+
+### Free Resources for React Native
+
+| Resource | Link | What It Covers |
+|----------|------|----------------|
+| React Native docs | [reactnative.dev](https://reactnative.dev/) | Official documentation |
+| Expo docs | [docs.expo.dev](https://docs.expo.dev/) | Expo framework docs |
+| freeCodeCamp Front End | [freecodecamp.org/learn](https://www.freecodecamp.org/learn/front-end-development-libraries/) | React certification (free) |
+| Reactiive (YouTube) | [youtube.com/@Reactiive](https://www.youtube.com/@Reactiive) | React Native tutorials |
+| Simon Grimm (YouTube) | [youtube.com/@galaxaborede](https://www.youtube.com/@galaxiesdev) | Expo + RN advanced |
+| Expo Blog | [blog.expo.dev](https://blog.expo.dev/) | Latest features and guides |
+
+### Portfolio Is Your Best Certification
+
+For mobile developers, a **published app** is worth more than any certificate:
+
+- An app on the App Store / Play Store that people can download
+- Open-source code on GitHub showing clean architecture
+- Screenshots + video demo in your README
+
+Hiring managers for mobile roles care more about "show me your app" than paper credentials.

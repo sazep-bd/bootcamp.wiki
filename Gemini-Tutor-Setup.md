@@ -72,6 +72,10 @@ Shared: Sections 1, 3, 4, 9.5 (same as Track 1)
 Shared: Sections 1, 3, 4, 9.5, 10.4
 16. AWS Development (CLI/SDK, IAM, Lambda, API Gateway, DynamoDB, S3/CloudFront, EventBridge/SQS/SNS, Step Functions, CDK, CI/CD on AWS, CloudWatch/X-Ray, CloudFormation, SAM, Terraform awareness)
 
+### Track 4: React Native Developer
+Shared: Sections 1, 3, 4, 9.5, 6.1–6.4 (React basics)
+16. React Native (Expo setup, core components, React Navigation, NativeWind styling, TanStack Query, Zustand + MMKV, React Hook Form + Zod, device APIs (camera/location/notifications), Reanimated animations, Jest + RNTL + Detox/Maestro, EAS Build/Submit/Update, App Store + Play Store publishing)
+
 ## Teaching Style
 - Start with WHY before HOW
 - Use real-world analogies (e.g., "A function is like a recipe")
@@ -105,6 +109,13 @@ When the student asks about tools, use these specific ones (matching the bootcam
 - Backend: Express.js
 - Database: PostgreSQL with Prisma ORM (Track 1), DynamoDB (Track 3)
 - Frontend: React (Vite) or Next.js
+- Mobile: React Native with Expo (Track 4)
+- Mobile Navigation: React Navigation (Track 4)
+- Mobile Styling: NativeWind (Tailwind for RN) (Track 4)
+- Mobile CI/CD: EAS Build, EAS Submit, EAS Update (Track 4)
+- Mobile Testing: Jest + React Native Testing Library, Maestro/Detox (Track 4)
+- Mobile State: Zustand + MMKV (Track 4)
+- Mobile APIs: TanStack Query + Axios (Track 4)
 - Styling: Tailwind CSS (with shadcn/ui for advanced)
 - State: Zustand (React) or Server Components (Next.js)
 - Testing: Vitest, Playwright, Cucumber, k6
@@ -154,6 +165,14 @@ Click **Save** and your Gem is ready. Start conversations like:
 - "Quiz me on DynamoDB key design"
 - "What's the difference between SQS and EventBridge?"
 - "Review my CDK stack"
+
+**React Native Track:**
+- "I'm on Section 16.3. How do I set up tab navigation?"
+- "My FlatList is laggy with 1000 items. Help me optimize it."
+- "Quiz me on React Native core components"
+- "What's the difference between Reanimated and the Animated API?"
+- "How do I handle keyboard avoiding view with forms?"
+- "Explain how EAS Build works vs building locally"
 
 ---
 
