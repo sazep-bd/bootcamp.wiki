@@ -201,7 +201,7 @@ const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
 - [ ] Conventional commit messages enforced
 - [ ] TypeScript basics understood
 
-> **Ready for more?** [Section 14: Advanced TypeScript](14-01-TypeScript-Project-Setup) takes you from basics to professional-level TypeScript — advanced types, generics, React patterns, and industry best practices.
+> **Ready for more?** [Section 14: Advanced TypeScript](13-01-TypeScript-Project-Setup) takes you from basics to professional-level TypeScript — advanced types, generics, React patterns, and industry best practices.
 
 ---
 

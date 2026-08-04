@@ -114,7 +114,7 @@ This file locks the exact version of every package (and their sub-dependencies).
 
 Versions follow: `MAJOR.MINOR.PATCH`
 
-> **Note:** SemVer is a contract between package authors and consumers. When you see `^1.6.0` in your package.json, it means "I trust this author to not break my code with minor updates." We cover SemVer in depth in the [Advanced Topics: Semantic Versioning](13-02-Semantic-Versioning) page.
+> **Note:** SemVer is a contract between package authors and consumers. When you see `^1.6.0` in your package.json, it means "I trust this author to not break my code with minor updates." We cover SemVer in depth in the [Advanced Topics: Semantic Versioning](12-02-Semantic-Versioning) page.
 
 > **Video:** [Semantic Versioning Explained](https://www.youtube.com/watch?v=QMUSkra7Blk) — Codevolution
 

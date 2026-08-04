@@ -106,27 +106,27 @@
 **[Official References](Official-References)** — All tools & docs
 **[Gemini AI Tutor](Gemini-Tutor-Setup)** — AI study buddy
 
-**13. Advanced Topics**
-- [13.1 Architecture](13-01-Application-Architecture)
-- [13.2 Semantic Versioning](13-02-Semantic-Versioning)
-- [13.3 npm Publishing](13-03-Publishing-npm-Modules)
-- [13.4 Docker Publishing](13-04-Publishing-Docker-Containers)
-- [13.5 Advanced Tailwind](13-05-Advanced-Tailwind-CSS)
-- [13.6 Advanced REST API](13-06-Advanced-REST-API-Design)
-- [13.7 Headless CMS & GraphQL](13-07-Headless-CMS-and-GraphQL)
-- [13.8 Security & Debugging](13-08-Web-Security-and-Debugging)
-- [13.9 Date & Time](13-09-Date-Time-Handling)
-- [13.10 Debugging](13-10-Debugging-Techniques)
-- [13.11 HTTP Deep Dive](13-11-HTTP-Deep-Dive)
-- [13.12 Shell Scripting](13-12-Shell-Scripting-Basics)
+**12. Advanced Topics**
+- [12.1 Architecture](12-01-Application-Architecture)
+- [12.2 Semantic Versioning](12-02-Semantic-Versioning)
+- [12.3 npm Publishing](12-03-Publishing-npm-Modules)
+- [12.4 Docker Publishing](12-04-Publishing-Docker-Containers)
+- [12.5 Advanced Tailwind](12-05-Advanced-Tailwind-CSS)
+- [12.6 Advanced REST API](12-06-Advanced-REST-API-Design)
+- [12.7 Headless CMS & GraphQL](12-07-Headless-CMS-and-GraphQL)
+- [12.8 Security & Debugging](12-08-Web-Security-and-Debugging)
+- [12.9 Date & Time](12-09-Date-Time-Handling)
+- [12.10 Debugging](12-10-Debugging-Techniques)
+- [12.11 HTTP Deep Dive](12-11-HTTP-Deep-Dive)
+- [12.12 Shell Scripting](12-12-Shell-Scripting-Basics)
 
-**14. Advanced TypeScript**
-- [14.1 TS Project Setup](14-01-TypeScript-Project-Setup)
-- [14.2 Advanced Types](14-02-Advanced-Types)
-- [14.3 Generics](14-03-Generics-Deep-Dive)
-- [14.4 TS + React](14-04-TypeScript-with-React)
-- [14.5 TS + Express](14-05-TypeScript-with-Express)
-- [14.6 TS Patterns](14-06-TypeScript-Patterns)
+**13. Advanced TypeScript**
+- [13.1 TS Project Setup](13-01-TypeScript-Project-Setup)
+- [13.2 Advanced Types](13-02-Advanced-Types)
+- [13.3 Generics](13-03-Generics-Deep-Dive)
+- [13.4 TS + React](13-04-TypeScript-with-React)
+- [13.5 TS + Express](13-05-TypeScript-with-Express)
+- [13.6 TS Patterns](13-06-TypeScript-Patterns)
 
 ---
 
@@ -136,36 +136,36 @@
 
 ### Automation Tester Track
 
-**15. Test Automation**
-- [15.1 Overview](15-01-Automation-Testing-Overview)
-- [15.2 Playwright Basics](15-02-Playwright-Fundamentals)
-- [15.3 Playwright Advanced](15-03-Playwright-Advanced)
-- [15.4 API Testing](15-04-API-Testing-with-Playwright)
-- [15.5 BDD Cucumber](15-05-BDD-Cucumber-Playwright)
-- [15.6 Visual Regression](15-06-Visual-Regression-Testing)
-- [15.7 Performance (k6)](15-07-Performance-Testing-k6)
-- [15.8 Test Data](15-08-Test-Data-Management)
-- [15.9 CI/CD Pipeline](15-09-CICD-for-Test-Automation)
-- [15.10 Reporting](15-10-Test-Reporting-Dashboards)
-- [15.11 Accessibility](15-11-Accessibility-Testing)
-- [15.12 Full Suite Project](15-12-Project-Full-Test-Suite)
+**14. Test Automation**
+- [14.1 Overview](14-01-Automation-Testing-Overview)
+- [14.2 Playwright Basics](14-02-Playwright-Fundamentals)
+- [14.3 Playwright Advanced](14-03-Playwright-Advanced)
+- [14.4 API Testing](14-04-API-Testing-with-Playwright)
+- [14.5 BDD Cucumber](14-05-BDD-Cucumber-Playwright)
+- [14.6 Visual Regression](14-06-Visual-Regression-Testing)
+- [14.7 Performance (k6)](14-07-Performance-Testing-k6)
+- [14.8 Test Data](14-08-Test-Data-Management)
+- [14.9 CI/CD Pipeline](14-09-CICD-for-Test-Automation)
+- [14.10 Reporting](14-10-Test-Reporting-Dashboards)
+- [14.11 Accessibility](14-11-Accessibility-Testing)
+- [14.12 Full Suite Project](14-12-Project-Full-Test-Suite)
 
 ---
 
 ### AWS Developer Track
 
-**16. AWS Development**
-- [16.1 Overview](16-01-AWS-Developer-Overview)
-- [16.2 CLI & SDK](16-02-AWS-CLI-and-SDK)
-- [16.3 IAM Deep Dive](16-03-IAM-Deep-Dive)
-- [16.4 Lambda](16-04-Lambda-Deep-Dive)
-- [16.5 API Gateway](16-05-API-Gateway)
-- [16.6 DynamoDB](16-06-DynamoDB)
-- [16.7 S3 & CloudFront](16-07-S3-and-CloudFront)
-- [16.8 Event-Driven](16-08-Event-Driven-Architecture)
-- [16.9 Step Functions](16-09-Step-Functions)
-- [16.10 CDK Deep Dive](16-10-CDK-Deep-Dive)
-- [16.11 CI/CD on AWS](16-11-CICD-on-AWS)
-- [16.12 Observability](16-12-Observability)
-- [16.13 Serverless Project](16-13-Project-Serverless-App)
-- [16.14 CFn, SAM & Alternatives](16-14-CloudFormation-SAM-and-Alternatives)
+**15. AWS Development**
+- [15.1 Overview](15-01-AWS-Developer-Overview)
+- [15.2 CLI & SDK](15-02-AWS-CLI-and-SDK)
+- [15.3 IAM Deep Dive](15-03-IAM-Deep-Dive)
+- [15.4 Lambda](15-04-Lambda-Deep-Dive)
+- [15.5 API Gateway](15-05-API-Gateway)
+- [15.6 DynamoDB](15-06-DynamoDB)
+- [15.7 S3 & CloudFront](15-07-S3-and-CloudFront)
+- [15.8 Event-Driven](15-08-Event-Driven-Architecture)
+- [15.9 Step Functions](15-09-Step-Functions)
+- [15.10 CDK Deep Dive](15-10-CDK-Deep-Dive)
+- [15.11 CI/CD on AWS](15-11-CICD-on-AWS)
+- [15.12 Observability](15-12-Observability)
+- [15.13 Serverless Project](15-13-Project-Serverless-App)
+- [15.14 CFn, SAM & Alternatives](15-14-CloudFormation-SAM-and-Alternatives)

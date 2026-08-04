@@ -83,8 +83,8 @@ After forking, go to **your fork's Issues tab**. Work through them in order for 
 | 10 | Section 10: CI/CD | GitHub Actions pipeline + Docker |
 | 11 | Section 11: AWS Hosting | App deployed to AWS (live URL) |
 | 12 | Section 12: Gemini Tutor | AI study buddy configured |
-| 13 | Section 13: Advanced Topics | Architecture, publishing, Tailwind, APIs |
-| 14 | Section 14: Advanced TypeScript | Professional TypeScript |
+| 13 | Section 12: Advanced Topics | Architecture, publishing, Tailwind, APIs |
+| 14 | Section 13: Advanced TypeScript | Professional TypeScript |
 
 ### Automation Tester Track — Issue Sequence
 
@@ -94,10 +94,10 @@ After forking, go to **your fork's Issues tab**. Work through them in order for 
 | 2 | Section 3: JavaScript | Variables, functions, async/await |
 | 3 | Section 4: Node.js & npm | Modules, packages, scripts |
 | 4 | Section 9.5: TypeScript | Types, interfaces (needed for Playwright) |
-| 5 | Section 15.1–15.5: Playwright + API + BDD | E2E, API tests, Cucumber |
-| 6 | Section 15.6–15.8: Visual, Perf, Data | Visual regression, k6, test data |
-| 7 | Section 15.9–15.11: CI/CD + Reports | Pipeline, Allure, accessibility |
-| 8 | Section 15.12: Full Test Suite | Complete framework (your portfolio) |
+| 5 | Section 14.1–15.5: Playwright + API + BDD | E2E, API tests, Cucumber |
+| 6 | Section 14.6–15.8: Visual, Perf, Data | Visual regression, k6, test data |
+| 7 | Section 14.9–15.11: CI/CD + Reports | Pipeline, Allure, accessibility |
+| 8 | Section 14.12: Full Test Suite | Complete framework (your portfolio) |
 
 ### AWS Developer Track — Issue Sequence
 
@@ -108,11 +108,11 @@ After forking, go to **your fork's Issues tab**. Work through them in order for 
 | 3 | Section 4: Node.js & npm | Modules, packages, env vars |
 | 4 | Section 9.5: TypeScript | Types, interfaces (CDK uses TypeScript) |
 | 5 | Section 10.4: Docker Basics | Containers, Dockerfile |
-| 6 | Section 16.1–16.3: AWS Foundations | Account, CLI/SDK, IAM |
-| 7 | Section 16.4–16.7: Core Services | Lambda, API Gateway, DynamoDB, S3 |
-| 8 | Section 16.8–16.9: Event-Driven | EventBridge, SQS, SNS, Step Functions |
-| 9 | Section 16.10–16.12: Infra & Ops | CDK, CI/CD, Observability |
-| 10 | Section 16.13: Serverless Project | Complete cloud-native application |
+| 6 | Section 15.1–15.3: AWS Foundations | Account, CLI/SDK, IAM |
+| 7 | Section 15.4–15.7: Core Services | Lambda, API Gateway, DynamoDB, S3 |
+| 8 | Section 15.8–15.9: Event-Driven | EventBridge, SQS, SNS, Step Functions |
+| 9 | Section 15.10–15.12: Infra & Ops | CDK, CI/CD, Observability |
+| 10 | Section 15.13: Serverless Project | Complete cloud-native application |
 
 Each issue has:
 - Detailed instructions on what to do
@@ -292,35 +292,35 @@ Get your computer ready for development.
 
 ---
 
-### Section 13: Advanced Topics (Job-Ready)
+### Section 12: Advanced Topics (Job-Ready)
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
-| 13.1 | [Application Architecture](13-01-Application-Architecture) | Layered architecture, services, repositories, DDD |
-| 13.2 | [Semantic Versioning](13-02-Semantic-Versioning) | SemVer, version ranges, semantic-release tool |
-| 13.3 | [Publishing npm Modules](13-03-Publishing-npm-Modules) | Build, package, and publish to npm registry |
-| 13.4 | [Publishing Docker Containers](13-04-Publishing-Docker-Containers) | Push images to Docker Hub, ghcr.io |
-| 13.5 | [Advanced Tailwind CSS](13-05-Advanced-Tailwind-CSS) | Custom themes, shadcn/ui, animations, dark mode |
-| 13.6 | [Advanced REST API Design](13-06-Advanced-REST-API-Design) | OpenAPI docs, cursor pagination, versioning, caching |
-| 13.7 | [Headless CMS and GraphQL](13-07-Headless-CMS-and-GraphQL) | Hygraph, Strapi, GraphQL queries, Next.js integration |
-| 13.8 | [Web Security and Debugging](13-08-Web-Security-and-Debugging) | CSP, CORS, cookies, caching, SSL, DNS, MIME errors |
-| 13.9 | [Date and Time Handling](13-09-Date-Time-Handling) | Timezones, dayjs, ISO 8601, formatting |
-| 13.10 | [Debugging Techniques](13-10-Debugging-Techniques) | VS Code debugger, breakpoints, console methods, DevTools |
-| 13.11 | [HTTP Deep Dive](13-11-HTTP-Deep-Dive) | Headers, status codes, caching, content negotiation, curl |
-| 13.12 | [Shell Scripting Basics](13-12-Shell-Scripting-Basics) | Bash scripts, automation, CI helpers |
+| 12.1 | [Application Architecture](12-01-Application-Architecture) | Layered architecture, services, repositories, DDD |
+| 12.2 | [Semantic Versioning](12-02-Semantic-Versioning) | SemVer, version ranges, semantic-release tool |
+| 12.3 | [Publishing npm Modules](12-03-Publishing-npm-Modules) | Build, package, and publish to npm registry |
+| 12.4 | [Publishing Docker Containers](12-04-Publishing-Docker-Containers) | Push images to Docker Hub, ghcr.io |
+| 12.5 | [Advanced Tailwind CSS](12-05-Advanced-Tailwind-CSS) | Custom themes, shadcn/ui, animations, dark mode |
+| 12.6 | [Advanced REST API Design](12-06-Advanced-REST-API-Design) | OpenAPI docs, cursor pagination, versioning, caching |
+| 12.7 | [Headless CMS and GraphQL](12-07-Headless-CMS-and-GraphQL) | Hygraph, Strapi, GraphQL queries, Next.js integration |
+| 12.8 | [Web Security and Debugging](12-08-Web-Security-and-Debugging) | CSP, CORS, cookies, caching, SSL, DNS, MIME errors |
+| 12.9 | [Date and Time Handling](12-09-Date-Time-Handling) | Timezones, dayjs, ISO 8601, formatting |
+| 12.10 | [Debugging Techniques](12-10-Debugging-Techniques) | VS Code debugger, breakpoints, console methods, DevTools |
+| 12.11 | [HTTP Deep Dive](12-11-HTTP-Deep-Dive) | Headers, status codes, caching, content negotiation, curl |
+| 12.12 | [Shell Scripting Basics](12-12-Shell-Scripting-Basics) | Bash scripts, automation, CI helpers |
 
 ---
 
-### Section 14: Advanced TypeScript
+### Section 13: Advanced TypeScript
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
-| 14.1 | [TypeScript Project Setup](14-01-TypeScript-Project-Setup) | Strict config, tsx, production builds |
-| 14.2 | [Advanced Types](14-02-Advanced-Types) | Unions, discriminated unions, utility types, narrowing |
-| 14.3 | [Generics Deep Dive](14-03-Generics-Deep-Dive) | Constraints, keyof, mapped types, conditional types |
-| 14.4 | [TypeScript with React](14-04-TypeScript-with-React) | Typed props, hooks, events, generic components |
-| 14.5 | [TypeScript with Express](14-05-TypeScript-with-Express) | Typed routes, middleware, Zod inference |
-| 14.6 | [TypeScript Patterns](14-06-TypeScript-Patterns) | Branding, exhaustive switch, Result type, best practices |
+| 13.1 | [TypeScript Project Setup](13-01-TypeScript-Project-Setup) | Strict config, tsx, production builds |
+| 13.2 | [Advanced Types](13-02-Advanced-Types) | Unions, discriminated unions, utility types, narrowing |
+| 13.3 | [Generics Deep Dive](13-03-Generics-Deep-Dive) | Constraints, keyof, mapped types, conditional types |
+| 13.4 | [TypeScript with React](13-04-TypeScript-with-React) | Typed props, hooks, events, generic components |
+| 13.5 | [TypeScript with Express](13-05-TypeScript-with-Express) | Typed routes, middleware, Zod inference |
+| 13.6 | [TypeScript Patterns](13-06-TypeScript-Patterns) | Branding, exhaustive switch, Result type, best practices |
 
 ---
 
@@ -369,22 +369,22 @@ Complete these first in order — they set up your computer and teach you the la
 
 ---
 
-### Section 15: Automation Testing Track
+### Section 14: Automation Testing Track
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
-| 15.1 | [Automation Testing Overview](15-01-Automation-Testing-Overview) | Test automation landscape, career path, tools map |
-| 15.2 | [Playwright Fundamentals](15-02-Playwright-Fundamentals) | Setup, selectors, actions, assertions, first test |
-| 15.3 | [Playwright Advanced](15-03-Playwright-Advanced) | Page Object Model, fixtures, parallelization, multi-browser |
-| 15.4 | [API Testing with Playwright](15-04-API-Testing-with-Playwright) | Request context, REST assertions, auth flows |
-| 15.5 | [BDD with Cucumber + Playwright](15-05-BDD-Cucumber-Playwright) | Gherkin features, step definitions, living documentation |
-| 15.6 | [Visual Regression Testing](15-06-Visual-Regression-Testing) | Screenshot comparison, pixel diffing, baseline management |
-| 15.7 | [Performance Testing with k6](15-07-Performance-Testing-k6) | Load tests, stress tests, thresholds, reporting |
-| 15.8 | [Test Data Management](15-08-Test-Data-Management) | Factories, fixtures, database seeding, cleanup strategies |
-| 15.9 | [CI/CD for Test Automation](15-09-CICD-for-Test-Automation) | GitHub Actions, scheduled runs, parallel execution, artifacts |
-| 15.10 | [Test Reporting and Dashboards](15-10-Test-Reporting-Dashboards) | Allure, HTML reports, GitHub Pages hosting, Slack notifications |
-| 15.11 | [Accessibility Testing](15-11-Accessibility-Testing) | axe-core, WCAG compliance scanning, CI integration |
-| 15.12 | [Project: Full Test Suite](15-12-Project-Full-Test-Suite) | Complete automation framework for a real web app |
+| 14.1 | [Automation Testing Overview](14-01-Automation-Testing-Overview) | Test automation landscape, career path, tools map |
+| 14.2 | [Playwright Fundamentals](14-02-Playwright-Fundamentals) | Setup, selectors, actions, assertions, first test |
+| 14.3 | [Playwright Advanced](14-03-Playwright-Advanced) | Page Object Model, fixtures, parallelization, multi-browser |
+| 14.4 | [API Testing with Playwright](14-04-API-Testing-with-Playwright) | Request context, REST assertions, auth flows |
+| 14.5 | [BDD with Cucumber + Playwright](14-05-BDD-Cucumber-Playwright) | Gherkin features, step definitions, living documentation |
+| 14.6 | [Visual Regression Testing](14-06-Visual-Regression-Testing) | Screenshot comparison, pixel diffing, baseline management |
+| 14.7 | [Performance Testing with k6](14-07-Performance-Testing-k6) | Load tests, stress tests, thresholds, reporting |
+| 14.8 | [Test Data Management](14-08-Test-Data-Management) | Factories, fixtures, database seeding, cleanup strategies |
+| 14.9 | [CI/CD for Test Automation](14-09-CICD-for-Test-Automation) | GitHub Actions, scheduled runs, parallel execution, artifacts |
+| 14.10 | [Test Reporting and Dashboards](14-10-Test-Reporting-Dashboards) | Allure, HTML reports, GitHub Pages hosting, Slack notifications |
+| 14.11 | [Accessibility Testing](14-11-Accessibility-Testing) | axe-core, WCAG compliance scanning, CI integration |
+| 14.12 | [Project: Full Test Suite](14-12-Project-Full-Test-Suite) | Complete automation framework for a real web app |
 
 ---
 
@@ -435,24 +435,24 @@ Complete these first in order:
 
 ---
 
-### Section 16: AWS Developer Track
+### Section 15: AWS Developer Track
 
 | # | Page | What You'll Learn |
 |---|------|-------------------|
-| 16.1 | [AWS Developer Overview](16-01-AWS-Developer-Overview) | Career path, certifications, services landscape, account setup |
-| 16.2 | [AWS CLI and SDK](16-02-AWS-CLI-and-SDK) | CLI commands, AWS SDK for JavaScript, credentials, profiles |
-| 16.3 | [IAM Deep Dive](16-03-IAM-Deep-Dive) | Policies, roles, least privilege, cross-service permissions |
-| 16.4 | [Lambda Deep Dive](16-04-Lambda-Deep-Dive) | Handlers, layers, cold starts, environment, versioning, aliases |
-| 16.5 | [API Gateway](16-05-API-Gateway) | REST vs HTTP APIs, stages, authorizers, request validation |
-| 16.6 | [DynamoDB](16-06-DynamoDB) | Table design, partition keys, GSIs, queries, single-table design |
-| 16.7 | [S3 and CloudFront](16-07-S3-and-CloudFront) | Buckets, presigned URLs, lifecycle policies, CDN distribution |
-| 16.8 | [Event-Driven Architecture](16-08-Event-Driven-Architecture) | EventBridge, SQS, SNS, decoupled systems, fan-out patterns |
-| 16.9 | [Step Functions](16-09-Step-Functions) | State machines, workflow orchestration, error handling, retries |
-| 16.10 | [Infrastructure as Code with CDK](16-10-CDK-Deep-Dive) | Constructs, stacks, environments, testing, best practices |
-| 16.11 | [CI/CD on AWS](16-11-CICD-on-AWS) | GitHub Actions + AWS, CodePipeline, blue-green deployments |
-| 16.12 | [Observability](16-12-Observability) | CloudWatch Logs/Metrics, X-Ray tracing, alarms, dashboards |
-| 16.13 | [Project: Serverless Application](16-13-Project-Serverless-App) | Complete event-driven app with CDK, Lambda, DynamoDB, API GW |
-| 16.14 | [CloudFormation, SAM, and Alternatives](16-14-CloudFormation-SAM-and-Alternatives) | CloudFormation, SAM, Terraform, Serverless Framework, SST |
+| 15.1 | [AWS Developer Overview](15-01-AWS-Developer-Overview) | Career path, certifications, services landscape, account setup |
+| 15.2 | [AWS CLI and SDK](15-02-AWS-CLI-and-SDK) | CLI commands, AWS SDK for JavaScript, credentials, profiles |
+| 15.3 | [IAM Deep Dive](15-03-IAM-Deep-Dive) | Policies, roles, least privilege, cross-service permissions |
+| 15.4 | [Lambda Deep Dive](15-04-Lambda-Deep-Dive) | Handlers, layers, cold starts, environment, versioning, aliases |
+| 15.5 | [API Gateway](15-05-API-Gateway) | REST vs HTTP APIs, stages, authorizers, request validation |
+| 15.6 | [DynamoDB](15-06-DynamoDB) | Table design, partition keys, GSIs, queries, single-table design |
+| 15.7 | [S3 and CloudFront](15-07-S3-and-CloudFront) | Buckets, presigned URLs, lifecycle policies, CDN distribution |
+| 15.8 | [Event-Driven Architecture](15-08-Event-Driven-Architecture) | EventBridge, SQS, SNS, decoupled systems, fan-out patterns |
+| 15.9 | [Step Functions](15-09-Step-Functions) | State machines, workflow orchestration, error handling, retries |
+| 15.10 | [Infrastructure as Code with CDK](15-10-CDK-Deep-Dive) | Constructs, stacks, environments, testing, best practices |
+| 15.11 | [CI/CD on AWS](15-11-CICD-on-AWS) | GitHub Actions + AWS, CodePipeline, blue-green deployments |
+| 15.12 | [Observability](15-12-Observability) | CloudWatch Logs/Metrics, X-Ray tracing, alarms, dashboards |
+| 15.13 | [Project: Serverless Application](15-13-Project-Serverless-App) | Complete event-driven app with CDK, Lambda, DynamoDB, API GW |
+| 15.14 | [CloudFormation, SAM, and Alternatives](15-14-CloudFormation-SAM-and-Alternatives) | CloudFormation, SAM, Terraform, Serverless Framework, SST |
 
 ---
 
@@ -488,4 +488,4 @@ Create a custom AI study buddy that knows all three tracks.
 
 **Full Stack Track** starts at: Issue #14 → Section 1
 **Automation Tester Track** starts at: Issue #14 → Section 1 (then skip to Section 3)
-**AWS Developer Track** starts at: Issue #14 → Section 1 (then Sections 3, 4, 9.5, 10.4, then Section 16)
+**AWS Developer Track** starts at: Issue #14 → Section 1 (then Sections 3, 4, 9.5, 10.4, then Section 15)
