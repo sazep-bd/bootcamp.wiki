@@ -476,6 +476,10 @@ Every tool, framework, and standard in this bootcamp with links to official docu
 
 Create a custom AI study buddy that knows all three tracks.
 
+## [Industry Certifications](Certifications)
+
+Recommended certifications for each track with study resources.
+
 ---
 
 ## Start Here
