@@ -27,7 +27,8 @@
 - [3.4 Arrays & Objects](03-04-Arrays-and-Objects)
 - [3.5 DOM Manipulation](03-05-DOM-Manipulation)
 - [3.6 Async JavaScript](03-06-Async-JavaScript)
-- [3.7 Todo App Project](03-07-Project-Interactive-Todo-App)
+- [3.7 Regex](03-08-Regular-Expressions)
+- [3.8 Todo App Project](03-07-Project-Interactive-Todo-App)
 
 **4. Node.js & npm**
 - [4.1 Node.js Basics](04-01-Node-js-Basics)
@@ -114,6 +115,10 @@
 - [13.6 Advanced REST API](13-06-Advanced-REST-API-Design)
 - [13.7 Headless CMS & GraphQL](13-07-Headless-CMS-and-GraphQL)
 - [13.8 Security & Debugging](13-08-Web-Security-and-Debugging)
+- [13.9 Date & Time](13-09-Date-Time-Handling)
+- [13.10 Debugging](13-10-Debugging-Techniques)
+- [13.11 HTTP Deep Dive](13-11-HTTP-Deep-Dive)
+- [13.12 Shell Scripting](13-12-Shell-Scripting-Basics)
 
 **14. Advanced TypeScript**
 - [14.1 TS Project Setup](14-01-TypeScript-Project-Setup)

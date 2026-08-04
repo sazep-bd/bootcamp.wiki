@@ -178,7 +178,8 @@ Get your computer ready for development.
 | 3.4 | [Arrays and Objects](03-04-Arrays-and-Objects) | Data structures, methods, destructuring |
 | 3.5 | [DOM Manipulation](03-05-DOM-Manipulation) | Select elements, events, dynamic UI |
 | 3.6 | [Async JavaScript](03-06-Async-JavaScript) | Promises, async/await, fetch API |
-| 3.7 | [Project: Interactive Todo App](03-07-Project-Interactive-Todo-App) | Build a full CRUD app in vanilla JS |
+| 3.7 | [Regular Expressions](03-08-Regular-Expressions) | Pattern matching, validation, extraction |
+| 3.8 | [Project: Interactive Todo App](03-07-Project-Interactive-Todo-App) | Build a full CRUD app in vanilla JS |
 
 ---
 
@@ -311,6 +312,10 @@ Get your computer ready for development.
 | 13.6 | [Advanced REST API Design](13-06-Advanced-REST-API-Design) | OpenAPI docs, cursor pagination, versioning, caching |
 | 13.7 | [Headless CMS and GraphQL](13-07-Headless-CMS-and-GraphQL) | Hygraph, Strapi, GraphQL queries, Next.js integration |
 | 13.8 | [Web Security and Debugging](13-08-Web-Security-and-Debugging) | CSP, CORS, cookies, caching, SSL, DNS, MIME errors |
+| 13.9 | [Date and Time Handling](13-09-Date-Time-Handling) | Timezones, dayjs, ISO 8601, formatting |
+| 13.10 | [Debugging Techniques](13-10-Debugging-Techniques) | VS Code debugger, breakpoints, console methods, DevTools |
+| 13.11 | [HTTP Deep Dive](13-11-HTTP-Deep-Dive) | Headers, status codes, caching, content negotiation, curl |
+| 13.12 | [Shell Scripting Basics](13-12-Shell-Scripting-Basics) | Bash scripts, automation, CI helpers |
 
 ---
 
