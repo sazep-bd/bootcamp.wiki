@@ -6,13 +6,14 @@ Welcome to the **Bootcamp** — guided, project-based programs that take you fro
 
 ## Choose Your Track
 
-This bootcamp offers three learning tracks. Pick the one that matches your career goal:
+This bootcamp offers four learning tracks. Pick the one that matches your career goal:
 
 | Track | Who It's For | Outcome |
 |-------|-------------|---------|
 | [Full Stack Developer](#track-1-full-stack-developer) | Anyone wanting to build web applications | Build and deploy complete apps (frontend + backend + cloud) |
 | [Automation Tester](#track-2-automation-tester) | Manual testers transitioning to automation | Automate UI, API, and performance testing with industry tools |
 | [AWS Developer](#track-3-aws-developer) | Developers wanting to specialize in cloud | Build serverless apps, infrastructure as code, and cloud-native services |
+| [React Native Developer](#track-4-react-native-developer) | Developers wanting to build mobile apps | Build cross-platform iOS + Android apps, publish to App Store |
 
 All tracks share **Sections 1, 3, and 4** (environment setup, JavaScript, Node.js) — the foundation is the same.
 
@@ -113,6 +114,21 @@ After forking, go to **your fork's Issues tab**. Work through them in order for 
 | 8 | Section 15.8–15.9: Event-Driven | EventBridge, SQS, SNS, Step Functions |
 | 9 | Section 15.10–15.12: Infra & Ops | CDK, CI/CD, Observability |
 | 10 | Section 15.13: Serverless Project | Complete cloud-native application |
+
+### React Native Developer Track — Issue Sequence
+
+| # | Issue | What You'll Complete |
+|---|-------|---------------------|
+| 1 | Section 1: Environment Setup | Terminal, Node.js, VS Code, Git, first push |
+| 2 | Section 3: JavaScript | Variables, functions, async/await |
+| 3 | Section 4: Node.js & npm | Modules, packages, env vars |
+| 4 | Section 9.5: TypeScript | Types, interfaces |
+| 5 | Section 6.1–6.4: React Basics | Components, state, props (web first) |
+| 6 | Section 16.1–16.4: RN Foundations | Setup, components, navigation, styling |
+| 7 | Section 16.5–16.7: Data & State | APIs, Zustand, forms |
+| 8 | Section 16.8–16.10: Native & Testing | Device APIs, testing, debugging |
+| 9 | Section 16.11–16.13: Ship It | CI/CD, App Store, Play Store publishing |
+| 10 | Section 16.14: Full App Project | Complete app published to stores |
 
 Each issue has:
 - Detailed instructions on what to do
@@ -456,6 +472,72 @@ Complete these first in order:
 
 ---
 
+---
+
+# Track 4: React Native Developer
+
+**Goal:** Build cross-platform mobile apps (iOS + Android) with a single JavaScript/TypeScript codebase and publish to the App Store and Google Play.
+
+**For:** Developers who want to build mobile apps without learning Swift/Kotlin separately. React knowledge helps but isn't required — the shared foundations cover it.
+
+**What you'll be able to do after this track:**
+- Build native iOS and Android apps with React Native + Expo
+- Implement navigation, gestures, and animations
+- Access device APIs (camera, location, notifications, storage)
+- Style with NativeWind (Tailwind for React Native)
+- Manage state with Zustand and React Query
+- Test with Jest, React Native Testing Library, and Detox (E2E)
+- Build and deploy with EAS (Expo Application Services)
+- Publish to Apple App Store and Google Play Store
+- Set up OTA (Over-the-Air) updates
+
+### Recommended Pace
+
+| Pace | Duration |
+|------|----------|
+| Full-time (6-8 hrs/day) | ~10-12 weeks |
+| Part-time (2-3 hrs/day) | ~20-24 weeks |
+| Weekend (4-6 hrs) | ~30-34 weeks |
+
+### Shared Foundations
+
+Complete these first in order:
+
+| Step | Section | Pages | What You'll Set Up |
+|------|---------|-------|-------------------|
+| 1 | [Environment Setup](01-01-Understanding-the-Terminal) | 1.1–1.5 | Terminal, Node.js, VS Code, Git, your GitHub repo |
+| 2 | [JavaScript Fundamentals](03-01-Variables-and-Data-Types) | 3.1–3.8 | Variables, functions, async/await, regex |
+| 3 | [Node.js & npm](04-01-Node-js-Basics) | 4.1–4.3 | Running scripts, installing packages, environment variables |
+| 4 | [TypeScript Introduction](09-05-TypeScript-Introduction) | 9.5 | Types, interfaces (React Native uses TypeScript) |
+| 5 | [React Basics](06-01-React-Setup-with-Vite) | 6.1–6.4 | Components, JSX, state, effects (same patterns in RN) |
+
+> **Do not skip React basics (6.1–6.4).** React Native uses the exact same component model, hooks, and patterns as React web. Learning them on web first (with instant browser feedback) is much easier than starting on mobile.
+
+**After completing Sections 1, 3, 4, 9.5, and 6.1–6.4, start here:**
+
+---
+
+### Section 16: React Native Developer Track
+
+| # | Page | What You'll Learn |
+|---|------|-------------------|
+| 16.1 | [React Native Overview](16-01-React-Native-Overview) | RN ecosystem, Expo vs bare, career path, setup |
+| 16.2 | [Core Components](16-02-Core-Components) | View, Text, Image, ScrollView, FlatList, Pressable |
+| 16.3 | [Navigation](16-03-Navigation) | React Navigation, stacks, tabs, drawers, deep linking |
+| 16.4 | [Styling and Layout](16-04-Styling-and-Layout) | StyleSheet, Flexbox, NativeWind (Tailwind), responsive design |
+| 16.5 | [Data Fetching and APIs](16-05-Data-Fetching-APIs) | React Query (TanStack), Axios, offline support |
+| 16.6 | [State Management](16-06-State-Management-RN) | Zustand, AsyncStorage, MMKV, persisted state |
+| 16.7 | [Forms and Validation](16-07-Forms-and-Validation-RN) | React Hook Form, Zod, keyboard handling |
+| 16.8 | [Native Device APIs](16-08-Native-Device-APIs) | Camera, location, notifications, biometrics, file system |
+| 16.9 | [Animations and Gestures](16-09-Animations-and-Gestures) | Reanimated, Gesture Handler, Lottie |
+| 16.10 | [Testing React Native](16-10-Testing-React-Native) | Jest, RNTL, Detox E2E, Maestro |
+| 16.11 | [Debugging and Performance](16-11-Debugging-and-Performance) | Flipper, Reactotron, profiling, Hermes |
+| 16.12 | [CI/CD with EAS](16-12-CICD-with-EAS) | EAS Build, EAS Submit, OTA updates, GitHub Actions |
+| 16.13 | [Publishing to App Stores](16-13-Publishing-to-App-Stores) | Apple App Store, Google Play, certificates, review process |
+| 16.14 | [Project: Full Mobile App](16-14-Project-Full-Mobile-App) | Complete app built, tested, and published |
+
+---
+
 ## Prerequisites
 
 - A computer (Windows, macOS, or Linux)
@@ -465,6 +547,7 @@ Complete these first in order:
 **Track 1:** No prior programming experience needed.
 **Track 2:** Manual testing experience assumed (you know what test cases, regression testing, and bug reports are).
 **Track 3:** Basic programming understanding helpful but not required (the shared foundations cover it).
+**Track 4:** No prior mobile development experience needed (React basics are covered in shared foundations).
 
 ---
 
@@ -493,3 +576,4 @@ Recommended certifications for each track with study resources.
 **Full Stack Track** starts at: Issue #14 → Section 1
 **Automation Tester Track** starts at: Issue #14 → Section 1 (then skip to Section 3)
 **AWS Developer Track** starts at: Issue #14 → Section 1 (then Sections 3, 4, 9.5, 10.4, then Section 15)
+**React Native Track** starts at: Issue #14 → Section 1 (then Sections 3, 4, 9.5, 6.1–6.4, then Section 16)
