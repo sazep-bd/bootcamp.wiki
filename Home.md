@@ -325,6 +325,7 @@ Get your computer ready for development.
 | 12.11 | [HTTP Deep Dive](12-11-HTTP-Deep-Dive) | Headers, status codes, caching, content negotiation, curl |
 | 12.12 | [Shell Scripting Basics](12-12-Shell-Scripting-Basics) | Bash scripts, automation, CI helpers |
 | 12.13 | [Dependency Security](12-13-Dependency-Security) | npm audit, overrides, block PRs, weekly scans, Dependabot |
+| 12.14 | [Authentication Tokens and Keys](12-14-Authentication-Tokens-and-Keys) | SSH keys, PATs, deploy keys, OIDC, token security |
 
 ---
 

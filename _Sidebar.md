@@ -121,6 +121,7 @@
 - [12.11 HTTP Deep Dive](12-11-HTTP-Deep-Dive)
 - [12.12 Shell Scripting](12-12-Shell-Scripting-Basics)
 - [12.13 Dependency Security](12-13-Dependency-Security)
+- [12.14 Auth Tokens & Keys](12-14-Authentication-Tokens-and-Keys)
 
 **13. Advanced TypeScript**
 - [13.1 TS Project Setup](13-01-TypeScript-Project-Setup)
