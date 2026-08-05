@@ -171,86 +171,164 @@ Refresh the GitHub page — you should see your files!
 
 ---
 
-## Step 9: Verify Your Setup
+## Step 9: Protect the Main Branch
 
-Let's confirm everything works end to end:
+In professional teams, you never push directly to `main`. All changes go through branches and Pull Requests. Set this up now — you'll follow this workflow for the entire bootcamp.
 
-1. Make a change — open `README.md` and check off Section 1:
-   ```markdown
-   - [x] Section 1: Environment Setup
-   ```
+### Disable Direct Push to Main
 
-2. Stage, commit, and push:
-   ```bash
-   git add README.md
-   git commit -m "docs: complete Section 1 - Environment Setup"
-   git push
-   ```
+1. Go to your repo on GitHub → **Settings** → **Branches**
+2. Click **"Add branch ruleset"** (or "Add rule" for classic protection)
+3. Branch name pattern: `main`
+4. Enable:
+   - ✅ **Require a pull request before merging**
+   - ✅ **Require approvals** → set to 0 (you're solo, but the PR workflow is enforced)
+   - ✅ **Do not allow bypassing the above settings**
+5. Click **Create**
 
-3. Check GitHub — the change should appear.
-
----
-
-## Project Structure Going Forward
-
-As you progress through the bootcamp, your portfolio repo will grow:
-
-```
-fullstack-projects/
-├── README.md                  (progress tracker)
-├── .gitignore
-├── section-02-html-css/
-│   └── portfolio/
-├── section-03-javascript/
-│   └── todo-app/
-├── section-04-nodejs/
-│   └── cli-task-manager/
-├── section-05-express/
-│   └── blog-api/
-├── section-06-react/
-│   └── blog-frontend/
-├── section-07-nextjs/
-│   └── fullstack-app/
-└── ...
-```
-
-Each section gets its own folder, keeping things organized.
+Now pushing directly to `main` is blocked — even for you. All changes must go through a PR.
 
 ---
 
-## Your Development Workflow
+## Step 10: Set Up Husky (Commit Quality from Day 1)
 
-From now on, this is your daily routine:
+Husky enforces code quality checks before every commit. Set it up now so you build good habits from the start:
+
+```bash
+npm init -y
+npm install -D husky lint-staged prettier
+npx husky init
+```
+
+Add to `package.json`:
+
+```json
+{
+  "scripts": {
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,json,md,css}": [
+      "prettier --write"
+    ]
+  }
+}
+```
+
+Set up the pre-commit hook:
+
+```bash
+echo "npx lint-staged" > .husky/pre-commit
+```
+
+Now every commit automatically formats your code. As you learn ESLint and testing (later sections), you'll add more checks here.
+
+Commit this setup:
+
+```bash
+git checkout -b chore/setup-husky
+git add .
+git commit -m "chore: add Husky + lint-staged for code formatting"
+git push -u origin chore/setup-husky
+```
+
+Then go to GitHub → you'll see a prompt to create a Pull Request. Create it and merge it.
+
+---
+
+## Step 11: Your Branch-Based Workflow
+
+**This is how you'll work for the ENTIRE bootcamp.** Every piece of work goes on a branch, then gets merged via PR.
+
+### Starting New Work
+
+```bash
+# Always start from an up-to-date main
+git checkout main
+git pull
+
+# Create a branch for your work
+git checkout -b section-02/portfolio-page
+```
+
+### While Working
+
+```bash
+# Stage and commit frequently
+git add .
+git commit -m "feat: add hero section to portfolio"
+
+# Push to your branch
+git push -u origin section-02/portfolio-page
+```
+
+### When Done — Create a Pull Request
+
+1. Go to GitHub → you'll see "Compare & pull request" banner
+2. Title: `feat: complete Section 2 portfolio page`
+3. Description: brief summary of what you built
+4. Click **"Create pull request"**
+5. Review your own changes (Files changed tab)
+6. Click **"Merge pull request"** → **"Confirm merge"**
+7. Delete the branch (GitHub offers a button after merge)
+
+### Back to Local
+
+```bash
+git checkout main
+git pull
+git branch -d section-02/portfolio-page  # Delete local branch
+```
+
+### Branch Naming Convention
 
 ```
-1. Open terminal
-2. cd ~/projects/fullstack-projects
-3. code .                     (opens VS Code)
+section-XX/feature-name
+
+Examples:
+  section-02/portfolio-page
+  section-03/todo-app
+  section-05/blog-api-auth
+  fix/login-bug
+  chore/update-deps
+```
+
+---
+
+## Your Development Workflow (Complete)
+
+```
+1. git checkout main && git pull           (start fresh)
+2. git checkout -b section-XX/feature      (create branch)
+3. code .                                  (open VS Code)
 4. Work on your code
-5. git add .                  (stage changes)
-6. git commit -m "message"   (save snapshot)
-7. git push                  (upload to GitHub)
+5. git add . && git commit -m "message"    (commit often)
+6. git push -u origin section-XX/feature   (push branch)
+7. Create Pull Request on GitHub           (review your work)
+8. Merge PR                                (into main)
+9. git checkout main && git pull           (back to main)
 ```
 
 When you finish a section:
 ```
-8. Go to your bootcamp fork → Issues tab
-9. Comment with evidence (link to code in your portfolio repo, screenshot)
-10. Close the issue → follow the "Next" link
+10. Go to your bootcamp fork → Issues tab
+11. Comment with evidence (link to PR or commit)
+12. Close the issue → follow the "Next" link
 ```
 
-Commit often! A good rule: commit whenever you complete a small, working piece.
+> **Why PRs even when working solo?** Every company uses this workflow. You're building muscle memory. Plus, your PR history shows employers you understand professional development practices.
 
 ---
 
 ## Tips for Success
 
-1. **Commit often** — Small, frequent commits are better than big, rare ones
-2. **Write clear commit messages** — Future you will thank you
-3. **Push daily** — Your code is backed up on GitHub
-4. **Don't be afraid to break things** — Git lets you undo anything
-5. **Use the terminal** — It gets easier with practice
-6. **Check off progress** — Update the README checkboxes as you complete sections
+1. **Always use branches** — never commit directly to main
+2. **Commit often** — small, frequent commits are better than big ones
+3. **Write clear commit messages** — use conventional format (`feat:`, `fix:`, `docs:`)
+4. **One branch per feature/section** — keeps PRs reviewable
+5. **Push daily** — your code is backed up on GitHub
+6. **Merge via PR** — even solo, this builds the right habit
+7. **Delete merged branches** — keep your repo clean
 
 ---
 
@@ -266,6 +344,9 @@ Confirm you have:
 - [ ] GitHub account created
 - [ ] SSH key connected
 - [ ] Your own repo created and pushed to GitHub
+- [ ] Branch protection enabled on `main`
+- [ ] Husky + lint-staged set up (via first PR!)
+- [ ] Understand the branch → PR → merge workflow
 
 If any of these don't work, go back to the relevant page and troubleshoot before moving on.
 
