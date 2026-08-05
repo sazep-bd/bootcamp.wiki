@@ -135,12 +135,12 @@ await expect(asyncFn()).rejects.toThrow("error");
 
 Replace real implementations with test doubles:
 
-### Mock Functions
+### Mock Functions (vi.fn)
 
 ```javascript
 import { vi, test, expect } from "vitest";
 
-test("calls callback with correct argument", () => {
+test("tracks calls and arguments", () => {
   const mockFn = vi.fn();
 
   mockFn("hello");
@@ -149,31 +149,292 @@ test("calls callback with correct argument", () => {
   expect(mockFn).toHaveBeenCalledTimes(2);
   expect(mockFn).toHaveBeenCalledWith("hello");
   expect(mockFn).toHaveBeenLastCalledWith("world");
+  expect(mockFn.mock.calls).toEqual([["hello"], ["world"]]);
+});
+
+test("mock return values", () => {
+  const mockFn = vi.fn();
+
+  // Return specific values
+  mockFn.mockReturnValue("default");
+  expect(mockFn()).toBe("default");
+
+  // Return different values in sequence
+  mockFn.mockReturnValueOnce("first").mockReturnValueOnce("second");
+  expect(mockFn()).toBe("first");
+  expect(mockFn()).toBe("second");
+  expect(mockFn()).toBe("default"); // Falls back to mockReturnValue
+
+  // Mock resolved value (async)
+  mockFn.mockResolvedValue({ id: 1, name: "Alice" });
+  const result = await mockFn();
+  expect(result).toEqual({ id: 1, name: "Alice" });
+
+  // Mock rejected value (async error)
+  mockFn.mockRejectedValue(new Error("Network error"));
+  await expect(mockFn()).rejects.toThrow("Network error");
+});
+
+test("custom implementation", () => {
+  const mockFn = vi.fn((x) => x * 2);
+
+  expect(mockFn(5)).toBe(10);
+  expect(mockFn).toHaveBeenCalledWith(5);
+
+  // Change implementation for one call
+  mockFn.mockImplementationOnce((x) => x * 10);
+  expect(mockFn(5)).toBe(50);
+  expect(mockFn(5)).toBe(10); // Back to original
 });
 ```
 
-### Mocking Modules
+### Mocking Modules (vi.mock)
 
 ```javascript
 import { vi, test, expect } from "vitest";
 import { sendEmail } from "./email.js";
 import { createUser } from "./users.js";
 
-// Mock the email module
+// Mock the entire module — all exports become vi.fn()
 vi.mock("./email.js", () => ({
   sendEmail: vi.fn(),
 }));
 
 test("sends welcome email after user creation", async () => {
-  await createUser({ name: "Alice", email: "alice@example.com" });
+  await createUser({ name: "Alice", email: "alice@test.com" });
 
   expect(sendEmail).toHaveBeenCalledWith(
-    "alice@example.com",
+    "alice@test.com",
     "Welcome!",
     expect.stringContaining("Alice")
   );
 });
 ```
+
+### Mocking Axios (HTTP Client)
+
+One of the most common mocking needs:
+
+```javascript
+import { vi, test, expect, beforeEach } from "vitest";
+import axios from "axios";
+import { getUsers, createUser } from "./api.js";
+
+// Mock the entire axios module
+vi.mock("axios");
+
+beforeEach(() => {
+  vi.clearAllMocks(); // Reset call counts between tests
+});
+
+test("getUsers fetches from API", async () => {
+  // Tell the mock what to return
+  axios.get.mockResolvedValue({
+    data: { data: [{ id: 1, name: "Alice" }] },
+  });
+
+  const users = await getUsers();
+
+  expect(axios.get).toHaveBeenCalledWith("/api/users");
+  expect(users).toEqual([{ id: 1, name: "Alice" }]);
+});
+
+test("getUsers handles API error", async () => {
+  axios.get.mockRejectedValue(new Error("Network error"));
+
+  await expect(getUsers()).rejects.toThrow("Network error");
+});
+
+test("createUser posts to API", async () => {
+  axios.post.mockResolvedValue({
+    data: { id: 1, name: "Alice", email: "alice@test.com" },
+  });
+
+  const user = await createUser({ name: "Alice", email: "alice@test.com" });
+
+  expect(axios.post).toHaveBeenCalledWith("/api/users", {
+    name: "Alice",
+    email: "alice@test.com",
+  });
+  expect(user.id).toBe(1);
+});
+```
+
+### Mocking fetch (Built-In)
+
+```javascript
+import { vi, test, expect, beforeEach } from "vitest";
+import { fetchPosts } from "./posts.js";
+
+// Mock global fetch
+beforeEach(() => {
+  global.fetch = vi.fn();
+});
+
+test("fetchPosts returns data", async () => {
+  fetch.mockResolvedValue({
+    ok: true,
+    json: async () => ({ data: [{ id: 1, title: "Post 1" }] }),
+  });
+
+  const posts = await fetchPosts();
+
+  expect(fetch).toHaveBeenCalledWith("https://jsonplaceholder.typicode.com/posts");
+  expect(posts).toEqual([{ id: 1, title: "Post 1" }]);
+});
+
+test("fetchPosts throws on HTTP error", async () => {
+  fetch.mockResolvedValue({
+    ok: false,
+    status: 500,
+    statusText: "Internal Server Error",
+  });
+
+  await expect(fetchPosts()).rejects.toThrow();
+});
+```
+
+### Mocking Database (Prisma)
+
+```javascript
+import { vi, test, expect, beforeEach } from "vitest";
+import prisma from "../lib/prisma.js";
+import { getPostById, createPost } from "./post.service.js";
+
+// Mock the Prisma client
+vi.mock("../lib/prisma.js", () => ({
+  default: {
+    post: {
+      findUnique: vi.fn(),
+      findMany: vi.fn(),
+      create: vi.fn(),
+      update: vi.fn(),
+      delete: vi.fn(),
+    },
+    user: {
+      findUnique: vi.fn(),
+    },
+  },
+}));
+
+beforeEach(() => {
+  vi.clearAllMocks();
+});
+
+test("getPostById returns the post", async () => {
+  const mockPost = { id: 1, title: "Test", content: "Hello", authorId: 1 };
+  prisma.post.findUnique.mockResolvedValue(mockPost);
+
+  const post = await getPostById(1);
+
+  expect(prisma.post.findUnique).toHaveBeenCalledWith({
+    where: { id: 1 },
+    include: expect.any(Object),
+  });
+  expect(post).toEqual(mockPost);
+});
+
+test("getPostById returns null for non-existent", async () => {
+  prisma.post.findUnique.mockResolvedValue(null);
+
+  const post = await getPostById(999);
+  expect(post).toBeNull();
+});
+
+test("createPost saves to database", async () => {
+  const input = { title: "New Post", content: "Body", authorId: 1 };
+  const mockCreated = { id: 5, ...input, createdAt: new Date() };
+  prisma.post.create.mockResolvedValue(mockCreated);
+
+  const result = await createPost(input);
+
+  expect(prisma.post.create).toHaveBeenCalledWith({
+    data: input,
+  });
+  expect(result.id).toBe(5);
+});
+```
+
+### Mocking Environment Variables
+
+```javascript
+import { vi, test, expect, beforeEach, afterEach } from "vitest";
+
+beforeEach(() => {
+  vi.stubEnv("API_KEY", "test-key-123");
+  vi.stubEnv("NODE_ENV", "test");
+});
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+});
+
+test("uses the mocked API key", () => {
+  expect(process.env.API_KEY).toBe("test-key-123");
+  expect(process.env.NODE_ENV).toBe("test");
+});
+```
+
+### Partial Mocking (Keep Some Real, Mock Some)
+
+```javascript
+import { vi, test, expect } from "vitest";
+
+// Only mock specific exports, keep the rest real
+vi.mock("./utils.js", async (importOriginal) => {
+  const actual = await importOriginal();
+  return {
+    ...actual,                    // Keep all real implementations
+    sendEmail: vi.fn(),           // Override only this one
+    generateReport: vi.fn(),     // And this one
+  };
+});
+```
+
+### Spying (Watch Without Replacing)
+
+```javascript
+import { vi, test, expect } from "vitest";
+import * as mathUtils from "./math.js";
+
+test("spy on a function without changing it", () => {
+  const spy = vi.spyOn(mathUtils, "add");
+
+  const result = mathUtils.add(2, 3); // Still runs the REAL function
+
+  expect(result).toBe(5);              // Real result
+  expect(spy).toHaveBeenCalledWith(2, 3); // But we can check it was called
+  expect(spy).toHaveBeenCalledTimes(1);
+
+  spy.mockRestore(); // Remove the spy
+});
+
+// Spy + override (temporarily change behavior)
+test("spy and override", () => {
+  const spy = vi.spyOn(console, "error").mockImplementation(() => {});
+
+  console.error("This won't actually print");
+
+  expect(spy).toHaveBeenCalledWith("This won't actually print");
+  spy.mockRestore();
+});
+```
+
+### Resetting and Clearing Mocks
+
+```javascript
+import { vi, beforeEach, afterEach } from "vitest";
+
+beforeEach(() => {
+  vi.clearAllMocks();    // Reset call counts + return values (most common)
+});
+
+// Or more granular:
+// vi.resetAllMocks()    — clear + remove mockImplementation
+// vi.restoreAllMocks()  — clear + restore original implementation (spies)
+```
+
+> **Note:** Use `vi.clearAllMocks()` in `beforeEach` to prevent test pollution. Without it, mock call counts leak between tests — causing false passes or mysterious failures.
 
 ### Mocking Timers
 
@@ -193,7 +454,43 @@ test("debounce waits before calling", () => {
   vi.advanceTimersByTime(500);
   expect(fn).toHaveBeenCalledTimes(1);
 });
+
+test("setInterval runs multiple times", () => {
+  const fn = vi.fn();
+  setInterval(fn, 1000);
+
+  vi.advanceTimersByTime(3000);
+  expect(fn).toHaveBeenCalledTimes(3);
+});
+
+test("advance to next timer", () => {
+  const fn = vi.fn();
+  setTimeout(fn, 5000);
+
+  vi.runAllTimers(); // Fast-forward all pending timers
+  expect(fn).toHaveBeenCalled();
+});
 ```
+
+### Mocking Date/Time
+
+```javascript
+import { vi, test, expect, beforeEach, afterEach } from "vitest";
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date("2025-06-15T10:00:00Z"));
+});
+
+afterEach(() => {
+  vi.useRealTimers();
+});
+
+test("uses the mocked date", () => {
+  expect(new Date().toISOString()).toBe("2025-06-15T10:00:00.000Z");
+  expect(Date.now()).toBe(1750068000000);
+});
+``````
 
 ---
 
