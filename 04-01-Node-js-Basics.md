@@ -249,6 +249,35 @@ commitlint.config.cjs   ← CJS (some tools still need it)
 
 The `.cjs` extension forces Node.js to treat the file as CommonJS regardless of the `"type"` field.
 
+The `.mjs` extension forces Node.js to treat the file as ES Module regardless of the `"type"` field. You'll see it in:
+- Projects that don't set `"type": "module"` but need one ESM file
+- Config files for tools that expect ESM: `vite.config.mjs`, `next.config.mjs`
+- Library packages that ship both formats (`.mjs` for ESM consumers, `.cjs` for CJS consumers)
+
+```
+mypackage/
+├── dist/
+│   ├── index.mjs    ← ESM build (import)
+│   ├── index.cjs    ← CJS build (require)
+│   └── index.d.ts   ← TypeScript types
+└── package.json
+```
+
+```json
+// package.json "exports" field (dual package)
+{
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  }
+}
+```
+
+> **Practical advice:** If your project has `"type": "module"` (ours does), you never need `.mjs` — all `.js` files are already ESM. Use `.mjs`/`.cjs` only when you need to override the default in specific files.
+
 ---
 
 ### Making the Decision for New Projects
