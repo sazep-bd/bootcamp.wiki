@@ -436,6 +436,50 @@ beforeEach(() => {
 
 > **Note:** Use `vi.clearAllMocks()` in `beforeEach` to prevent test pollution. Without it, mock call counts leak between tests — causing false passes or mysterious failures.
 
+---
+
+### ESM vs CommonJS Mocking
+
+Vitest handles both, but there's a subtle difference with `vi.spyOn`:
+
+**ES Modules (import/export) — named exports are read-only:**
+
+```javascript
+// math.js (ESM)
+export const add = (a, b) => a + b;
+
+// ✗ This WON'T work — ESM exports are immutable bindings
+import { add } from "./math.js";
+vi.spyOn({ add }, "add"); // Spy on a copy, not the actual export!
+
+// ✓ This works — import as namespace object
+import * as mathUtils from "./math.js";
+vi.spyOn(mathUtils, "add");
+
+// ✓ Or use vi.mock() (always works regardless of module system)
+vi.mock("./math.js", () => ({
+  add: vi.fn((a, b) => a + b),
+}));
+```
+
+**CommonJS (require/module.exports) — exports are mutable:**
+
+```javascript
+// math.js (CJS)
+module.exports = { add: (a, b) => a + b };
+
+// ✓ Works fine — CJS exports are object properties
+const math = require("./math.js");
+vi.spyOn(math, "add");
+```
+
+**Rule of thumb:**
+- Use `vi.mock()` for everything — it works identically for ESM and CJS
+- Use `vi.spyOn()` with `import * as` namespace imports for ESM
+- Use `vi.spyOn()` directly on the object for CJS
+
+> **Note:** Since this bootcamp uses ES Modules throughout (`"type": "module"`), always use either `vi.mock()` or `import * as namespace` + `vi.spyOn(namespace, "fn")`. You'll encounter CJS in older codebases and some npm packages that haven't migrated.
+
 ### Mocking Timers
 
 ```javascript
