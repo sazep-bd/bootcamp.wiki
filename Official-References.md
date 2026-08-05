@@ -211,6 +211,21 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 
 ---
 
+## Security Scanning Tools
+
+| Tool | Official Docs | What It Is |
+|------|--------------|------------|
+| Trivy | [trivy.dev](https://trivy.dev/) | Vulnerability scanner (deps, Docker, IaC, secrets) |
+| OSV-Scanner | [google.github.io/osv-scanner](https://google.github.io/osv-scanner/) | Google's open-source vulnerability scanner |
+| Gitleaks | [github.com/gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | Secret detection in git history |
+| CodeQL | [codeql.github.com](https://codeql.github.com/) | Static code analysis (SAST) |
+| Socket.dev | [docs.socket.dev](https://docs.socket.dev/) | Supply chain attack detection |
+| OWASP Dependency-Check | [owasp.org/www-project-dependency-check](https://owasp.org/www-project-dependency-check/) | CVE scanner for dependencies |
+| Snyk | [docs.snyk.io](https://docs.snyk.io/) | Commercial security platform (free tier) |
+| GitHub Dependabot | [docs.github.com/en/code-security/dependabot](https://docs.github.com/en/code-security/dependabot) | Auto-fix vulnerable dependencies |
+
+---
+
 ## CMS & Content
 
 | Tool | Official Docs | What It Is |

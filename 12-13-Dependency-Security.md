@@ -380,6 +380,309 @@ Snyk also scans for:
 
 ---
 
+## Open Source Security Tools for Pipelines
+
+Beyond `npm audit` and Snyk, these free open-source tools can run in your GitHub Actions pipeline:
+
+### Trivy (Aqua Security)
+
+The most popular open-source vulnerability scanner. Scans dependencies, Docker images, IaC files, and secrets — all in one tool.
+
+> **Official docs:** https://trivy.dev
+
+```yaml
+      - name: Trivy — Scan dependencies
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: "fs"
+          scan-ref: "."
+          severity: "HIGH,CRITICAL"
+          exit-code: "1"  # Fail the build
+          format: "table"
+
+      - name: Trivy — Scan Docker image
+        uses: aquasecurity/trivy-action@master
+        with:
+          image-ref: "myapp:latest"
+          severity: "HIGH,CRITICAL"
+          exit-code: "1"
+          format: "sarif"
+          output: "trivy-results.sarif"
+
+      # Upload results to GitHub Security tab
+      - name: Upload Trivy results
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: "trivy-results.sarif"
+```
+
+**What Trivy scans:**
+| Mode | What it finds |
+|------|---------------|
+| `fs` (filesystem) | Vulnerable npm/pip/gem packages in lock files |
+| `image` | Vulnerabilities in Docker images (OS + app deps) |
+| `config` | Misconfigurations in Terraform, CloudFormation, Dockerfile |
+| `secret` | Hardcoded secrets (API keys, passwords) |
+
+### OSV-Scanner (Google)
+
+Google's open-source vulnerability scanner. Uses the OSV database (which powers `npm audit`).
+
+> **Official docs:** https://google.github.io/osv-scanner
+
+```yaml
+      - name: OSV-Scanner
+        uses: google/osv-scanner-action/osv-scanner-action@v2
+        with:
+          scan-args: |-
+            --lockfile=package-lock.json
+            --format=json
+            --output=osv-results.json
+```
+
+**Why use OSV-Scanner over npm audit:**
+- Scans multiple ecosystems simultaneously (npm + pip + go + rust)
+- Uses the OSV database (same as GitHub Advisory Database)
+- Better monorepo support
+- Can scan SBOM (Software Bill of Materials) files
+
+### Socket.dev (Supply Chain Attacks)
+
+Detects suspicious package behavior — typosquatting, install scripts running arbitrary code, obfuscated code, telemetry. npm audit only finds known CVEs; Socket catches zero-days.
+
+> **Official docs:** https://docs.socket.dev
+
+```yaml
+      - name: Socket Security — Detect supply chain risks
+        uses: SocketDev/socket-security-action@v1
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+```
+
+Socket flags:
+- Packages with install scripts (`postinstall` running shell commands)
+- Obfuscated/minified source code in packages
+- Network access in unexpected packages
+- Known typosquatting patterns (`lod-ash` instead of `lodash`)
+
+### GitHub CodeQL (SAST — Static Analysis)
+
+Finds vulnerabilities in YOUR code (not dependencies). Detects SQL injection, XSS, path traversal, etc.
+
+> **Official docs:** https://codeql.github.com
+
+```yaml
+name: CodeQL Analysis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"  # Weekly
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3
+```
+
+**What CodeQL finds in your code:**
+- SQL injection (string concatenation in queries)
+- Cross-site scripting (XSS — unescaped user input)
+- Path traversal (`../../../etc/passwd`)
+- Prototype pollution
+- Regex denial of service (ReDoS)
+- Insecure randomness
+
+Results appear in: Repository → **Security** tab → **Code scanning alerts**
+
+### Gitleaks (Secret Detection)
+
+Prevents accidentally committing API keys, tokens, passwords:
+
+> **Official docs:** https://github.com/gitleaks/gitleaks
+
+```yaml
+      - name: Gitleaks — Detect secrets
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+Catches patterns like:
+- `AKIA...` (AWS access keys)
+- `ghp_...` (GitHub tokens)
+- `sk-...` (OpenAI/Stripe keys)
+- Private keys, connection strings
+- `.env` files accidentally committed
+
+### OWASP Dependency-Check
+
+Long-standing open-source tool, comprehensive CVE database:
+
+> **Official docs:** https://owasp.org/www-project-dependency-check/
+
+```yaml
+      - name: OWASP Dependency-Check
+        uses: dependency-check/Dependency-Check_Action@main
+        with:
+          path: "."
+          format: "HTML"
+          args: >-
+            --failOnCVSS 7
+            --enableExperimental
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dependency-check-report
+          path: reports/
+```
+
+---
+
+## Complete Security Pipeline (All Tools Together)
+
+**.github/workflows/security-full.yml:**
+
+```yaml
+name: Full Security Scan
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 9 * * 1"  # Weekly Monday 9 AM
+  workflow_dispatch:
+
+jobs:
+  # 1. Dependencies (known CVEs)
+  dependency-audit:
+    name: Dependency Vulnerabilities
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+
+      - name: npm audit
+        run: npm audit --audit-level=high
+
+      - name: Trivy filesystem scan
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: fs
+          severity: HIGH,CRITICAL
+          exit-code: "1"
+
+  # 2. Code quality (SAST)
+  code-analysis:
+    name: Static Code Analysis
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+      - uses: github/codeql-action/analyze@v3
+
+  # 3. Secrets detection
+  secrets-scan:
+    name: Secret Leak Detection
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Full history for scanning
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # 4. Supply chain (suspicious packages)
+  supply-chain:
+    name: Supply Chain Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: SocketDev/socket-security-action@v1
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+
+  # 5. Docker image (if applicable)
+  container-scan:
+    name: Container Security
+    runs-on: ubuntu-latest
+    if: hashFiles('Dockerfile') != ''
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t myapp:scan .
+      - uses: aquasecurity/trivy-action@master
+        with:
+          image-ref: myapp:scan
+          severity: HIGH,CRITICAL
+          exit-code: "1"
+          format: sarif
+          output: container-results.sarif
+      - uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: container-results.sarif
+```
+
+---
+
+## Tool Comparison
+
+| Tool | What it scans | Cost | Setup |
+|------|--------------|------|-------|
+| **npm audit** | npm packages (CVEs) | Free (built-in) | Zero — just run it |
+| **Trivy** | Deps + Docker + IaC + secrets | Free (open source) | One action step |
+| **OSV-Scanner** | Multi-ecosystem deps | Free (Google) | One action step |
+| **CodeQL** | Your source code (SAST) | Free for public repos | Init + analyze steps |
+| **Gitleaks** | Secrets in git history | Free (open source) | One action step |
+| **Socket.dev** | Supply chain attacks | Free tier | One action step |
+| **OWASP Dep-Check** | CVEs (comprehensive DB) | Free (open source) | One action step |
+| **Snyk** | Deps + Docker + IaC + code | Free tier (limited) | Token required |
+| **Dependabot** | npm packages (auto-PRs) | Free (GitHub native) | Config file |
+
+### Minimum Viable Security Pipeline
+
+For most projects, start with:
+
+```
+1. npm audit --audit-level=high     (block PRs)
+2. Gitleaks                         (catch secrets)
+3. Dependabot                       (auto-fix PRs)
+```
+
+Then add as you grow:
+
+```
+4. CodeQL                           (find code vulnerabilities)
+5. Trivy                            (Docker + IaC scanning)
+6. Socket.dev                       (supply chain protection)
+```
+
+---
+
 ## Understanding Severity Levels
 
 | Level | What It Means | Action |
