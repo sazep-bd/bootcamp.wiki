@@ -324,6 +324,7 @@ Get your computer ready for development.
 | 12.10 | [Debugging Techniques](12-10-Debugging-Techniques) | VS Code debugger, breakpoints, console methods, DevTools |
 | 12.11 | [HTTP Deep Dive](12-11-HTTP-Deep-Dive) | Headers, status codes, caching, content negotiation, curl |
 | 12.12 | [Shell Scripting Basics](12-12-Shell-Scripting-Basics) | Bash scripts, automation, CI helpers |
+| 12.13 | [Dependency Security](12-13-Dependency-Security) | npm audit, overrides, block PRs, weekly scans, Dependabot |
 
 ---
 
