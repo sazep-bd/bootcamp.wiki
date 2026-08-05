@@ -39,9 +39,48 @@ Node.js organizes code into **modules** — separate files that export/import fu
 
 > **Video:** [ES Modules in Node.js — Complete Guide](https://www.youtube.com/watch?v=KMyoMD3TtEk) — Codevolution
 
-> **Note:** There are two module systems in JavaScript. **CommonJS** (`require`/`module.exports`) was created for Node.js in 2009. **ES Modules** (`import`/`export`) is the official JavaScript standard added in 2015. We use ES Modules — they work in both browsers and Node.js and are the modern standard.
+> **Video:** [CommonJS vs ES Modules — The Difference](https://www.youtube.com/watch?v=mK54Cn4ceac) — Fireship
 
-### ES Modules (Modern — we'll use this)
+---
+
+### Why Two Module Systems Exist
+
+JavaScript originally had no module system. Node.js invented **CommonJS** in 2009 to solve this. Then the JavaScript standard added **ES Modules** in 2015. Now both coexist — and you need to understand both.
+
+| | CommonJS (CJS) | ES Modules (ESM) |
+|---|---|---|
+| Syntax | `require()` / `module.exports` | `import` / `export` |
+| Created | 2009 (Node.js) | 2015 (JavaScript standard) |
+| Loading | Synchronous (blocking) | Asynchronous (non-blocking) |
+| Where it works | Node.js only | Browsers + Node.js |
+| File extension | `.js` (default) or `.cjs` | `.mjs` or `.js` with `"type": "module"` |
+| Tree-shaking | Not possible (bundlers can't optimize) | Possible (unused exports removed) |
+| Top-level await | Not supported | Supported |
+| Status | Legacy (still widely used) | Modern standard (recommended) |
+
+---
+
+### How Node.js Decides Which System to Use
+
+Node.js looks at these signals:
+
+```
+1. File extension:
+   - .mjs → always ESM
+   - .cjs → always CJS
+   - .js  → depends on package.json "type" field
+
+2. package.json "type" field:
+   - "type": "module"  → all .js files are ESM
+   - "type": "commonjs" → all .js files are CJS (default if no "type" field)
+   - No "type" field → defaults to CJS
+```
+
+**This is why we add `"type": "module"` to every project** — it tells Node.js to treat `.js` files as ES Modules.
+
+---
+
+### ES Modules (Modern — we use this throughout)
 
 Create `package.json` first:
 ```bash
@@ -91,17 +130,139 @@ Run it:
 node app.js
 ```
 
-### CommonJS (older style — you'll see this in existing code)
+---
+
+### CommonJS (older style — you WILL encounter this)
+
+You don't write new code in CJS, but you'll see it in:
+- Older Node.js projects (pre-2020)
+- Config files (`jest.config.js`, `.eslintrc.cjs`, `tailwind.config.cjs`)
+- Some npm packages that haven't migrated
+- Stack Overflow answers from before 2020
 
 ```javascript
-// math.js
+// math.js (CJS)
 const add = (a, b) => a + b;
-module.exports = { add };
+const subtract = (a, b) => a - b;
 
-// app.js
-const { add } = require("./math");
-console.log(add(5, 3));
+module.exports = { add, subtract };
+// or: exports.add = add;
+
+// app.js (CJS)
+const { add, subtract } = require("./math");
+// or: const math = require("./math");
+
+console.log(add(5, 3)); // 8
 ```
+
+### Recognizing Each System
+
+```javascript
+// If you see require() and module.exports → CJS
+const express = require("express");
+module.exports = router;
+
+// If you see import/export → ESM
+import express from "express";
+export default router;
+```
+
+---
+
+### Interop: Using CJS Packages in ESM Projects
+
+Most npm packages still ship CJS (or both). ESM can import CJS:
+
+```javascript
+// ✓ Works — importing a CJS package from ESM
+import express from "express";       // express ships CJS, but this works
+import chalk from "chalk";           // chalk v5+ is ESM-only
+import dayjs from "dayjs";           // dayjs ships CJS, import still works
+```
+
+Node.js handles this automatically for default imports. Named imports from CJS are trickier:
+
+```javascript
+// ✗ May not work — CJS named exports
+import { Router } from "express";    // Sometimes fails
+
+// ✓ Workaround — import default, then destructure
+import express from "express";
+const { Router } = express;
+```
+
+### Using ESM Packages in CJS Projects
+
+This is harder — you can't `require()` an ESM package:
+
+```javascript
+// ✗ Doesn't work — can't require() ESM
+const chalk = require("chalk");  // Error: require() of ES Module not supported
+
+// ✓ Workaround — dynamic import()
+const chalk = await import("chalk");  // Works but needs top-level await or async wrapper
+```
+
+> **Note:** This is why some packages maintain dual builds (CJS + ESM) via `"exports"` field in package.json. When you publish your own packages (Section 12.3), you'll output both formats with `tsup`.
+
+---
+
+### Common Errors and Fixes
+
+| Error | Cause | Fix |
+|-------|-------|-----|
+| `SyntaxError: Cannot use import statement outside a module` | File is treated as CJS but you used `import` | Add `"type": "module"` to package.json |
+| `ReferenceError: require is not defined in ES module` | File is ESM but you used `require()` | Change to `import` syntax |
+| `ERR_REQUIRE_ESM` | Trying to `require()` an ESM-only package | Use `import()` or upgrade your project to ESM |
+| `__dirname is not defined` | `__dirname` doesn't exist in ESM | Use `import.meta.url` (see below) |
+
+### ESM Equivalents for CJS Globals
+
+```javascript
+// CJS has these globals — ESM does not:
+// __dirname, __filename, require
+
+// ESM equivalents:
+import { fileURLToPath } from "url";
+import { dirname } from "path";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+// Dynamic import (replacement for require in ESM)
+const module = await import("./dynamic-module.js");
+```
+
+---
+
+### Config Files: Why .cjs Still Exists
+
+Some tools don't support ESM configs yet. Use `.cjs` extension for those:
+
+```
+eslint.config.js        ← ESM (flat config supports it)
+vitest.config.ts        ← ESM (Vite-based tools all support ESM)
+jest.config.cjs         ← CJS (Jest historically needed CJS)
+tailwind.config.cjs     ← CJS (older Tailwind versions)
+commitlint.config.cjs   ← CJS (some tools still need it)
+```
+
+The `.cjs` extension forces Node.js to treat the file as CommonJS regardless of the `"type"` field.
+
+---
+
+### Making the Decision for New Projects
+
+**Always use ES Modules for new projects.** Here's why:
+
+- ✅ Official JavaScript standard (not going away)
+- ✅ Works in browsers AND Node.js
+- ✅ Enables tree-shaking (smaller bundles)
+- ✅ Top-level `await` support
+- ✅ All modern tools support it (Vite, Vitest, ESLint 9+, etc.)
+- ✅ Better static analysis (IDE auto-complete)
+
+The only time you'd start a CJS project today is if you're contributing to a legacy codebase that can't migrate.
 
 We'll use **ES Modules** throughout this bootcamp.
 
