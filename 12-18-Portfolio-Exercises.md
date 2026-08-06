@@ -147,7 +147,10 @@ export type { LogLevel, LogEntry };
 ### Dockerfile
 
 ```dockerfile
-FROM node:20-alpine AS builder
+# Build arguments (configurable at build time)
+ARG NODE_VERSION=20
+
+FROM node:${NODE_VERSION}-alpine AS builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
@@ -155,16 +158,78 @@ COPY src/ ./src/
 COPY tsconfig.json ./
 RUN npm run build
 
-FROM node:20-alpine AS runner
+FROM node:${NODE_VERSION}-alpine AS runner
 WORKDIR /app
+
+# Runtime arguments with defaults
+ARG PORT=3000
+ARG APP_NAME=task-api
+
+# ARG values don't persist at runtime — use ENV to pass them through
+ENV PORT=${PORT}
+ENV APP_NAME=${APP_NAME}
+
 RUN addgroup -g 1001 -S appgroup && adduser -S appuser -u 1001
 COPY --from=builder /app/dist ./dist
 COPY --from=builder /app/node_modules ./node_modules
 COPY --from=builder /app/package.json ./
 USER appuser
-EXPOSE 3000
-HEALTHCHECK --interval=30s --timeout=3s CMD wget --no-verbose --tries=1 --spider http://localhost:3000/health || exit 1
+EXPOSE ${PORT}
+HEALTHCHECK --interval=30s --timeout=3s CMD wget --no-verbose --tries=1 --spider http://localhost:${PORT}/health || exit 1
 CMD ["node", "dist/index.js"]
+```
+
+### Build Arguments (ARG) Explained
+
+`ARG` makes your Dockerfile configurable at **build time** — different values produce different images:
+
+```bash
+# Default build (Node 20, port 3000)
+docker build -t my-api .
+
+# Override Node version
+docker build --build-arg NODE_VERSION=22 -t my-api:node22 .
+
+# Override port
+docker build --build-arg PORT=8080 -t my-api:8080 .
+
+# Multiple overrides
+docker build \
+  --build-arg NODE_VERSION=22 \
+  --build-arg PORT=8080 \
+  --build-arg APP_NAME=production-api \
+  -t my-api:prod .
+```
+
+### ARG vs ENV
+
+| | `ARG` | `ENV` |
+|---|---|---|
+| Available during | Build only | Build + runtime |
+| Set via | `--build-arg` at build time | `-e` flag or `docker-compose` at run time |
+| Persists in image | No | Yes |
+| Use case | Node version, build config | App config (PORT, DB_URL) |
+
+```dockerfile
+# ARG: only available during build (choosing base image, build flags)
+ARG NODE_VERSION=20
+FROM node:${NODE_VERSION}-alpine
+
+# ENV: available at runtime (your app reads these)
+ENV PORT=3000
+ENV NODE_ENV=production
+
+# Pattern: ARG at build → ENV at runtime
+ARG DEFAULT_PORT=3000
+ENV PORT=${DEFAULT_PORT}
+```
+
+```bash
+# Override ENV at runtime (no rebuild needed)
+docker run -e PORT=8080 -e NODE_ENV=development my-api
+
+# Override ARG at build time (produces a different image)
+docker build --build-arg NODE_VERSION=22 -t my-api .
 ```
 
 ### Publish and Verify
