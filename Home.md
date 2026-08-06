@@ -329,6 +329,7 @@ Get your computer ready for development.
 | 12.15 | [Reverse Proxy (Nginx and Caddy)](12-15-Reverse-Proxy) | SSL termination, load balancing, Docker Compose, auto-HTTPS |
 | 12.16 | [Webhooks](12-16-Webhooks) | Signature verification, HMAC, Stripe/GitHub examples, ngrok |
 | 12.17 | [Machine-to-Machine Auth](12-17-Machine-to-Machine-Auth) | HMAC, AWS SigV4, OAuth Client Credentials, mTLS, JWT RS256 |
+| 12.18 | [Portfolio Exercises](12-18-Portfolio-Exercises) | Publish npm package, Docker image, live API docs, test dashboard, CLI tool |
 
 ---
 
