@@ -208,6 +208,32 @@ Every tool, framework, library, and standard referenced in this bootcamp with li
 | WCAG 2.1 | [w3.org/TR/WCAG21](https://www.w3.org/TR/WCAG21/) | Web accessibility guidelines |
 | RFC 7807 (Problem Details) | [datatracker.ietf.org/doc/html/rfc7807](https://datatracker.ietf.org/doc/html/rfc7807) | Standard error format for APIs |
 | OWASP Top 10 | [owasp.org/www-project-top-ten](https://owasp.org/www-project-top-ten/) | Top web security risks |
+| OAuth 2.0 Client Credentials | [datatracker.ietf.org/doc/html/rfc6749#section-4.4](https://datatracker.ietf.org/doc/html/rfc6749#section-4.4) | M2M token grant flow |
+| AWS Signature v4 | [docs.aws.amazon.com/IAM/latest/UserGuide/reference_aws-signing](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_aws-signing.html) | AWS request signing algorithm |
+
+---
+
+## Web Servers & Proxies
+
+| Tool | Official Docs | What It Is |
+|------|--------------|------------|
+| Nginx | [nginx.org/en/docs](https://nginx.org/en/docs/) | Web server / reverse proxy |
+| Caddy | [caddyserver.com/docs](https://caddyserver.com/docs/) | Modern web server with auto-HTTPS |
+| Let's Encrypt | [letsencrypt.org/docs](https://letsencrypt.org/docs/) | Free SSL certificates |
+| Certbot | [certbot.eff.org](https://certbot.eff.org/) | Let's Encrypt certificate automation |
+| ngrok | [ngrok.com/docs](https://ngrok.com/docs) | Expose localhost to the internet (tunneling) |
+
+---
+
+## Authentication & Security Tools
+
+| Tool | Official Docs | What It Is |
+|------|--------------|------------|
+| Auth0 | [auth0.com/docs](https://auth0.com/docs/) | Identity platform (OAuth, M2M, SSO) |
+| AWS Cognito | [docs.aws.amazon.com/cognito](https://docs.aws.amazon.com/cognito/latest/developerguide/) | AWS-managed auth service |
+| jsonwebtoken (npm) | [github.com/auth0/node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | JWT signing/verification |
+| jwks-rsa (npm) | [github.com/auth0/node-jwks-rsa](https://github.com/auth0/node-jwks-rsa) | Fetch public keys from JWKS endpoint |
+| @smithy/signature-v4 | [github.com/smithy-lang/smithy-typescript](https://github.com/smithy-lang/smithy-typescript) | AWS SigV4 signing for custom requests |
 
 ---
 
