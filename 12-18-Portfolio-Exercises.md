@@ -349,6 +349,17 @@ Each of these produces something **anyone can interact with** — not just sourc
 
 For each exercise, create a new **public GitHub repository** (separate from your main portfolio repo). This shows a history of independent projects — more impressive than one monorepo.
 
+**Make your repo names unique** — don't use generic names like `logger` or `task-api`. Include your own twist:
+
+| Generic (avoid) | Personalized (better) |
+|-----------------|----------------------|
+| `logger` | `logsmith`, `pino-lite`, `logweaver` |
+| `task-api` | `taskflow-api`, `docket-api`, `checklist-engine` |
+| `cli-tool` | `scaffold-kit`, `portscout`, `envguard` |
+| `test-reports` | `qawatch`, `testpulse-reports` |
+
+> **Why unique names matter:** If 50 students all publish `tiny-logger`, it looks like a school assignment. A unique name like `logweaver` looks like your own idea. You're also practicing naming — a real skill for open-source work.
+
 Add a comment to your bootcamp fork's Section 12 issue with:
 - Link to the public repo
 - Link to the live artifact (npm page, Docker Hub, live URL, report dashboard)
