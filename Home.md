@@ -326,6 +326,9 @@ Get your computer ready for development.
 | 12.12 | [Shell Scripting Basics](12-12-Shell-Scripting-Basics) | Bash scripts, automation, CI helpers |
 | 12.13 | [Dependency Security](12-13-Dependency-Security) | npm audit, overrides, block PRs, weekly scans, Dependabot |
 | 12.14 | [Authentication Tokens and Keys](12-14-Authentication-Tokens-and-Keys) | SSH keys, PATs, deploy keys, OIDC, token security |
+| 12.15 | [Reverse Proxy (Nginx and Caddy)](12-15-Reverse-Proxy) | SSL termination, load balancing, Docker Compose, auto-HTTPS |
+| 12.16 | [Webhooks](12-16-Webhooks) | Signature verification, HMAC, Stripe/GitHub examples, ngrok |
+| 12.17 | [Machine-to-Machine Auth](12-17-Machine-to-Machine-Auth) | HMAC, AWS SigV4, OAuth Client Credentials, mTLS, JWT RS256 |
 
 ---
 
