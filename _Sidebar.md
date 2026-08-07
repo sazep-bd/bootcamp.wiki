@@ -126,6 +126,7 @@
 - [12.16 Webhooks](12-16-Webhooks)
 - [12.17 M2M Auth](12-17-Machine-to-Machine-Auth)
 - [12.18 Portfolio Exercises](12-18-Portfolio-Exercises)
+- [12.19 Resilient APIs](12-19-Resilient-APIs)
 
 **13. Advanced TypeScript**
 - [13.1 TS Project Setup](13-01-TypeScript-Project-Setup)
