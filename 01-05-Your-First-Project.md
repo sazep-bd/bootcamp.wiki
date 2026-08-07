@@ -61,12 +61,17 @@ Open the project in VS Code:
 code .
 ```
 
-Click on `README.md` and add:
+Click on `README.md` and add the template for YOUR track:
+
+**Choose the right template based on your track:**
+
+<details>
+<summary><strong>Track 1: Full Stack Developer</strong></summary>
 
 ```markdown
-# Full Stack Developer Bootcamp
+# Full Stack Developer Portfolio
 
-My journey from zero to full stack developer.
+My journey to becoming a full stack web developer.
 
 ## Progress
 
@@ -81,14 +86,104 @@ My journey from zero to full stack developer.
 - [ ] Section 9: Code Quality
 - [ ] Section 10: CI/CD
 - [ ] Section 11: AWS Hosting
-- [ ] Section 12: AI Learning
-- [ ] Section 13: Advanced Topics
-- [ ] Section 14: Advanced TypeScript
+- [ ] Section 12: Advanced Topics
+- [ ] Section 13: Advanced TypeScript
 
 ## Start Date
 
 Started: [today's date]
 ```
+</details>
+
+<details>
+<summary><strong>Track 2: Automation Tester</strong></summary>
+
+```markdown
+# Test Automation Portfolio
+
+My journey to becoming an automation test engineer.
+
+## Progress
+
+- [ ] Section 1: Environment Setup
+- [ ] Section 3: JavaScript
+- [ ] Section 4: Node.js & npm
+- [ ] Section 9.5: TypeScript
+- [ ] Section 14.1–14.5: Playwright, API Testing, BDD
+- [ ] Section 14.6–14.8: Visual, Performance, Test Data
+- [ ] Section 14.9–14.11: CI/CD, Reporting, Accessibility
+- [ ] Section 14.12: Full Test Suite Project
+- [ ] Section 14.13: Mobile App Testing
+
+## Start Date
+
+Started: [today's date]
+```
+</details>
+
+<details>
+<summary><strong>Track 3: AWS Developer</strong></summary>
+
+```markdown
+# AWS Cloud Developer Portfolio
+
+My journey to becoming an AWS cloud developer.
+
+## Progress
+
+- [ ] Section 1: Environment Setup
+- [ ] Section 3: JavaScript
+- [ ] Section 4: Node.js & npm
+- [ ] Section 9.5: TypeScript
+- [ ] Section 10.4: Docker Basics
+- [ ] Section 15.1–15.3: AWS Foundations
+- [ ] Section 15.4–15.7: Core Services (Lambda, DynamoDB, S3)
+- [ ] Section 15.8–15.9: Event-Driven & Step Functions
+- [ ] Section 15.10–15.12: CDK, CI/CD, Observability
+- [ ] Section 15.13: Serverless Application Project
+- [ ] Section 15.14: CloudFormation, SAM & Alternatives
+
+## Start Date
+
+Started: [today's date]
+```
+</details>
+
+<details>
+<summary><strong>Track 4: React Native Developer</strong></summary>
+
+```markdown
+# React Native Developer Portfolio
+
+My journey to building cross-platform mobile apps.
+
+## Progress
+
+- [ ] Section 1: Environment Setup
+- [ ] Section 3: JavaScript
+- [ ] Section 4: Node.js & npm
+- [ ] Section 9.5: TypeScript
+- [ ] Section 6.1–6.4: React Basics
+- [ ] Section 16.1–16.4: RN Foundations (Components, Navigation, Styling)
+- [ ] Section 16.5–16.7: Data, State, Forms
+- [ ] Section 16.8–16.10: Device APIs, Animations, Testing
+- [ ] Section 16.11–16.13: CI/CD, App Store Publishing
+- [ ] Section 16.14: Full Mobile App Project
+
+## Start Date
+
+Started: [today's date]
+```
+</details>
+
+> **Important:** Match your README title and repo name to your track. Don't use "Full Stack" if you're on the mobile track. Suggested repo names:
+>
+> | Track | Repo Name Ideas |
+> |-------|----------------|
+> | Full Stack | `fullstack-projects`, `web-dev-portfolio` |
+> | Automation Tester | `test-automation-framework`, `qa-portfolio` |
+> | AWS Developer | `aws-cloud-projects`, `serverless-portfolio` |
+> | React Native | `mobile-app-projects`, `react-native-portfolio` |
 
 ---
 
@@ -144,14 +239,21 @@ git commit -m "feat: initial bootcamp setup with README and gitignore"
 
 1. Go to https://github.com
 2. Click the `+` icon → "New repository"
-3. Name: `fullstack-projects` (or `test-automation-framework` for Automation Track)
-4. Description: "Full stack web development projects" (or "Test automation framework")
+3. Name: choose based on your track (see table below)
+4. Description: match your track
 5. **Keep it Public** — this is your portfolio for employers
 6. **Do NOT** check "Add a README file" (we already have one)
 7. **Do NOT** check "Add .gitignore" (we already have one)
 8. Click **"Create repository"**
 
-> **Note:** Choose a name that sounds self-driven. Good: `fullstack-projects`, `web-dev-portfolio`, `test-automation-framework`. Bad: `bootcamp`, `course-work`, `homework`.
+| Track | Repo Name | Description |
+|-------|-----------|-------------|
+| Full Stack | `fullstack-projects` | Full stack web development projects |
+| Automation Tester | `test-automation-framework` | Test automation with Playwright, Appium, BDD |
+| AWS Developer | `aws-cloud-projects` | Serverless and cloud-native applications on AWS |
+| React Native | `mobile-app-projects` | Cross-platform mobile apps with React Native |
+
+> **Note:** Choose a name that reflects YOUR track. Don't use "fullstack" if you're building mobile apps. Don't use "bootcamp" or "homework" — these are YOUR projects.
 
 ---
 

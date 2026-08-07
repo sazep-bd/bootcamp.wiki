@@ -42,18 +42,25 @@ Fork this repository to get your own copy of the progress issues:
 
 1. Click the **Fork** button (top-right of this page)
 2. This creates `github.com/YOUR-USERNAME/bootcamp`
-3. Go to your fork's **Issues** tab — you'll see pre-created issues for every section
-4. Work through them in order, provide evidence, and close them as you go
+3. **Enable the Wiki on your fork:**
+   - Go to your fork → **Settings** → scroll to **Features**
+   - Check **Wikis** ✅ (this is OFF by default on forks)
+   - Now you can read the curriculum from your fork's Wiki tab
+4. Go to your fork's **Issues** tab — you'll see pre-created issues for every section
+5. Work through them in order, provide evidence, and close them as you go
 
 This fork is your **progress dashboard**. We can see your progress via the fork network.
 
 ### Repo 2: Create Your Portfolio Repo (Your Code)
 
-In [Section 1.5](01-05-Your-First-Project), you'll create a separate public repo with a portfolio-friendly name:
+In [Section 1.5](01-05-Your-First-Project), you'll create a separate public repo with a name that matches your track:
 
-**Suggested names:**
-- `fullstack-projects` or `web-dev-portfolio` (Full Stack Track)
-- `test-automation-framework` or `qa-automation-portfolio` (Automation Track)
+| Track | Suggested Repo Name |
+|-------|-------------------|
+| Full Stack Developer | `fullstack-projects` or `web-dev-portfolio` |
+| Automation Tester | `test-automation-framework` or `qa-portfolio` |
+| AWS Developer | `aws-cloud-projects` or `serverless-portfolio` |
+| React Native Developer | `mobile-app-projects` or `react-native-portfolio` |
 
 This is what goes on your resume. It looks self-driven — no "bootcamp" in the name, no fork link visible.
 
