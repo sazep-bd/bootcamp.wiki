@@ -106,6 +106,7 @@
 **[Official References](Official-References)** — All tools & docs
 **[Gemini AI Tutor](Gemini-Tutor-Setup)** — AI study buddy
 **[Certifications](Certifications)** — Industry certs per track
+**[Professional Skills](Professional-Skills)** — Communication & teamwork
 
 **12. Advanced Topics**
 - [12.1 Architecture](12-01-Application-Architecture)
