@@ -331,6 +331,7 @@ Get your computer ready for development.
 | 12.17 | [Machine-to-Machine Auth](12-17-Machine-to-Machine-Auth) | HMAC, AWS SigV4, OAuth Client Credentials, mTLS, JWT RS256 |
 | 12.18 | [Portfolio Exercises](12-18-Portfolio-Exercises) | Publish npm package, Docker image, live API docs, test dashboard, CLI tool |
 | 12.19 | [Resilient APIs](12-19-Resilient-APIs) | Retries with backoff, idempotency keys, stateless design, circuit breaker |
+| 12.20 | [JavaScript Polyfills](12-20-JavaScript-Polyfills) | Write map/filter/reduce/Promise/bind from scratch, core-js, Babel, interview prep |
 
 ---
 
