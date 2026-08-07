@@ -4,10 +4,9 @@
     {
       "name": "Post changelog to issue #33",
       "trigger": "Stop",
-      "description": "Reminds to post changelog comment to issue #33 after bootcamp wiki changes",
       "action": {
         "type": "agent",
-        "prompt": "If this session made changes to the bootcamp wiki (sazep-bd/bootcamp.wiki), remind the user: \"Don't forget to post an update comment to Issue #33 (📢 Curriculum Updates & Changelog) in sazep-bd/bootcamp with @here tag, summarizing what was changed. Command: gh issue comment 33 -R sazep-bd/bootcamp -b '@here [summary of changes]'\""
+        "prompt": "If this session made changes to the bootcamp wiki (sazep-bd/bootcamp.wiki), remind the user: \"Don't forget to post an update comment to Issue #33 (📢 Curriculum Updates & Changelog) in sazep-bd/bootcamp summarizing what was changed. Command: gh issue comment 33 -R sazep-bd/bootcamp -b '[summary of changes]'\""
       }
     }
   ]
