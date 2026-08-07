@@ -51,6 +51,31 @@ Fork this repository to get your own copy of the progress issues:
 
 This fork is your **progress dashboard**. We can see your progress via the fork network.
 
+### Keeping Your Fork Updated
+
+The curriculum gets updated occasionally. Sync your fork to get the latest:
+
+**Option 1: GitHub UI (easiest)**
+1. Go to your fork on GitHub
+2. You'll see: "This branch is X commits behind sazep-bd:main"
+3. Click **"Sync fork"** → **"Update branch"**
+
+**Option 2: Command Line**
+```bash
+# One-time: add the original repo as "upstream"
+git remote add upstream https://github.com/sazep-bd/bootcamp.git
+
+# Whenever you want to sync:
+git fetch upstream
+git checkout main
+git merge upstream/main
+git push origin main
+```
+
+**Option 3: Subscribe to updates**
+- Watch this repo → Custom → check **Releases** (you'll get an email when content changes)
+- Subscribe to [Issue #33](https://github.com/sazep-bd/bootcamp/issues/33) for detailed changelogs
+
 ### Repo 2: Create Your Portfolio Repo (Your Code)
 
 In [Section 1.5](01-05-Your-First-Project), you'll create a separate public repo with a name that matches your track:
