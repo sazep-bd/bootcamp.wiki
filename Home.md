@@ -40,16 +40,31 @@ You'll use **two repositories** — one for tracking, one for your code:
 
 ### Repo 1: Fork This Repo (Progress Tracking)
 
-Fork this repository to get your own copy of the progress issues:
+Fork this repository to get your own copy with the wiki and templates:
 
 1. Click the **Fork** button (top-right of this page)
 2. This creates `github.com/YOUR-USERNAME/bootcamp`
-3. **Enable the Wiki on your fork:**
-   - Go to your fork → **Settings** → scroll to **Features**
-   - Check **Wikis** ✅ (this is OFF by default on forks)
-   - Now you can read the curriculum from your fork's Wiki tab
-4. Go to your fork's **Issues** tab — you'll see pre-created issues for every section
-5. Work through them in order, provide evidence, and close them as you go
+3. **Read the wiki from the original repo:**
+   - The wiki (curriculum) lives at: [github.com/sazep-bd/bootcamp/wiki](https://github.com/sazep-bd/bootcamp/wiki)
+   - Forks don't copy wikis — but you don't need your own copy
+   - Bookmark the link above — this is where you read all course material
+   - The wiki is always up to date on the original repo
+4. **Create your progress-tracking issues** (forks don't copy issues automatically):
+   ```bash
+   # Clone your fork locally
+   git clone git@github.com:YOUR-USERNAME/bootcamp.git
+   cd bootcamp
+
+   # Run the issue creation script (requires gh CLI)
+   chmod +x templates/scripts/create-issues.sh
+   ./templates/scripts/create-issues.sh
+   ```
+   This creates all section issues on YOUR fork's issue tracker.
+
+   > **Don't have `gh` CLI?** Install it: `brew install gh` (macOS) or see [cli.github.com](https://cli.github.com). Then run `gh auth login`.
+
+5. Go to your fork's **Issues** tab — you'll see the issues for every section
+6. Work through them in order, provide evidence, and close them as you go
 
 This fork is your **progress dashboard**. We can see your progress via the fork network.
 
