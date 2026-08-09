@@ -44,11 +44,28 @@ Fork this repository to get your own copy with the wiki and templates:
 
 1. Click the **Fork** button (top-right of this page)
 2. This creates `github.com/YOUR-USERNAME/bootcamp`
-3. **Read the wiki from the original repo:**
-   - The wiki (curriculum) lives at: [github.com/sazep-bd/bootcamp/wiki](https://github.com/sazep-bd/bootcamp/wiki)
-   - Forks don't copy wikis — but you don't need your own copy
-   - Bookmark the link above — this is where you read all course material
-   - The wiki is always up to date on the original repo
+3. **Copy the wiki to your fork** (forks don't include wikis automatically):
+   - First, enable Wiki on your fork: go to your fork → **Settings** → **Features** → check **Wikis** ✅
+   - Then clone and push:
+   ```bash
+   # Clone the original wiki
+   git clone https://github.com/sazep-bd/bootcamp.wiki.git
+   cd bootcamp.wiki
+
+   # Push to YOUR fork's wiki
+   git remote set-url origin https://github.com/YOUR-USERNAME/bootcamp.wiki.git
+   git push
+   cd ..
+   ```
+   Now you have the full curriculum in your fork's Wiki tab.
+
+   > **To get updates later** (when curriculum is updated):
+   > ```bash
+   > cd bootcamp.wiki
+   > git remote add upstream https://github.com/sazep-bd/bootcamp.wiki.git
+   > git pull upstream master
+   > git push origin master
+   > ```
 4. **Create your progress-tracking issues** (forks don't copy issues automatically):
    ```bash
    # Clone your fork locally
