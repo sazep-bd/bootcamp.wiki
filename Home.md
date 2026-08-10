@@ -47,6 +47,38 @@ Every section includes:
 
 ---
 
+## Join the Community (Slack)
+
+Remote teams communicate on Slack. Join ours to practice workplace communication from day one:
+
+**[Join Kaudhatara Slack →](https://join.slack.com/t/kaudhatara/shared_invite/zt-46d313nau-D99_Sa9mc8xzXwUY00te1Q)**
+
+Channel: **#bootcamp**
+
+### What to do on Slack
+
+| Practice | How | Why |
+|----------|-----|-----|
+| **Introduce yourself** | Post in #bootcamp: your name, track, and background | Teams introduce themselves on day one |
+| **Daily stand-up** | Post daily: Yesterday / Today / Blockers (1-3 sentences) | This is how remote teams stay aligned |
+| **Ask for help** | Use threads, include code/error, say what you tried | Learns you to ask good technical questions |
+| **Share wins** | Finished a section? Share a screenshot or link | Teams celebrate progress together |
+| **Help others** | See someone stuck? Reply in their thread | Teaching solidifies your own knowledge |
+| **Code review requests** | Post your PR link and ask for feedback | Builds the review muscle both ways |
+
+### Slack Etiquette (Professional Norms)
+
+- **Use threads** — don't flood the channel with back-and-forth
+- **Don't just say "hi"** — include your question in the same message
+- **Format code** — use backticks (\`code\`) or code blocks (\`\`\`code\`\`\`)
+- **Be specific** — "my API returns 500 on POST /users with this payload [code]" not "it's broken"
+- **Respond in reasonable time** — you're not expected to be instant, but don't ghost for days
+- **Say thanks** — when someone helps you, acknowledge it
+
+> **Why this matters:** Most tech companies use Slack (or Teams/Discord). Being comfortable with async communication, threading, and asking clear questions is a job skill — not just a bootcamp requirement.
+
+---
+
 ## Getting Started (2 Repos)
 
 You'll use **two repositories** — one for tracking, one for your code:

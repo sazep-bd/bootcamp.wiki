@@ -295,13 +295,15 @@ With buffer (1.5x for learning): ~7-8 hours
 
 Add these habits to your bootcamp workflow:
 
+- [ ] **Join Slack** and post in #bootcamp daily
 - [ ] **Every commit:** Write a clear message explaining what and why
 - [ ] **Every PR:** Write a proper description (What/Why/How/Testing)
-- [ ] **Every issue:** Post a daily update comment (Yesterday/Today/Blockers)
+- [ ] **Every day on Slack:** Post a stand-up (Yesterday/Today/Blockers)
 - [ ] **Every project:** Write a README with demo, setup, and learnings
-- [ ] **When stuck:** Use the question template before asking for help
+- [ ] **When stuck:** Use the question template on Slack (in a thread)
 - [ ] **After each section:** Record a 60-second demo video
 - [ ] **Before starting:** Break the section into subtasks with time estimates
+- [ ] **Help someone:** Reply to a question in #bootcamp at least once a week
 
 These aren't extra work — they're the work. Professional developers do ALL of these daily.
 
