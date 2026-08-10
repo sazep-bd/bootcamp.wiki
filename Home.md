@@ -30,7 +30,20 @@ Every section includes:
 
 > **Tip:** Use the [Bootcamp AI Tutor Gem](https://gemini.google.com/gem/dff98c1f982f) — a pre-configured AI study buddy that knows all three tracks (requires a free Google account — any email works, doesn't need to be Gmail). Or [create your own](Gemini-Tutor-Setup) with custom instructions.
 
-> **Read first:** [Professional Skills](Professional-Skills) — communication, collaboration, and teamwork practices to follow throughout the bootcamp. Start these habits from day one.
+---
+
+## Before You Start: Required Reading
+
+> ⚠️ **[Professional Skills](Professional-Skills)** — Read this page BEFORE you write any code.
+>
+> Technical skills alone won't get you hired. This page covers communication, collaboration, and teamwork practices that you MUST practice from day one:
+> - How to write PR descriptions that teams actually read
+> - How to ask for help without wasting others' time
+> - How to do code reviews (give and receive feedback)
+> - How to present your work in interviews
+> - How to estimate and break down work
+>
+> These aren't optional "soft skills" — they are what separate candidates who get hired from those who don't.
 
 ---
 
