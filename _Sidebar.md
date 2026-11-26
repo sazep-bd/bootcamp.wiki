@@ -104,7 +104,7 @@
 ### Supplementary
 
 **[Official References](Official-References)** — All tools & docs
-**[Gemini AI Tutor](Gemini-Tutor-Setup)** — AI study buddy
+**[AI Tutor (bc-tutor skill)](Gemini-Skill-bc-tutor)** — Study buddy for Gemini CLI
 **[Certifications](Certifications)** — Industry certs per track
 **[Professional Skills](Professional-Skills)** — Communication & teamwork
 

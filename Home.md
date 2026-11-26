@@ -28,7 +28,16 @@ Every section includes:
 - Real-world project work
 - YouTube video links for complex concepts
 
-> **Tip:** [Start](https://gemini.google.com){:target="_blank" rel="noopener noreferrer"} a chat in Gemini and use the **`bc-tutor` skill** — a pre-configured AI study buddy that knows the bootcamp tracks and guides you step by step. Instead of opening a separate Gem chat, invoke it with `/bc-tutor` (or simply ask a bootcamp or coding question). You can also customise your own skill instructions if you want to tailor how it helps you.
+> **Tip: Get unstuck faster with the AI tutor.** Use the **`bc-tutor` skill**, a study buddy that knows all four tracks and guides you step by step. [Install it](Gemini-Skill-bc-tutor) once, then invoke it with `/bc-tutor` or simply ask a bootcamp or coding question in [Gemini](https://gemini.google.com){:target="_blank" rel="noopener noreferrer"}. It needs only a free Google account. Any email works, not only Gmail. You can also customise the skill instructions to tailor how it helps you.
+>
+> How to get the most from it:
+> - **Say where you are.** Start with "I'm on the React Native track, Section 16.3."
+> - **Paste the full error message.** Then say what you expected to happen and what happened instead.
+> - **Try first, then ask.** The tutor gives hints before answers. Reply with what you tried.
+> - **Say `quiz me`** after each section to check what stuck.
+> - **Ask for a practice exercise** when a topic feels shaky.
+> - **Ask `what should I learn next?`** if you're unsure what to do after a section.
+> - **Don't copy answers blindly.** Ask it to explain why a fix works. You'll need that in interviews.
 
 ---
 
@@ -194,7 +203,7 @@ After forking, go to **your fork's Issues tab**. Work through them in order for 
 | 9 | Section 9: Code Quality | ESLint, Prettier, Husky, TypeScript |
 | 10 | Section 10: CI/CD | GitHub Actions pipeline + Docker |
 | 11 | Section 11: AWS Hosting | App deployed to AWS (live URL) |
-| 12 | Section 12: Gemini Tutor | AI study buddy configured |
+| 12 | Section 12: Gemini Tutor | bc-tutor skill installed |
 | 13 | Section 12: Advanced Topics | Architecture, publishing, Tailwind, APIs |
 | 14 | Section 13: Advanced TypeScript | Professional TypeScript |
 
@@ -676,9 +685,8 @@ Complete these first in order:
 
 Every tool, framework, and standard in this bootcamp with links to official documentation.
 
-## [Gemini AI Tutor](Gemini-Tutor-Setup)
-
-Create a custom AI study buddy that knows all three tracks.
+## [Gemini AI Tutor Skill](Gemini-Skill-bc-tutor)
+Install the bc-tutor skill in Gemini CLI. It's a study buddy that knows all four tracks.
 
 ## [Industry Certifications](Certifications)
 
