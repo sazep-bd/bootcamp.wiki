@@ -28,7 +28,7 @@ Every section includes:
 - Real-world project work
 - YouTube video links for complex concepts
 
-> **Tip:** Use the [Bootcamp AI Tutor Gem](https://gemini.google.com/gem/dff98c1f982f) — a pre-configured AI study buddy that knows all three tracks (requires a free Google account — any email works, doesn't need to be Gmail). Or [create your own](Gemini-Tutor-Setup) with custom instructions.
+> **Tip:** Use the [Bootcamp AI Tutor Gem](https://gemini.google.com/customize/skills/d/1EuXMUbuIb8yN9QGJ7nhBAQBO6guYAR4c) — a pre-configured AI study buddy that knows all three tracks (requires a free Google account — any email works, doesn't need to be Gmail). Or [create your own](Gemini-Tutor-Setup) with custom instructions.
 
 ---
 
