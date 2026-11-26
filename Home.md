@@ -28,7 +28,7 @@ Every section includes:
 - Real-world project work
 - YouTube video links for complex concepts
 
-> **Tip:** Use the [Bootcamp AI Tutor Gem](https://gemini.google.com/customize/skills/d/1EuXMUbuIb8yN9QGJ7nhBAQBO6guYAR4c) — a pre-configured AI study buddy that knows all three tracks (requires a free Google account — any email works, doesn't need to be Gmail). Or [create your own](Gemini-Tutor-Setup) with custom instructions.
+> **Tip:** [Start](https://gemini.google.com){:target="_blank" rel="noopener noreferrer"} a chat in Gemini and use the **`bc-tutor` skill** — a pre-configured AI study buddy that knows the bootcamp tracks and guides you step by step. Instead of opening a separate Gem chat, invoke it with `/bc-tutor` (or simply ask a bootcamp or coding question). You can also customise your own skill instructions if you want to tailor how it helps you.
 
 ---
 
